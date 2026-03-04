@@ -6,3 +6,4 @@ ZBra_Music/
 __pycache__/
 .ipynb_checkpoints/
 *.pt
+*.pdf
