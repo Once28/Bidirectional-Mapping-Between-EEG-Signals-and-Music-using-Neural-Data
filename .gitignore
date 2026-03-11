@@ -7,3 +7,6 @@ __pycache__/
 .ipynb_checkpoints/
 *.pt
 *.pdf
+*.docx
+*.zip
+ZBra_EEG_Multihead_AE.ipynb
