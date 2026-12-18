@@ -1,0 +1,24 @@
+{
+  "about": "Defaults read by meter_data_check.py. They are mstack starting points, not a utility's or a regulator's validation rules. Replace them with the limits your utility, market operator or meter data agreement sets.",
+  "spike_multiple": {
+    "value": "10",
+    "unit": "times the meter's median interval kWh",
+    "source": "mstack default. Spike or high-low checks against typical usage are a common part of meter data validation (VEE), but the multiple differs by utility and market; set yours with --spike-multiple.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "interval_min_share": {
+    "value": "0.5",
+    "unit": "share of steps",
+    "source": "mstack default: the most common step between timestamps is taken as the interval only when at least this share of steps has it; otherwise the interval is not verified and --interval is needed.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "rollover_band": {
+    "value": "0.1",
+    "unit": "share of the --rollover value",
+    "source": "mstack default: a falling register reads as a wrap only when the previous reading is in the top 10% of the range and the next is in the bottom 10%.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "about": "Defaults rent_roll_check.py reads. They are mstack's own starting points, not an industry or legal standard. Change them here, or override per run with the flags named below.",
+  "expiring_days": {
+    "value": 90,
+    "unit": "days",
+    "flag": "--days",
+    "source": "mstack default: a common look-ahead window for lease renewals; pick your own with --days",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "rent_tolerance": {
+    "value": "0.01",
+    "unit": "currency units",
+    "flag": "--tolerance",
+    "source": "mstack default: one cent of rounding between monthly x 12 and the stated annual rent",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "vacant_words": {
+    "value": ["vacant", "empty", "available", "unoccupied", "unleased"],
+    "source": "mstack default: status values read as a vacant unit; add the words your property system uses",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

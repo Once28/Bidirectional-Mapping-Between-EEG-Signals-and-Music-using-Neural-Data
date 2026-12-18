@@ -1,0 +1,44 @@
+{
+  "about": "Simplified segment orders for a few HL7 v2 message types, in a small notation: SEG = required, [x] = optional, {x} = one or more, [{x}] = zero or more. Written from memory of the HL7 v2.5.1 abstract message definitions and cut down; they are examples to start from, not the full standard. Replace or extend them with --structures and your interface specification. Lookup order: MSH-9.3 structure id, then code^event, then code.",
+  "hl7_version": "2.5.1",
+  "checked": "2026-12-10",
+  "verified": false,
+  "structures": {
+    "ADT_A01": {
+      "value": "MSH [{SFT}] EVN PID [PD1] [{ROL}] [{NK1}] PV1 [PV2] [{ROL}] [{DB1}] [{OBX}] [{AL1}] [{DG1}] [DRG] [{PR1 [{ROL}]}] [{GT1}] [{IN1 [IN2] [{IN3}] [{ROL}]}] [ACC] [UB1] [UB2] [PDA]",
+      "source": "HL7 v2.5.1 chapter 3, ADT_A01 structure (simplified, from memory)",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "ADT^A01": { "value": "ADT_A01", "source": "event A01 uses ADT_A01 (from memory)", "checked": "2026-12-10", "verified": false },
+    "ADT^A04": { "value": "ADT_A01", "source": "event A04 uses ADT_A01 (from memory)", "checked": "2026-12-10", "verified": false },
+    "ADT^A08": { "value": "ADT_A01", "source": "event A08 uses ADT_A01 (from memory)", "checked": "2026-12-10", "verified": false },
+    "ORU_R01": {
+      "value": "MSH [{SFT}] {[PID [PD1] [{NTE}] [{NK1}] [PV1 [PV2]]] {[ORC] OBR [{NTE}] [{TQ1 [{TQ2}]}] [CTD] [{OBX [{NTE}]}] [{FT1}] [{CTI}] [{SPM [{OBX}]}]}} [DSC]",
+      "source": "HL7 v2.5.1 chapter 7, ORU_R01 structure (simplified, from memory)",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "ORU^R01": { "value": "ORU_R01", "source": "event R01 uses ORU_R01 (from memory)", "checked": "2026-12-10", "verified": false },
+    "ORM_O01": {
+      "value": "MSH [{NTE}] [PID [PD1] [{NTE}] [PV1 [PV2]] [{IN1 [IN2] [IN3]}] [GT1] [{AL1}]] {ORC [OBR [{NTE}] [{DG1}] [{OBX [{NTE}]}]] [{FT1}] [{CTI}] [BLG]}",
+      "source": "HL7 v2.5.1 chapter 4, ORM_O01 structure (simplified, from memory)",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "ORM^O01": { "value": "ORM_O01", "source": "event O01 uses ORM_O01 (from memory)", "checked": "2026-12-10", "verified": false },
+    "SIU_S12": {
+      "value": "MSH SCH [{TQ1}] [{NTE}] [{PID [PD1] [PV1] [PV2] [{OBX}] [{DG1}]}] {RGS [{AIS [{NTE}]}] [{AIG [{NTE}]}] [{AIL [{NTE}]}] [{AIP [{NTE}]}]}",
+      "source": "HL7 v2.5.1 chapter 10, SIU_S12 structure (simplified, from memory)",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "SIU^S12": { "value": "SIU_S12", "source": "event S12 uses SIU_S12 (from memory)", "checked": "2026-12-10", "verified": false },
+    "ACK": {
+      "value": "MSH [{SFT}] MSA [{ERR}]",
+      "source": "HL7 v2.5.1 chapter 2, general acknowledgment (simplified, from memory)",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

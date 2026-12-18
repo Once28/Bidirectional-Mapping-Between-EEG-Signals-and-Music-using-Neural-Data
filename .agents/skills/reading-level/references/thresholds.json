@@ -1,0 +1,50 @@
+{
+  "about": "Limits reading_level.py uses when the matching option is not given. The target grade is never taken from here: the user sets it with --target-grade. Every value is an mstack starting point, not a legal limit; change it to match your own style guide.",
+  "max_sentence_words": {
+    "value": 25,
+    "unit": "words",
+    "source": "mstack default. Plain-language guides commonly suggest short sentences, with figures between 15 and 25 words; 25 is the loosest common figure. Override with --max-sentence-words.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "paragraph_margin": {
+    "value": 2,
+    "unit": "grade levels above the target",
+    "source": "mstack default. One paragraph's score swings more than a whole document's, so a paragraph fails only when it is this far above the target. Override with --paragraph-margin.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "min_paragraph_words": {
+    "value": 30,
+    "unit": "words",
+    "source": "mstack default. Paragraphs shorter than this are not scored for grade; their sentences and words are still checked.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "min_document_words": {
+    "value": 100,
+    "unit": "words",
+    "source": "mstack default. Readability formulas are unreliable on very short texts; below this the document grade is not verified.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "passive_warn_percent": {
+    "value": 10,
+    "unit": "percent of sentences",
+    "source": "mstack default. Passive voice is found by a rule of thumb (a form of 'to be' or 'get' before a past participle), so it warns and never fails.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "fk_grade_formula": {
+    "value": "0.39 * (words / sentences) + 11.8 * (syllables / words) - 15.59",
+    "source": "Flesch-Kincaid grade level, Kincaid, Fishburne, Rogers and Chissom, 1975 (US Navy research report). Written from memory, not read in the primary source during this work.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "flesch_ease_formula": {
+    "value": "206.835 - 1.015 * (words / sentences) - 84.6 * (syllables / words)",
+    "source": "Flesch reading ease, Rudolf Flesch, 1948. Written from memory, not read in the primary source during this work.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

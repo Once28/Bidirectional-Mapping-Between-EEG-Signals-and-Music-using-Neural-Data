@@ -1,0 +1,20 @@
+{
+  "about": "Defaults ledger_balance.py reads. These are mstack's own choices for the arithmetic, not a rule from any accounting standard. Change them per run with the command-line options.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "tolerance": {
+    "value": "0.00",
+    "unit": "currency units",
+    "meaning": "largest debit-credit or trial balance difference accepted; double entry balances exactly, so the default accepts none",
+    "source": "mstack default (double-entry principle: debits equal credits), not a published threshold",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "inactive_markers": {
+    "value": ["no", "n", "false", "0", "inactive", "closed", "blocked", "disabled"],
+    "meaning": "values in the chart of accounts' active or status column that mark an account as not open for posting",
+    "source": "mstack default; match it to your own accounting system's export",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

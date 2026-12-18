@@ -1,0 +1,222 @@
+{
+  "about": "Rounding bands for declared values, per rule set. Bands are read in order; the first whose 'below' is above the value applies. 'show' is the fixed text to declare (0, <1, <5); 'step' rounds to the nearest step, half up. Written from memory: verified false.",
+  "sets": {
+    "US-FDA-101.9": {
+      "about": "Example modelled on US FDA 21 CFR 101.9(c) rounding rules (from memory).",
+      "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+      "checked": "2026-12-10",
+      "verified": false,
+      "nutrients": {
+        "calories": {
+          "value": [
+            {
+              "below": "5",
+              "show": "0"
+            },
+            {
+              "below": "50",
+              "step": "5"
+            },
+            {
+              "step": "10"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "kcal"
+        },
+        "total_fat": {
+          "value": [
+            {
+              "below": "0.5",
+              "show": "0"
+            },
+            {
+              "below": "5",
+              "step": "0.5"
+            },
+            {
+              "step": "1"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "saturated_fat": {
+          "value": [
+            {
+              "below": "0.5",
+              "show": "0"
+            },
+            {
+              "below": "5",
+              "step": "0.5"
+            },
+            {
+              "step": "1"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "trans_fat": {
+          "value": [
+            {
+              "below": "0.5",
+              "show": "0"
+            },
+            {
+              "below": "5",
+              "step": "0.5"
+            },
+            {
+              "step": "1"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "cholesterol": {
+          "value": [
+            {
+              "below": "2",
+              "show": "0"
+            },
+            {
+              "below": "5",
+              "show": "<5"
+            },
+            {
+              "step": "5"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": [
+            {
+              "below": "5",
+              "show": "0"
+            },
+            {
+              "below": "140",
+              "step": "5"
+            },
+            {
+              "step": "10"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "mg"
+        },
+        "total_carbohydrate": {
+          "value": [
+            {
+              "below": "0.5",
+              "show": "0"
+            },
+            {
+              "below": "1",
+              "show": "<1"
+            },
+            {
+              "step": "1"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "dietary_fiber": {
+          "value": [
+            {
+              "below": "0.5",
+              "show": "0"
+            },
+            {
+              "below": "1",
+              "show": "<1"
+            },
+            {
+              "step": "1"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "total_sugars": {
+          "value": [
+            {
+              "below": "0.5",
+              "show": "0"
+            },
+            {
+              "below": "1",
+              "show": "<1"
+            },
+            {
+              "step": "1"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "added_sugars": {
+          "value": [
+            {
+              "below": "0.5",
+              "show": "0"
+            },
+            {
+              "below": "1",
+              "show": "<1"
+            },
+            {
+              "step": "1"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "protein": {
+          "value": [
+            {
+              "below": "0.5",
+              "show": "0"
+            },
+            {
+              "below": "1",
+              "show": "<1"
+            },
+            {
+              "step": "1"
+            }
+          ],
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        }
+      }
+    }
+  }
+}

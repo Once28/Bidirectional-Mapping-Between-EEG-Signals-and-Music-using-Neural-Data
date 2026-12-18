@@ -1,0 +1,29 @@
+{
+  "about": "What order_flow_test.py treats as a test store and as a test card. Both lists are small examples the user can replace with their own file through --safety. They are not complete official lists.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "local_hosts": {
+    "value": ["localhost", "127.0.0.1", "::1"],
+    "source": "mstack default: loopback addresses",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "local_suffixes": {
+    "value": [".localhost", ".test"],
+    "source": "mstack default: names reserved for local and testing use (RFC 2606 and RFC 6761, from memory)",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "test_labels": {
+    "value": ["staging", "stage", "dev", "test", "qa", "sandbox", "preview", "uat"],
+    "source": "mstack default: host name labels that commonly mark a test environment. A label is one dot-separated part, so staging.shop.example.com matches and devshop.example.com does not.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "test_cards": {
+    "value": ["4242424242424242", "4000000000000002", "5555555555554444", "378282246310005", "4111111111111111"],
+    "source": "Published test card numbers of common payment providers' test modes (Stripe testing page and similar), written from memory. Replace with the list your provider publishes.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

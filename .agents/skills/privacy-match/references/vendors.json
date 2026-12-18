@@ -1,0 +1,31 @@
+{
+  "about": "Example map of third-party SDKs and services privacy_match.py looks for in source code. A small starter set, not a complete list of every vendor: add your own entries, or pass a file in the same format with --vendors. 'imports' are text matched in import, require, script src and dependency lines; 'hosts' are domains (a subdomain also matches); 'keys' are regular expressions for public keys or ids in code; 'names' are the words the policy can use to name the vendor; 'kind' is what the vendor does, and its words (see kinds) count against a policy sentence that says the app does not do it.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "kinds": {
+    "value": {
+      "analytics": ["analytics", "tracking", "trackers", "track"],
+      "error reports": ["error reports", "error reporting", "crash reports", "crash reporting", "diagnostics"],
+      "payments": ["payment processor", "payment provider", "online payments"],
+      "advertising": ["advertising", "ads", "ad networks", "pixel"],
+      "support chat": ["support chat", "live chat", "chat"],
+      "email delivery": ["email provider", "email delivery", "transactional email"]
+    },
+    "source": "mstack default wording",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "vendors": {
+    "Google Analytics": {"value": {"kind": "analytics", "names": ["Google Analytics", "GA4"], "imports": ["react-ga", "react-ga4", "gtag(", "googletagmanager.com/gtag", "@next/third-parties/google"], "hosts": ["google-analytics.com", "googletagmanager.com"], "keys": ["\\bG-[A-Z0-9]{6,12}\\b", "\\bUA-\\d{4,10}-\\d{1,4}\\b"]}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "PostHog": {"value": {"kind": "analytics", "names": ["PostHog"], "imports": ["posthog-js", "posthog-node", "posthog-react-native", "import posthog", "from posthog"], "hosts": ["posthog.com"], "keys": ["\\bphc_[A-Za-z0-9]{20,}\\b"]}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Mixpanel": {"value": {"kind": "analytics", "names": ["Mixpanel"], "imports": ["mixpanel-browser", "mixpanel"], "hosts": ["mixpanel.com"], "keys": []}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Amplitude": {"value": {"kind": "analytics", "names": ["Amplitude"], "imports": ["@amplitude/"], "hosts": ["amplitude.com"], "keys": []}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Segment": {"value": {"kind": "analytics", "names": ["Segment", "Twilio Segment"], "imports": ["@segment/analytics"], "hosts": ["segment.io", "segment.com"], "keys": []}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Hotjar": {"value": {"kind": "analytics", "names": ["Hotjar"], "imports": ["@hotjar/", "react-hotjar"], "hosts": ["hotjar.com"], "keys": []}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Sentry": {"value": {"kind": "error reports", "names": ["Sentry"], "imports": ["@sentry/", "sentry_sdk", "sentry-sdk", "Sentry.init"], "hosts": ["sentry.io"], "keys": []}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Stripe": {"value": {"kind": "payments", "names": ["Stripe"], "imports": ["@stripe/", "stripe"], "hosts": ["stripe.com"], "keys": ["\\bpk_(test|live)_[A-Za-z0-9]{10,}\\b"]}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Meta Pixel": {"value": {"kind": "advertising", "names": ["Meta Pixel", "Facebook Pixel", "Meta", "Facebook"], "imports": ["react-facebook-pixel", "fbq("], "hosts": ["connect.facebook.net", "facebook.com"], "keys": []}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Intercom": {"value": {"kind": "support chat", "names": ["Intercom"], "imports": ["@intercom/", "react-use-intercom"], "hosts": ["intercom.io", "intercomcdn.com"], "keys": []}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false},
+    "Resend": {"value": {"kind": "email delivery", "names": ["Resend"], "imports": ["resend"], "hosts": ["resend.com"], "keys": []}, "source": "package and host names as commonly published by the vendor; from memory", "checked": "2026-12-10", "verified": false}
+  }
+}

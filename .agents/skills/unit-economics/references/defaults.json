@@ -1,0 +1,9 @@
+{
+  "min_periods": {
+    "value": 3,
+    "unit": "periods",
+    "source": "mstack choice: fewer than three periods says too little about churn and payback",
+    "checked": "2026-12-10",
+    "verified": true
+  }
+}

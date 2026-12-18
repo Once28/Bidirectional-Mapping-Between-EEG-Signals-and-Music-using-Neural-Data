@@ -1,0 +1,38 @@
+{
+  "about": "Figures oee_report.py reads. The benchmarks are printed for comparison only and never fail a run. Replace them with your plant's own targets if you have them.",
+  "performance_tolerance_points": {
+    "value": 2,
+    "unit": "percentage points above 100% performance accepted before it is called impossible",
+    "source": "mstack choice: allows for an ideal cycle time rounded to whole seconds and for counts logged a minute late at a shift change; set 0 with --perf-tolerance 0 for exact logs",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "world_class_oee": {
+    "value": 85,
+    "unit": "percent",
+    "source": "the benchmark usually attributed to Seiichi Nakajima's TPM work (as 90% availability x 95% performance x 99.9% quality); quoted from secondary sources, not read in the original",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "world_class_availability": {
+    "value": 90,
+    "unit": "percent",
+    "source": "same secondary sources as world_class_oee",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "world_class_performance": {
+    "value": 95,
+    "unit": "percent",
+    "source": "same secondary sources as world_class_oee",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "world_class_quality": {
+    "value": 99.9,
+    "unit": "percent",
+    "source": "same secondary sources as world_class_oee",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "about": "Status words onboarding_check.py understands, lower case. Add the words your tracker uses. A status not listed here is reported as not verified, never read as done.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "done": {
+    "value": ["done", "complete", "completed", "yes", "true", "received", "issued", "signed", "shipped", "delivered"],
+    "source": "mstack default",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "open": {
+    "value": ["", "open", "todo", "to do", "pending", "in progress", "not started", "no", "false", "requested", "ordered", "blocked", "waiting"],
+    "source": "mstack default",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

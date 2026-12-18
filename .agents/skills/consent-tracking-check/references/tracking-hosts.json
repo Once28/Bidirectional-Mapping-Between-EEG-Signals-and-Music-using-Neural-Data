@@ -1,0 +1,197 @@
+{
+  "about": "Example list of tracking hosts read by consent_check.py. It is a small starting set, not a complete or official list. Replace or extend it with the hosts your own site loads (the script lists third-party hosts it saw that are not on the list). A value is a host (matches it and its subdomains) or host/path-prefix.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "categories": {
+    "analytics": {
+      "value": "fail",
+      "source": "mstack default: an analytics request before consent or after reject is a finding",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "advertising": {
+      "value": "fail",
+      "source": "mstack default: an advertising request before consent or after reject is a finding",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "tag-manager": {
+      "value": "warn",
+      "source": "mstack default: a tag manager loader before consent is common when it waits for consent itself; set to fail if yours does not",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  },
+  "hosts": [
+    {
+      "value": "google-analytics.com",
+      "category": "analytics",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "analytics.google.com",
+      "category": "analytics",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "googletagmanager.com",
+      "category": "tag-manager",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "doubleclick.net",
+      "category": "advertising",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "googleadservices.com",
+      "category": "advertising",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "facebook.com/tr",
+      "category": "advertising",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "connect.facebook.net",
+      "category": "advertising",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "analytics.tiktok.com",
+      "category": "advertising",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "bat.bing.com",
+      "category": "advertising",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "px.ads.linkedin.com",
+      "category": "advertising",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "snap.licdn.com",
+      "category": "advertising",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "clarity.ms",
+      "category": "analytics",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "hotjar.com",
+      "category": "analytics",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "plausible.io",
+      "category": "analytics",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures; some teams treat cookieless analytics as allowed: remove it if yours does",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  ],
+  "cookies": [
+    {
+      "value": "_ga",
+      "match": "prefix",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures (matches _ga and _ga_<id>)",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_gid",
+      "match": "exact",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_gcl_au",
+      "match": "exact",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_fbp",
+      "match": "exact",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_fbc",
+      "match": "exact",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_ttp",
+      "match": "exact",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_uetsid",
+      "match": "exact",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_uetvid",
+      "match": "exact",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_clck",
+      "match": "exact",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "_hjSessionUser",
+      "match": "prefix",
+      "source": "listed from memory as a commonly seen host for this vendor; check your own captures (matches _hjSessionUser_<id>)",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  ]
+}

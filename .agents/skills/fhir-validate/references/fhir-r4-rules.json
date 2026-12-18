@@ -1,0 +1,59 @@
+{
+  "about": "Rule data read by fhir_validate.py. A small, hand-picked subset of FHIR R4 (4.0.1) written from memory of the specification, not copied from it and not re-read for this file: every entry is verified false. Replace or extend entries with the ones your implementation guide or profiles require. This is not the full specification and not a profile.",
+  "fhir_version": { "value": "4.0.1", "source": "HL7 FHIR Release 4 (R4), version 4.0.1, https://hl7.org/fhir/R4/", "checked": "2026-12-10", "verified": false },
+  "required": {
+    "Bundle": { "value": ["type"], "source": "FHIR R4 Bundle: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false },
+    "Patient": { "value": [], "source": "FHIR R4 Patient: no element has minimum cardinality 1 in the base resource; profiles such as US Core add some", "checked": "2026-12-10", "verified": false },
+    "Practitioner": { "value": [], "source": "FHIR R4 Practitioner: no element has minimum cardinality 1 in the base resource", "checked": "2026-12-10", "verified": false },
+    "Organization": { "value": [], "source": "FHIR R4 Organization: no element has minimum cardinality 1 in the base resource", "checked": "2026-12-10", "verified": false },
+    "Observation": { "value": ["status", "code"], "source": "FHIR R4 Observation: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false },
+    "Encounter": { "value": ["status", "class"], "source": "FHIR R4 Encounter: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false },
+    "Condition": { "value": ["subject"], "source": "FHIR R4 Condition: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false },
+    "Procedure": { "value": ["status", "subject"], "source": "FHIR R4 Procedure: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false },
+    "DiagnosticReport": { "value": ["status", "code"], "source": "FHIR R4 DiagnosticReport: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false },
+    "MedicationRequest": { "value": ["status", "intent", "medication[x]", "subject"], "source": "FHIR R4 MedicationRequest: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false },
+    "Immunization": { "value": ["status", "vaccineCode", "patient", "occurrence[x]"], "source": "FHIR R4 Immunization: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false },
+    "AllergyIntolerance": { "value": ["patient"], "source": "FHIR R4 AllergyIntolerance: elements with minimum cardinality 1", "checked": "2026-12-10", "verified": false }
+  },
+  "value_sets": {
+    "Bundle.type": { "value": ["document", "message", "transaction", "transaction-response", "batch", "batch-response", "history", "searchset", "collection"], "source": "FHIR R4 BundleType (required binding)", "checked": "2026-12-10", "verified": false },
+    "Patient.gender": { "value": ["male", "female", "other", "unknown"], "source": "FHIR R4 AdministrativeGender (required binding)", "checked": "2026-12-10", "verified": false },
+    "Observation.status": { "value": ["registered", "preliminary", "final", "amended", "corrected", "cancelled", "entered-in-error", "unknown"], "source": "FHIR R4 ObservationStatus (required binding)", "checked": "2026-12-10", "verified": false },
+    "Encounter.status": { "value": ["planned", "arrived", "triaged", "in-progress", "onleave", "finished", "cancelled", "entered-in-error", "unknown"], "source": "FHIR R4 EncounterStatus (required binding)", "checked": "2026-12-10", "verified": false },
+    "Procedure.status": { "value": ["preparation", "in-progress", "not-done", "on-hold", "stopped", "completed", "entered-in-error", "unknown"], "source": "FHIR R4 EventStatus (required binding)", "checked": "2026-12-10", "verified": false },
+    "DiagnosticReport.status": { "value": ["registered", "partial", "preliminary", "final", "amended", "corrected", "appended", "cancelled", "entered-in-error", "unknown"], "source": "FHIR R4 DiagnosticReportStatus (required binding)", "checked": "2026-12-10", "verified": false },
+    "MedicationRequest.status": { "value": ["active", "on-hold", "cancelled", "completed", "entered-in-error", "stopped", "draft", "unknown"], "source": "FHIR R4 MedicationRequest status (required binding)", "checked": "2026-12-10", "verified": false },
+    "MedicationRequest.intent": { "value": ["proposal", "plan", "order", "original-order", "reflex-order", "filler-order", "instance-order", "option"], "source": "FHIR R4 MedicationRequest intent (required binding)", "checked": "2026-12-10", "verified": false },
+    "Immunization.status": { "value": ["completed", "entered-in-error", "not-done"], "source": "FHIR R4 Immunization status (required binding)", "checked": "2026-12-10", "verified": false }
+  },
+  "code_systems": {
+    "http://loinc.org": { "value": { "name": "LOINC", "pattern": "^(L[APG])?[0-9]{1,6}-[0-9]$" }, "source": "LOINC code shape: digits, a hyphen and one check digit (LA/LP/LG prefixes for answers, parts, groups); check digit not computed", "checked": "2026-12-10", "verified": false },
+    "http://snomed.info/sct": { "value": { "name": "SNOMED CT", "pattern": "^[1-9][0-9]{5,17}$" }, "source": "SNOMED CT concept id shape: 6 to 18 digits, no leading zero; Verhoeff check digit not computed", "checked": "2026-12-10", "verified": false },
+    "http://hl7.org/fhir/sid/icd-10-cm": { "value": { "name": "ICD-10-CM", "pattern": "^[A-Z][0-9][0-9A-Z](\\.[0-9A-Z]{1,4})?$" }, "source": "ICD-10-CM code shape: letter, digit, digit or letter, optional dot and up to four characters", "checked": "2026-12-10", "verified": false },
+    "http://hl7.org/fhir/sid/icd-10": { "value": { "name": "ICD-10 (WHO)", "pattern": "^[A-Z][0-9][0-9A-Z](\\.[0-9A-Z]{1,2})?$" }, "source": "WHO ICD-10 code shape: three characters, optional dot and one or two more", "checked": "2026-12-10", "verified": false },
+    "http://www.nlm.nih.gov/research/umls/rxnorm": { "value": { "name": "RxNorm", "pattern": "^[0-9]{1,8}$" }, "source": "RxNorm RXCUI: digits only", "checked": "2026-12-10", "verified": false },
+    "http://hl7.org/fhir/sid/cvx": { "value": { "name": "CVX", "pattern": "^[0-9]{1,3}$" }, "source": "CDC CVX vaccine code: one to three digits", "checked": "2026-12-10", "verified": false },
+    "http://unitsofmeasure.org": { "value": { "name": "UCUM", "pattern": "^\\S+$" }, "source": "UCUM unit expression: no spaces; the unit grammar itself is not checked", "checked": "2026-12-10", "verified": false },
+    "http://terminology.hl7.org/CodeSystem/observation-category": { "value": { "name": "Observation category", "pattern": "^[a-z-]+$" }, "source": "HL7 terminology: lower-case codes such as vital-signs, laboratory", "checked": "2026-12-10", "verified": false },
+    "http://terminology.hl7.org/CodeSystem/condition-clinical": { "value": { "name": "Condition clinical status", "pattern": "^(active|recurrence|relapse|inactive|remission|resolved)$" }, "source": "HL7 terminology: condition clinical status codes", "checked": "2026-12-10", "verified": false },
+    "http://terminology.hl7.org/CodeSystem/v3-ActCode": { "value": { "name": "v3 ActCode", "pattern": "^[A-Z_]+$" }, "source": "HL7 v3 ActCode: upper-case codes such as AMB, EMER, IMP", "checked": "2026-12-10", "verified": false }
+  },
+  "system_aliases": {
+    "http://www.loinc.org": { "value": "http://loinc.org", "source": "FHIR R4 names LOINC http://loinc.org", "checked": "2026-12-10", "verified": false },
+    "https://loinc.org": { "value": "http://loinc.org", "source": "FHIR R4 names LOINC http://loinc.org (http, not https)", "checked": "2026-12-10", "verified": false },
+    "LOINC": { "value": "http://loinc.org", "source": "a name, not a URI", "checked": "2026-12-10", "verified": false },
+    "urn:oid:2.16.840.1.113883.6.1": { "value": "http://loinc.org", "source": "LOINC OID; FHIR R4 uses the URL", "checked": "2026-12-10", "verified": false },
+    "http://snomed.org": { "value": "http://snomed.info/sct", "source": "FHIR R4 names SNOMED CT http://snomed.info/sct", "checked": "2026-12-10", "verified": false },
+    "http://snomed.info": { "value": "http://snomed.info/sct", "source": "FHIR R4 names SNOMED CT http://snomed.info/sct", "checked": "2026-12-10", "verified": false },
+    "SNOMED": { "value": "http://snomed.info/sct", "source": "a name, not a URI", "checked": "2026-12-10", "verified": false },
+    "SNOMED-CT": { "value": "http://snomed.info/sct", "source": "a name, not a URI", "checked": "2026-12-10", "verified": false },
+    "urn:oid:2.16.840.1.113883.6.96": { "value": "http://snomed.info/sct", "source": "SNOMED CT OID; FHIR R4 uses the URL", "checked": "2026-12-10", "verified": false },
+    "ICD-10-CM": { "value": "http://hl7.org/fhir/sid/icd-10-cm", "source": "a name, not a URI", "checked": "2026-12-10", "verified": false },
+    "http://hl7.org/fhir/sid/icd10cm": { "value": "http://hl7.org/fhir/sid/icd-10-cm", "source": "FHIR R4 names ICD-10-CM http://hl7.org/fhir/sid/icd-10-cm", "checked": "2026-12-10", "verified": false },
+    "urn:oid:2.16.840.1.113883.6.90": { "value": "http://hl7.org/fhir/sid/icd-10-cm", "source": "ICD-10-CM OID; FHIR R4 uses the URL", "checked": "2026-12-10", "verified": false },
+    "ICD-10": { "value": "http://hl7.org/fhir/sid/icd-10", "source": "a name, not a URI", "checked": "2026-12-10", "verified": false },
+    "RxNorm": { "value": "http://www.nlm.nih.gov/research/umls/rxnorm", "source": "a name, not a URI", "checked": "2026-12-10", "verified": false },
+    "urn:oid:2.16.840.1.113883.6.88": { "value": "http://www.nlm.nih.gov/research/umls/rxnorm", "source": "RxNorm OID; FHIR R4 uses the URL", "checked": "2026-12-10", "verified": false },
+    "http://unitsofmeasure.org/": { "value": "http://unitsofmeasure.org", "source": "FHIR R4 names UCUM http://unitsofmeasure.org (no trailing slash)", "checked": "2026-12-10", "verified": false }
+  }
+}

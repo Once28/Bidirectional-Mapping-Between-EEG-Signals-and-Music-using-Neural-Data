@@ -1,0 +1,30 @@
+{
+  "max_unthemed_percent": {
+    "value": 20,
+    "unit": "per cent of rows with text",
+    "source": "mstack default: above this share the theme map does not cover the feedback well enough for the counts to be read as the whole picture. Set your own with --max-unthemed.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "rise_points": {
+    "value": 10,
+    "unit": "percentage points of share, period against period",
+    "source": "mstack default for flagging a theme as RISE. Not a statistical test; small periods swing. Set your own with --rise-points.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "min_count": {
+    "value": 3,
+    "unit": "rows in the current period",
+    "source": "mstack default: a theme with fewer rows than this is not flagged as RISE, so one or two rows do not raise an alarm.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "samples": {
+    "value": 3,
+    "unit": "quotes per theme",
+    "source": "mstack default for the number of verbatim quotes printed per theme.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

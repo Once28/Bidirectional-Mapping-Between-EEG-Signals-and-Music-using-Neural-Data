@@ -1,0 +1,9 @@
+{
+  "relative_tolerance_percent": {
+    "value": "0.5",
+    "unit": "percent of the recomputed figure",
+    "source": "mstack default, not from any standard: the largest gap between a stated and a recomputed figure accepted as rounding. A stated figure also gets half a unit of its last written decimal. Change with --tolerance.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

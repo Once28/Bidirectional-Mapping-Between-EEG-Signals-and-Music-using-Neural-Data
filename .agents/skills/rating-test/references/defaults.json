@@ -1,0 +1,17 @@
+{
+  "about": "Defaults read by rating_test.py. Replace them with the tolerance your pricing or actuarial team agreed for the rating engine under test.",
+  "tolerance_abs": {
+    "value": "0.01",
+    "unit": "currency units per case",
+    "source": "mstack default: one cent of rounding, so per-step rounding differences show as info rather than failures. Not taken from any regulator or rate filing.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "tolerance_pct": {
+    "value": null,
+    "unit": "percent of expected premium",
+    "source": "mstack default: off. Some teams allow a percentage band; pass --tolerance-pct with the figure they agreed.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

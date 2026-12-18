@@ -1,0 +1,31 @@
+{
+  "about": "Example UTM rules in the format utm_check.py reads with --rules. The required parameters and the lower-case default are the script's own defaults. The allowed source and medium lists are a small made-up example of a team naming plan, not an official list: replace them with your own plan before relying on the allowed-values check.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "required": {
+    "value": ["utm_source", "utm_medium", "utm_campaign"],
+    "source": "mstack default: the three parameters most analytics tools need to attribute a visit to a campaign. Google's campaign URL builder marks source, medium and campaign name as the main fields; not re-read for this file.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "casing": {
+    "value": "lower",
+    "source": "mstack default: many analytics tools treat 'Email' and 'email' as different values, so one casing keeps reports in one row. Set 'upper' or 'any' if your plan differs.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "allowed": {
+    "utm_source": {
+      "value": ["google", "bing", "facebook", "instagram", "linkedin", "newsletter", "partner"],
+      "source": "made-up example naming plan; replace with your team's list",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "utm_medium": {
+      "value": ["cpc", "display", "email", "social", "paid_social", "affiliate", "referral"],
+      "source": "made-up example naming plan; replace with your team's list. Some analytics tools group channels by medium, so check your tool's own channel rules.",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

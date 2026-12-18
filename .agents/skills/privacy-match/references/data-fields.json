@@ -1,0 +1,18 @@
+{
+  "about": "Example map of personal data categories privacy_match.py looks for. 'form' is a regular expression matched against the name, id, type and autocomplete of <input>, <select> and <textarea> fields; 'code' is a regular expression matched against code lines (device APIs, request fields); 'policy' are the words that name the category in a privacy policy. A starter set: add the fields your app uses. 'any' lists the phrases that cover every category in a sentence that says nothing is collected.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "any": {"value": ["personal data", "personal information", "any data", "any information", "personally identifiable information"], "source": "mstack default wording", "checked": "2026-12-10", "verified": false},
+  "categories": {
+    "email address": {"value": {"form": "e-?mail", "code": "\\b(user_?email|email_?address)\\b", "policy": ["email", "e-mail", "email address"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "phone number": {"value": {"form": "^tel$|phone|mobile|^tel-", "code": "\\bphone_?number\\b", "policy": ["phone", "telephone", "mobile number", "phone number"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "name": {"value": {"form": "^(name|full_?name|first_?name|last_?name|given-name|family-name|surname)$", "code": "", "policy": ["your name", "full name", "first name", "last name", "name"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "postal address": {"value": {"form": "street|address-line|postcode|postal|zip|^city$|^address$", "code": "", "policy": ["postal address", "mailing address", "home address", "street address", "shipping address", "billing address"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "date of birth": {"value": {"form": "birth|^dob$|bday", "code": "\\b(date_?of_?birth|birth_?date|dob)\\b", "policy": ["date of birth", "birthday", "birth date", "age"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "payment card": {"value": {"form": "cc-number|card_?number|^cvc$|^cvv$|cc-csc", "code": "", "policy": ["card", "payment details", "payment information", "card number"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "precise location": {"value": {"form": "", "code": "navigator\\.geolocation|getCurrentPosition|watchPosition|CLLocationManager|ACCESS_FINE_LOCATION|ACCESS_COARSE_LOCATION", "policy": ["location", "geolocation", "GPS"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "camera or microphone": {"value": {"form": "", "code": "getUserMedia|AVCaptureDevice|android\\.permission\\.(CAMERA|RECORD_AUDIO)", "policy": ["camera", "microphone", "audio", "video", "photos"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "contacts": {"value": {"form": "", "code": "CNContactStore|READ_CONTACTS|navigator\\.contacts", "policy": ["contacts", "address book"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false},
+    "IP address": {"value": {"form": "", "code": "x-forwarded-for|request\\.remote_addr|\\breq\\.ip\\b|\\breq\\.ips\\b|REMOTE_ADDR", "policy": ["IP address", "IP addresses", "IP"]}, "source": "mstack default", "checked": "2026-12-10", "verified": false}
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "about": "Example flow for a made-up store (paths, SKUs, prices and the 10% tax are invented). Replace paths, fields and expected amounts with your store's own. Keep a refund call and a call marked final.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "name": "guest checkout with a full refund",
+  "steps": [
+    {
+      "name": "create cart",
+      "method": "POST",
+      "path": "/cart",
+      "body": {},
+      "expect": {
+        "status": 201,
+        "exists": [
+          "$.cart_id"
+        ]
+      },
+      "capture": {
+        "cart": "$.cart_id"
+      }
+    },
+    {
+      "name": "add two tees",
+      "method": "POST",
+      "path": "/cart/{{cart}}/items",
+      "body": {
+        "sku": "TEE-1",
+        "qty": 2
+      },
+      "expect": {
+        "status": 201,
+        "money": {
+          "$.lines[0].line_total": "39.98"
+        }
+      }
+    },
+    {
+      "name": "add a mug",
+      "method": "POST",
+      "path": "/cart/{{cart}}/items",
+      "body": {
+        "sku": "MUG-2",
+        "qty": 1
+      },
+      "expect": {
+        "status": 201,
+        "money": {
+          "$.lines[1].line_total": "8.50"
+        }
+      }
+    },
+    {
+      "name": "checkout",
+      "method": "POST",
+      "path": "/cart/{{cart}}/checkout",
+      "body": {
+        "email": "buyer@example.com",
+        "card": "4242424242424242"
+      },
+      "expect": {
+        "status": 201,
+        "equals": {
+          "$.status": "paid"
+        },
+        "money": {
+          "$.subtotal": "48.48",
+          "$.shipping": "5.00",
+          "$.tax": "4.85"
+        },
+        "sums": [
+          {
+            "parts": [
+              "$.lines[*].line_total",
+              "$.shipping",
+              "$.tax"
+            ],
+            "equals": "$.total"
+          }
+        ]
+      },
+      "capture": {
+        "order": "$.order_id",
+        "total": "$.total"
+      }
+    },
+    {
+      "name": "confirmation",
+      "method": "GET",
+      "path": "/orders/{{order}}",
+      "expect": {
+        "status": 200,
+        "equals": {
+          "$.status": "paid"
+        },
+        "money": {
+          "$.total": "58.33"
+        }
+      }
+    },
+    {
+      "name": "full refund",
+      "refund": true,
+      "method": "POST",
+      "path": "/orders/{{order}}/refunds",
+      "body": {
+        "amount": "{{total}}"
+      },
+      "expect": {
+        "status": 201,
+        "money": {
+          "$.amount": "{{total}}"
+        }
+      }
+    },
+    {
+      "name": "final order state",
+      "final": true,
+      "method": "GET",
+      "path": "/orders/{{order}}",
+      "expect": {
+        "status": 200,
+        "equals": {
+          "$.status": "refunded"
+        },
+        "money": {
+          "$.refunded_total": "{{total}}"
+        }
+      }
+    }
+  ]
+}

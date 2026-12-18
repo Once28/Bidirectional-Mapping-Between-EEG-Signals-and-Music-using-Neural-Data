@@ -1,0 +1,15 @@
+{
+  "about": "Small example set of report labels and the source column names they may stand for. weekly_report.py tries the label itself first, then these. Add your own labels here in a copy, or use --map for one run.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "aliases": {
+    "weekly_active_users": { "value": ["WAU", "Active users", "Weekly actives"], "source": "made-up example set", "checked": "2026-12-10", "verified": false },
+    "revenue": { "value": ["Sales revenue", "Revenue this week", "Bookings"], "source": "made-up example set", "checked": "2026-12-10", "verified": false },
+    "expenses": { "value": ["Spend", "Costs", "Burn"], "source": "made-up example set", "checked": "2026-12-10", "verified": false },
+    "cash": { "value": ["Cash in bank", "Cash balance"], "source": "made-up example set", "checked": "2026-12-10", "verified": false },
+    "tickets_opened": { "value": ["New tickets", "Tickets in"], "source": "made-up example set", "checked": "2026-12-10", "verified": false },
+    "tickets_closed": { "value": ["Tickets solved", "Tickets out"], "source": "made-up example set", "checked": "2026-12-10", "verified": false },
+    "new_deals": { "value": ["Deals won", "Closed won"], "source": "made-up example set", "checked": "2026-12-10", "verified": false },
+    "signups": { "value": ["Sign-ups", "New signups"], "source": "made-up example set", "checked": "2026-12-10", "verified": false }
+  }
+}

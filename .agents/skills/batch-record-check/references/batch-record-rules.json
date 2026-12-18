@@ -1,0 +1,32 @@
+{
+  "rule_set": {
+    "value": "US 21 CFR Part 211 (section 211.186 master records, 211.188 batch production and control records, 211.192 review and investigation of discrepancies) and EU GMP Volume 4 Part I Chapter 4 Documentation (2011 revision, sections 4.20 and 4.21 batch processing records)",
+    "source": "US FDA 21 CFR Part 211 and EudraLex Volume 4 Chapter 4. Read from memory, not re-read for this file; check the current text before relying on it.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "second_person_required_values": {
+    "value": ["y", "yes", "true", "1", "x", "required", "critical"],
+    "source": "mstack example: cell values in a verification-required column that mean a second person checks the step. Which steps need a second person is set by your master batch record, not by this list.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "performed_status_values": {
+    "value": ["done", "complete", "completed", "performed", "pass", "passed", "ok", "yes", "y"],
+    "source": "mstack example: status values that mean the step was carried out. Replace with the status words of your MES or paper record.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "not_applicable_status_values": {
+    "value": ["n/a", "na", "not applicable"],
+    "source": "mstack example: status values that mean the step was not applicable. Such a step needs a comment or a deviation reference explaining why.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "deviation_reference_pattern": {
+    "value": "^[A-Z]{2,5}-?[0-9]{2,}([-/][0-9A-Z]+)*$",
+    "source": "mstack example pattern for a deviation reference such as DEV-0042 or NC-2026-017. A reference that does not match is a warning, not a failure. Replace with your quality system's numbering.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

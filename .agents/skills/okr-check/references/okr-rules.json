@@ -1,0 +1,22 @@
+{
+  "progress_tolerance_points": {
+    "value": 1,
+    "unit": "percentage points",
+    "source": "mstack default: the gap allowed between a stated progress % and (current - start) / (target - start) x 100, to absorb rounding. Not from any OKR standard; set your own with --tolerance.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "source_tolerance": {
+    "value": 0,
+    "unit": "same unit as the metric",
+    "source": "mstack default: a current value in the OKR file has to equal the value in the source metrics file exactly.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "required_fields": {
+    "value": ["key_result", "target", "unit", "owner", "due_date"],
+    "source": "mstack default: what a key result needs before it can be called measurable and owned. Start and current are needed to recompute progress.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

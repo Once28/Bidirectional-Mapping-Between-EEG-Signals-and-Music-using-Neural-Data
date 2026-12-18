@@ -1,0 +1,29 @@
+{
+  "about": "Run rules and control chart constants read by spc_check.py. Written from common SPC textbooks and handbooks from memory, not re-read in a primary source during this work, so every entry is marked verified false. Check them against your own quality manual (or the Western Electric Statistical Quality Control Handbook, 1956, and ASTM E2587 / ISO 7870-2 tables) and replace this file if your plant uses other rules.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "rules": {
+    "1": { "value": { "window": 1, "count": 1, "beyond_sigma": 3 }, "text": "one point beyond 3 sigma (outside a control limit)", "source": "Western Electric Statistical Quality Control Handbook (1956), rule 1, as commonly quoted", "checked": "2026-12-10", "verified": false },
+    "2": { "value": { "window": 3, "count": 2, "beyond_sigma": 2 }, "text": "2 of 3 points in a row beyond 2 sigma on the same side", "source": "Western Electric Statistical Quality Control Handbook (1956), rule 2, as commonly quoted", "checked": "2026-12-10", "verified": false },
+    "3": { "value": { "window": 5, "count": 4, "beyond_sigma": 1 }, "text": "4 of 5 points in a row beyond 1 sigma on the same side", "source": "Western Electric Statistical Quality Control Handbook (1956), rule 3, as commonly quoted", "checked": "2026-12-10", "verified": false },
+    "4": { "value": { "window": 8, "count": 8, "beyond_sigma": 0 }, "text": "8 points in a row on the same side of the centre line", "source": "Western Electric Statistical Quality Control Handbook (1956), rule 4, as commonly quoted", "checked": "2026-12-10", "verified": false }
+  },
+  "min_points_for_limits": { "value": 20, "unit": "points or subgroups", "source": "common SPC guidance: compute limits from 20 to 25 subgroups", "checked": "2026-12-10", "verified": false },
+  "constants": {
+    "about": "Per subgroup size n: d2 (sigma = R-bar / d2), A2 (X-bar limits = X-bar-bar +/- A2 R-bar), D3 and D4 (R chart limits). For individuals the moving range of 2 uses the n = 2 row.",
+    "source": "standard tables of control chart constants (for example ASTM E2587), from memory",
+    "checked": "2026-12-10",
+    "verified": false,
+    "value": {
+      "2":  { "d2": 1.128, "A2": 1.880, "D3": 0,     "D4": 3.267 },
+      "3":  { "d2": 1.693, "A2": 1.023, "D3": 0,     "D4": 2.574 },
+      "4":  { "d2": 2.059, "A2": 0.729, "D3": 0,     "D4": 2.282 },
+      "5":  { "d2": 2.326, "A2": 0.577, "D3": 0,     "D4": 2.114 },
+      "6":  { "d2": 2.534, "A2": 0.483, "D3": 0,     "D4": 2.004 },
+      "7":  { "d2": 2.704, "A2": 0.419, "D3": 0.076, "D4": 1.924 },
+      "8":  { "d2": 2.847, "A2": 0.373, "D3": 0.136, "D4": 1.864 },
+      "9":  { "d2": 2.970, "A2": 0.337, "D3": 0.184, "D4": 1.816 },
+      "10": { "d2": 3.078, "A2": 0.308, "D3": 0.223, "D4": 1.777 }
+    }
+  }
+}

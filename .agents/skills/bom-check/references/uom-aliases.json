@@ -1,0 +1,16 @@
+{
+  "about": "Spellings of a unit of measure that bom_check.py treats as the same unit before it compares a BOM line with the item master. This is a small example set; replace or extend it with your own company's unit list. Two spellings are only merged when they mean the same unit; no conversion factor is ever applied (a BOM line in M against an item in FT stays a mismatch).",
+  "checked": "2026-12-10",
+  "verified": false,
+  "aliases": {
+    "EA": { "value": ["EA", "EACH", "PC", "PCS", "PCE", "UNIT", "UNITS", "NOS"], "source": "mstack example set; PC and EA are often but not always the same in a given company", "checked": "2026-12-10", "verified": false },
+    "KG": { "value": ["KG", "KGS", "KILOGRAM", "KILOGRAMS"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "G": { "value": ["G", "GR", "GRAM", "GRAMS"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "M": { "value": ["M", "MTR", "METER", "METRE", "METERS", "METRES"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "MM": { "value": ["MM", "MILLIMETER", "MILLIMETRE"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "FT": { "value": ["FT", "FOOT", "FEET"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "L": { "value": ["L", "LTR", "LITER", "LITRE", "LITERS", "LITRES"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "ML": { "value": ["ML", "MILLILITER", "MILLILITRE"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "SET": { "value": ["SET", "SETS", "KIT"], "source": "mstack example set", "checked": "2026-12-10", "verified": false }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "about": "Default receipt threshold read by donation_reconcile.py. A gift at or above this amount needs a receipt id in the donor database. Replace it with the rule that applies to your organisation (country, tax status, your own policy) or pass --threshold.",
+  "threshold": {
+    "value": "250",
+    "unit": "currency units of the gifts (USD in the example rule)",
+    "rule_name": "US IRS Publication 1771 (Rev. 3-2016)",
+    "rule_set": "US IRS Publication 1771, Charitable Contributions: Substantiation and Disclosure Requirements (Rev. 3-2016): a donor needs a contemporaneous written acknowledgment for any single contribution of $250 or more",
+    "source": "https://www.irs.gov/pub/irs-pdf/p1771.pdf (written from memory, not read during this work)",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "quid_pro_quo": {
+    "value": "75",
+    "unit": "USD",
+    "rule_set": "US IRS Publication 1771 (Rev. 3-2016): a written disclosure statement is due for a quid pro quo payment over $75. Listed for reference only; the script does not check it.",
+    "source": "https://www.irs.gov/pub/irs-pdf/p1771.pdf (written from memory, not read during this work)",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

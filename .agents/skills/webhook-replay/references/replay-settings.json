@@ -1,0 +1,50 @@
+{
+  "about": "Settings webhook_replay.py reads: signature schemes it can sign with, the default timestamp tolerance and the response codes it accepts. The schemes are generic shapes modelled on common providers; they are not copies of any provider's specification. Check your provider's own documentation and pass --scheme, --header and --tolerance to match it.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "schemes": {
+    "t-v1": {
+      "value": {"header": "Webhook-Signature", "format": "t=<unix seconds>,v1=<hex HMAC-SHA256 of '<t>.<raw body>'>", "signed_timestamp": true},
+      "source": "generic timestamp-plus-signature header, in the style several card processors use; written from memory",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "hex-body": {
+      "value": {"header": "X-Signature", "format": "<hex HMAC-SHA256 of the raw body>", "signed_timestamp": false},
+      "source": "generic body-only HMAC header; written from memory",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "base64-body": {
+      "value": {"header": "X-Signature", "format": "<base64 HMAC-SHA256 of the raw body>", "signed_timestamp": false},
+      "source": "generic body-only HMAC header, base64 encoded, in the style some commerce platforms use; written from memory",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  },
+  "tolerance_seconds": {
+    "value": 300,
+    "unit": "seconds",
+    "source": "a common default for how old a signed timestamp may be; written from memory, set your provider's value with --tolerance",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "accept_codes": {
+    "value": "200-299",
+    "source": "providers treat any 2xx as delivered and retry on anything else; written from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "reject_codes": {
+    "value": "400-499",
+    "source": "a forged or stale event should get a 4xx; a 5xx makes providers retry it; written from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "duplicate_codes": {
+    "value": "200-299 or 409",
+    "source": "a redelivered event should be acknowledged without being applied again; written from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

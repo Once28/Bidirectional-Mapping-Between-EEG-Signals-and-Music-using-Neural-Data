@@ -1,0 +1,21 @@
+{
+  "about": "Units price_pack_check.py understands, each with its base unit and factor. Sizes are turned into the base unit before price per unit is compared. Add a unit here only with its exact factor.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "units": {
+    "mg": { "value": { "base": "g", "factor": "0.001" }, "source": "SI prefix definition, written from memory", "checked": "2026-12-10", "verified": false },
+    "g": { "value": { "base": "g", "factor": "1" }, "source": "SI base for mass in this file", "checked": "2026-12-10", "verified": false },
+    "kg": { "value": { "base": "g", "factor": "1000" }, "source": "SI prefix definition, written from memory", "checked": "2026-12-10", "verified": false },
+    "ml": { "value": { "base": "ml", "factor": "1" }, "source": "base for volume in this file", "checked": "2026-12-10", "verified": false },
+    "cl": { "value": { "base": "ml", "factor": "10" }, "source": "SI prefix definition, written from memory", "checked": "2026-12-10", "verified": false },
+    "l": { "value": { "base": "ml", "factor": "1000" }, "source": "SI prefix definition, written from memory", "checked": "2026-12-10", "verified": false },
+    "ct": { "value": { "base": "ct", "factor": "1" }, "source": "count of items", "checked": "2026-12-10", "verified": false },
+    "each": { "value": { "base": "ct", "factor": "1" }, "source": "count of items", "checked": "2026-12-10", "verified": false },
+    "pcs": { "value": { "base": "ct", "factor": "1" }, "source": "count of items", "checked": "2026-12-10", "verified": false }
+  },
+  "per": {
+    "g": { "value": "100", "source": "display choice: price per 100 g", "checked": "2026-12-10", "verified": false },
+    "ml": { "value": "100", "source": "display choice: price per 100 ml", "checked": "2026-12-10", "verified": false },
+    "ct": { "value": "1", "source": "display choice: price per item", "checked": "2026-12-10", "verified": false }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "about": "Example rule table for retail_claim_check.py. EU-EXAMPLE follows the shape of the EU nutrition claim thresholds as remembered, not re-read; DEMO is made up for tests. Replace this file with your market's rule table, confirmed by your regulatory reviewer. Nutrient fields are per 100 g (solid) or per 100 ml (liquid) as sold.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "markets": {
+    "EU-EXAMPLE": {
+      "source": "Shape of Regulation (EC) No 1924/2006 Annex (nutrition claims) and Regulation (EU) 2018/848 (organic), from memory; not read in the primary source on 2026-12-10",
+      "claims": {
+        "low fat": { "id": "EU-EX-LOWFAT", "conditions": [
+          { "field": "fat_g", "op": "<=", "value": "3", "form": "solid", "source": "Reg (EC) 1924/2006 Annex, low fat (from memory)", "checked": "2026-12-10", "verified": false },
+          { "field": "fat_g", "op": "<=", "value": "1.5", "form": "liquid", "source": "Reg (EC) 1924/2006 Annex, low fat (from memory)", "checked": "2026-12-10", "verified": false }
+        ] },
+        "fat free": { "id": "EU-EX-FATFREE", "conditions": [
+          { "field": "fat_g", "op": "<=", "value": "0.5", "source": "Reg (EC) 1924/2006 Annex, fat-free (from memory)", "checked": "2026-12-10", "verified": false }
+        ] },
+        "low sugar": { "id": "EU-EX-LOWSUGAR", "conditions": [
+          { "field": "sugars_g", "op": "<=", "value": "5", "form": "solid", "source": "Reg (EC) 1924/2006 Annex, low sugars (from memory)", "checked": "2026-12-10", "verified": false },
+          { "field": "sugars_g", "op": "<=", "value": "2.5", "form": "liquid", "source": "Reg (EC) 1924/2006 Annex, low sugars (from memory)", "checked": "2026-12-10", "verified": false }
+        ] },
+        "sugar free": { "id": "EU-EX-SUGARFREE", "conditions": [
+          { "field": "sugars_g", "op": "<=", "value": "0.5", "source": "Reg (EC) 1924/2006 Annex, sugars-free (from memory)", "checked": "2026-12-10", "verified": false }
+        ] },
+        "organic": { "id": "EU-EX-ORGANIC", "conditions": [
+          { "field": "organic_pct", "op": ">=", "value": "95", "source": "Reg (EU) 2018/848, share of organic agricultural ingredients (from memory)", "checked": "2026-12-10", "verified": false }
+        ] },
+        "natural": { "id": "EU-EX-NATURAL", "conditions": [
+          { "field": "artificial_additives", "op": "==", "value": "no", "source": "example house rule; no single legal definition of natural is assumed here", "checked": "2026-12-10", "verified": false }
+        ] },
+        "recyclable": { "id": "EU-EX-RECYCLABLE", "conditions": [
+          { "field": "materials", "op": "all_in", "value": ["PET", "HDPE", "PP", "glass", "aluminium", "steel", "paper", "cardboard"], "source": "example list of widely collected materials; replace with your market's collection scheme", "checked": "2026-12-10", "verified": false }
+        ] }
+      }
+    },
+    "DEMO": {
+      "source": "made up for tests and examples; not any real market",
+      "claims": {
+        "low fat": { "id": "DEMO-LOWFAT", "conditions": [
+          { "field": "fat_g", "op": "<=", "value": "2", "source": "made-up example", "checked": "2026-12-10", "verified": false }
+        ] },
+        "natural": { "id": "DEMO-NATURAL", "conditions": [
+          { "field": "artificial_additives", "op": "==", "value": "no", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+          { "field": "added_sugar", "op": "==", "value": "no", "source": "made-up example", "checked": "2026-12-10", "verified": false }
+        ] },
+        "recyclable": { "id": "DEMO-RECYCLABLE", "conditions": [
+          { "field": "materials", "op": "all_in", "value": ["PET", "glass", "paper"], "source": "made-up example", "checked": "2026-12-10", "verified": false }
+        ] }
+      }
+    }
+  }
+}

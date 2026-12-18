@@ -1,0 +1,37 @@
+{
+  "about": "Thresholds booking_data_check.py reads by default. They are mstack example values, not any airline's or airport's published rules. Real minimum connection times are set per airport, terminal and itinerary type; copy this file, put in the values that apply to you, and pass it with --rules.",
+  "min_connection_minutes": {
+    "value": 45,
+    "unit": "minutes",
+    "source": "mstack example default for a connection at the same airport; replace with the published minimum connection time of the airports you use",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_connection_hours": {
+    "value": 24,
+    "unit": "hours",
+    "source": "common ticketing convention that a stop longer than this is a stopover, not a connection; written from memory, not read in a primary source",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_segment_hours": {
+    "value": 20,
+    "unit": "hours",
+    "source": "a little above the longest scheduled non-stop flights; written from memory, used only when times carry a UTC offset",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "by_airport": {
+    "value": {},
+    "unit": "minutes",
+    "source": "empty on purpose. Add your own minimum connection time per airport code, for example {\"DEL\": 75}; an entry here replaces min_connection_minutes at that airport",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "cancelled_status": {
+    "value": ["cancelled", "canceled", "void", "voided", "refunded", "xx", "hx", "uc"],
+    "source": "mstack example list of status words that mean a segment is not active (xx, hx, uc are reservation status codes written from memory); rows with these are left out of every check and listed",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

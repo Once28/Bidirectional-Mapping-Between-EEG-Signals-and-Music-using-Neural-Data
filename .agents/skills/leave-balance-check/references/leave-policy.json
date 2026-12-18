@@ -1,0 +1,21 @@
+{
+  "about": "Example leave policy in the format leave_balance_check.py reads with --policy. Every rule here is made up for tests and examples; it is not the policy of any employer or the statutory minimum of any country. Replace it with your own policy, and name its version.",
+  "policy": "Example leave policy (made up)",
+  "version": "example-2026-12",
+  "year_start_month": { "value": 1, "source": "made-up example: leave year starts in January", "checked": "2026-12-10", "verified": false },
+  "leave_types": {
+    "ANNUAL": {
+      "accrual_per_period": { "value": "1.75", "unit": "days per month", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+      "pro_rata_by_fte": { "value": true, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+      "carry_over_cap": { "value": "5", "unit": "days", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+      "max_balance": { "value": "30", "unit": "days", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+      "allow_negative": { "value": false, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+    },
+    "SICK": {
+      "accrual_per_period": { "value": "1", "unit": "days per month", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+      "pro_rata_by_fte": { "value": false, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+      "allow_negative": { "value": true, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+      "negative_limit": { "value": "-2", "unit": "days", "source": "made-up example", "checked": "2026-12-10", "verified": false }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "about": "Starting values vendor_check.py uses when --days or --unused-min is not given. They are house defaults chosen for this skill, not figures from any standard; change them per run with the flags or keep your own copy of this file.",
+  "renewal_window_days": {
+    "value": 30,
+    "unit": "days",
+    "source": "mstack default: a common notice period for cancelling a subscription before it renews; check each contract's own notice clause",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "unused_seats_min": {
+    "value": 1,
+    "unit": "seats per tool",
+    "source": "mstack default: any paid seat with no active user is listed; raise it to keep a buffer for new hires",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

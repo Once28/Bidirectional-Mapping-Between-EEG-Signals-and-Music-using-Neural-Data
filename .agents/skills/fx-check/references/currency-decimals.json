@@ -1,0 +1,20 @@
+{
+  "about": "Minor units (decimal places) per currency, used by fx_check.py to round a converted amount when --decimals is not given. A small example set written from memory of ISO 4217; replace or extend it with the list your finance team uses. A currency not listed here needs --decimals.",
+  "standard": "ISO 4217 minor units (edition not checked)",
+  "checked": "2026-12-10",
+  "verified": false,
+  "decimals": {
+    "USD": { "value": 2, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "EUR": { "value": 2, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "GBP": { "value": 2, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "INR": { "value": 2, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "CHF": { "value": 2, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "SGD": { "value": 2, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "AUD": { "value": 2, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "CAD": { "value": 2, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "JPY": { "value": 0, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "KRW": { "value": 0, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "BHD": { "value": 3, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false },
+    "KWD": { "value": 3, "source": "ISO 4217 minor units, from memory", "checked": "2026-12-10", "verified": false }
+  }
+}

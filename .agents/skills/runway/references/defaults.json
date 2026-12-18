@@ -1,0 +1,31 @@
+{
+  "_about": "Settings runway.py reads. Conventions are marked verified false: they are common practice, not rules from a primary source. Change them here or override with the script's flags.",
+  "months_window": {
+    "value": 3,
+    "unit": "months",
+    "source": "Convention: burn is commonly averaged over the last three full months to smooth one lumpy month without hiding a recent change.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "min_months": {
+    "value": 3,
+    "unit": "months",
+    "source": "Convention: fewer than three full months is too little history to call a monthly average reliable. mstack setting.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "days_per_month": {
+    "value": 30.436875,
+    "unit": "days",
+    "source": "Arithmetic: the Gregorian year of 365.2425 days divided by 12. Used to turn runway months into a run-out date.",
+    "checked": "2026-12-10",
+    "verified": true
+  },
+  "one_off_markers": {
+    "value": ["one-off", "one off", "oneoff"],
+    "unit": "text in a tag, category, note or description column",
+    "source": "mstack setting: rows the user tags with these words are left out of burn and listed.",
+    "checked": "2026-12-10",
+    "verified": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "about": "Decimals (minor units) price_tax_check.py rounds money to, per currency. A small example set, not the full ISO 4217 list. Add your store's currencies, or pass --decimals.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "currencies": {
+    "USD": { "value": 2, "source": "ISO 4217 minor units, written from memory", "checked": "2026-12-10", "verified": false },
+    "EUR": { "value": 2, "source": "ISO 4217 minor units, written from memory", "checked": "2026-12-10", "verified": false },
+    "GBP": { "value": 2, "source": "ISO 4217 minor units, written from memory", "checked": "2026-12-10", "verified": false },
+    "INR": { "value": 2, "source": "ISO 4217 minor units, written from memory", "checked": "2026-12-10", "verified": false },
+    "AUD": { "value": 2, "source": "ISO 4217 minor units, written from memory", "checked": "2026-12-10", "verified": false },
+    "JPY": { "value": 0, "source": "ISO 4217 minor units, written from memory", "checked": "2026-12-10", "verified": false },
+    "KWD": { "value": 3, "source": "ISO 4217 minor units, written from memory", "checked": "2026-12-10", "verified": false }
+  }
+}

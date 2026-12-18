@@ -10,3 +10,4 @@ __pycache__/
 *.docx
 *.zip
 ZBra_EEG_Multihead_AE.ipynb
+.tmp-stacks/

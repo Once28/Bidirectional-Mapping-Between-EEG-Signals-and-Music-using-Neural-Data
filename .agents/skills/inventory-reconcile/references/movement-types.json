@@ -1,0 +1,12 @@
+{
+  "about": "How inventory_reconcile.py reads the movement type column. Each type maps to a direction: opening sets the starting balance, in adds, out subtracts, signed adds the quantity with its own sign. The names are common ERP and spreadsheet words, not a standard list. Add your system's own type names here (or use --type-map) before trusting a run.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "types": {
+    "opening": { "value": ["opening", "open", "opening_balance", "balance_forward", "bf", "start"], "direction": "opening", "source": "mstack default: common names for a starting balance row", "checked": "2026-12-10", "verified": false },
+    "receipt": { "value": ["receipt", "receive", "received", "in", "grn", "goods_receipt", "purchase", "transfer_in", "return_in", "production_in"], "direction": "in", "source": "mstack default: common names for stock coming in", "checked": "2026-12-10", "verified": false },
+    "shipment": { "value": ["shipment", "ship", "shipped", "out", "issue", "sale", "sold", "dispatch", "transfer_out", "consumption", "pick"], "direction": "out", "source": "mstack default: common names for stock going out", "checked": "2026-12-10", "verified": false },
+    "adjustment": { "value": ["adjustment", "adjust", "adj", "write_off", "writeoff", "scrap", "damage", "count_adjustment", "correction"], "direction": "signed", "source": "mstack default: common names for corrections; the quantity carries its own sign (minus for a loss)", "checked": "2026-12-10", "verified": false }
+  },
+  "tolerance": { "value": "0", "unit": "stock units", "source": "mstack default: counted units match exactly; set --tolerance for goods measured by weight or length", "checked": "2026-12-10", "verified": false }
+}

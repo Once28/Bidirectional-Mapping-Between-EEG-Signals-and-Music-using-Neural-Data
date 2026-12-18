@@ -1,0 +1,17 @@
+{
+  "_about": "Settings lessons.py reads. These are mstack settings, not facts from an outside source. Change them here.",
+  "max_field_chars": {
+    "value": 300,
+    "unit": "characters",
+    "source": "mstack setting: one sentence per field keeps a lesson readable and stops logs or transcripts being pasted in.",
+    "checked": "2026-12-11",
+    "verified": false
+  },
+  "summary_top": {
+    "value": 5,
+    "unit": "lessons",
+    "source": "mstack setting: how many recurring lessons summary prints for one skill unless --top is given.",
+    "checked": "2026-12-11",
+    "verified": false
+  }
+}

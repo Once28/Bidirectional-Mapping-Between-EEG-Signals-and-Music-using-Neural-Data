@@ -1,0 +1,24 @@
+{
+  "about": "Defaults planogram_check.py uses when no flag is given. They are mstack starting points, not any retailer's standard; replace them with the planogram rules your retailer or category team sets.",
+  "default_min_facings": {
+    "value": 1,
+    "unit": "facings",
+    "source": "mstack default: a listed SKU needs at least one facing. Retailers often set 2 or more for fast sellers; give min_facings per SKU in the listing.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "gap_between_facings": {
+    "value": 0,
+    "unit": "same unit as the sizes",
+    "source": "mstack default: no space between facings. Some planogram tools add a finger gap per facing; set --gap to match.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "tolerance": {
+    "value": 0,
+    "unit": "same unit as the sizes",
+    "source": "mstack default: no overhang accepted on shelf width or clearance. Set --tolerance only if your standard allows overhang.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

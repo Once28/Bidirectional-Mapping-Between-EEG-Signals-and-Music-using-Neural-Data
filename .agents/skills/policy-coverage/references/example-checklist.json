@@ -1,0 +1,15 @@
+{
+  "about": "A small EXAMPLE checklist in the format policy_coverage.py reads. It is not an official or complete list for SOC 2 or ISO/IEC 27001; neither framework publishes a fixed list of policy documents. Replace it with the list your auditor, your scope and your controls require.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "policies": [
+    { "value": "Information Security Policy", "source": "ISO/IEC 27001:2022 clause 5.2 and Annex A control 5.1 (policies for information security); SOC 2 TSC 2017 (points of focus revised 2022) CC5.3", "checked": "2026-12-10", "verified": false },
+    { "value": "Access Control Policy", "source": "ISO/IEC 27001:2022 Annex A control 5.15; SOC 2 TSC CC6.1", "checked": "2026-12-10", "verified": false },
+    { "value": "Acceptable Use Policy", "source": "ISO/IEC 27001:2022 Annex A control 5.10", "checked": "2026-12-10", "verified": false },
+    { "value": "Incident Response Policy", "source": "ISO/IEC 27001:2022 Annex A controls 5.24 to 5.26; SOC 2 TSC CC7.3 to CC7.5", "checked": "2026-12-10", "verified": false },
+    { "value": "Business Continuity Policy", "source": "ISO/IEC 27001:2022 Annex A controls 5.29 and 5.30; SOC 2 TSC A1.2 and A1.3 (availability)", "checked": "2026-12-10", "verified": false },
+    { "value": "Vendor Management Policy", "source": "ISO/IEC 27001:2022 Annex A controls 5.19 to 5.22; SOC 2 TSC CC9.2", "checked": "2026-12-10", "verified": false },
+    { "value": "Data Retention Policy", "source": "ISO/IEC 27001:2022 Annex A controls 5.33 and 8.10; SOC 2 TSC C1.2 (confidentiality)", "checked": "2026-12-10", "verified": false },
+    { "value": "Change Management Policy", "source": "ISO/IEC 27001:2022 Annex A control 8.32; SOC 2 TSC CC8.1", "checked": "2026-12-10", "verified": false }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "fields": {
+    "value": ["title", "price", "image", "stock", "category"],
+    "source": "mstack default: the fields a product needs before it can be listed and sold in most stores. Channels (Google Merchant, Meta, marketplaces) require more; feed-check covers those. Add fields here for your store.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "price_decimals": {
+    "value": 2,
+    "source": "mstack default for currencies with cents; set --decimals 0 for currencies without minor units (for example JPY) or 3 where the store uses three.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

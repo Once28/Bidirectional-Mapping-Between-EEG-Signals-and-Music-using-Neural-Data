@@ -1,0 +1,19 @@
+{
+  "about": "Control id shapes used only for a warning when an id matches neither framework. They describe id formats, not the content of any control. A custom control id (AC-01) is allowed and only warned about.",
+  "id_patterns": {
+    "soc2_tsc_2017": {
+      "value": "(CC[1-9]|A1|C1|PI1|P[1-8])\\.[1-9][0-9]?",
+      "framework": "AICPA Trust Services Criteria (2017, points of focus revised 2022): CC1-CC9 common criteria, A1 availability, C1 confidentiality, PI1 processing integrity, P1-P8 privacy",
+      "source": "AICPA TSP section 100, 2017 Trust Services Criteria; written from memory, not re-read",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "iso27001_2022_annex_a": {
+      "value": "A\\.(5\\.([1-9]|[12][0-9]|3[0-7])|6\\.[1-8]|7\\.([1-9]|1[0-4])|8\\.([1-9]|[12][0-9]|3[0-4]))",
+      "framework": "ISO/IEC 27001:2022 Annex A: 93 controls, A.5.1-A.5.37 organizational, A.6.1-A.6.8 people, A.7.1-A.7.14 physical, A.8.1-A.8.34 technological",
+      "source": "ISO/IEC 27001:2022 Annex A (paid standard); written from memory, not re-read",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

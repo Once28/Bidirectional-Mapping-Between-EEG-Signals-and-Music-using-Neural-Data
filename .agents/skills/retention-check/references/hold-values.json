@@ -1,0 +1,21 @@
+{
+  "true_words": {
+    "value": ["yes", "y", "true", "t", "1", "on hold", "hold", "x"],
+    "source": "mstack default: words read as 'on legal hold' in the hold column, case ignored. Add the words your records system exports.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "false_words": {
+    "value": ["no", "n", "false", "f", "0", "none", "-", ""],
+    "source": "mstack default: words read as 'not on hold'; an empty cell means no hold. Any other value is reported as not verified.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "soon_days": {
+    "value": 90,
+    "unit": "days",
+    "source": "mstack default for --soon: records whose retention ends within this many days are listed for information.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

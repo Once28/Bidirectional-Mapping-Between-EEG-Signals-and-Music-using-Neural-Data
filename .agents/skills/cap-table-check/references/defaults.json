@@ -1,0 +1,17 @@
+{
+  "_about": "Settings cap_table.py reads. Change them here or override with the script's flags.",
+  "percent_tolerance": {
+    "value": 0.01,
+    "unit": "percentage points",
+    "source": "mstack setting: stated ownership percentages are usually rounded to two decimals, so a gap up to 0.01 points is rounding, not an error.",
+    "checked": "2026-12-10",
+    "verified": true
+  },
+  "vesting_rule": {
+    "value": "monthly straight-line after the cliff, whole months only, rounded down to whole shares",
+    "unit": "rule",
+    "source": "Convention: the common startup schedule (for example 48 months with a 12-month cliff). A grant with a different schedule (quarterly, back-weighted) will not match; say so rather than change the figures.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

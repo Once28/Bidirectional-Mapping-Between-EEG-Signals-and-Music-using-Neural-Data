@@ -1,0 +1,9 @@
+{
+  "_about": "Local parts (the text before @) that usually reach a shared inbox, not a person. lead_check.py lists them as warnings, never as failures.",
+  "role_local_parts": {
+    "value": ["admin", "billing", "contact", "enquiries", "help", "hello", "hr", "info", "inquiries", "jobs", "marketing", "noreply", "no-reply", "office", "press", "sales", "support", "team", "webmaster"],
+    "source": "mstack list, written from common practice; not taken from a standard.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

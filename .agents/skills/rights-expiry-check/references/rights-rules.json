@@ -1,0 +1,52 @@
+{
+  "about": "Defaults and word lists read by rights_expiry_check.py. They are mstack choices, not taken from any law, standard or contract. Change them to fit your own rights system.",
+  "warn_days": {
+    "value": 90,
+    "unit": "days",
+    "source": "mstack default: a window long enough to renew or take down before a right ends. Override with --days.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "world_territory": {
+    "value": ["WORLD", "WORLDWIDE", "WW", "ALL", "*", "GLOBAL"],
+    "source": "mstack default: cell values read as every territory.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "all_media": {
+    "value": ["ALL", "ALL MEDIA", "*", "ANY"],
+    "source": "mstack default: cell values read as every medium.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "open_end": {
+    "value": ["PERPETUAL", "PERPETUITY", "IN PERPETUITY", "NO END", "OPEN"],
+    "source": "mstack default: end-date values read as a right with no end. An empty end date is not read this way; it is reported as not verified.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "in_use_yes": {
+    "value": ["YES", "Y", "TRUE", "1", "LIVE", "IN USE", "ACTIVE", "PUBLISHED", "ON SALE", "AVAILABLE"],
+    "source": "mstack default: in-use or status values that mean the asset is still being used.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "in_use_no": {
+    "value": ["NO", "N", "FALSE", "0", "EXPIRED", "WITHDRAWN", "INACTIVE", "ENDED", "TAKEN DOWN", "OFF SALE", "NOT IN USE", "ARCHIVED"],
+    "source": "mstack default: in-use or status values that mean the asset is no longer used.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "exclusive_yes": {
+    "value": ["YES", "Y", "TRUE", "1", "EXCLUSIVE", "SOLE"],
+    "source": "mstack default.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "exclusive_no": {
+    "value": ["NO", "N", "FALSE", "0", "NON-EXCLUSIVE", "NONEXCLUSIVE", "NON EXCLUSIVE"],
+    "source": "mstack default.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

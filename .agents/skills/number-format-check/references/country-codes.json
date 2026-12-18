@@ -1,0 +1,27 @@
+{
+  "about": "Small example set of country calling codes and national number lengths in the format number_format_check.py reads with --countries. It is not the full ITU list. Each entry was written from memory and is marked verified false: check it against the ITU-T E.164 assignment list and the national numbering plan before relying on it, and add the countries your data needs. nsn_min and nsn_max count the digits after the country code. trunk_prefix is the digit dialled before a national number inside the country (null when the country keeps no trunk digit). international_prefix is what is dialled before a country code from inside that country.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "max_digits": {
+    "value": 15,
+    "unit": "digits after the plus, country code included",
+    "source": "ITU-T Recommendation E.164, maximum international number length",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "countries": {
+    "US": { "value": { "code": "1", "nsn_min": 10, "nsn_max": 10, "trunk_prefix": "1", "international_prefix": "011" }, "source": "North American Numbering Plan, from memory", "checked": "2026-12-10", "verified": false },
+    "CA": { "value": { "code": "1", "nsn_min": 10, "nsn_max": 10, "trunk_prefix": "1", "international_prefix": "011" }, "source": "North American Numbering Plan, from memory", "checked": "2026-12-10", "verified": false },
+    "GB": { "value": { "code": "44", "nsn_min": 9, "nsn_max": 10, "trunk_prefix": "0", "international_prefix": "00" }, "source": "UK national numbering plan, from memory", "checked": "2026-12-10", "verified": false },
+    "IE": { "value": { "code": "353", "nsn_min": 7, "nsn_max": 9, "trunk_prefix": "0", "international_prefix": "00" }, "source": "Irish numbering plan, from memory", "checked": "2026-12-10", "verified": false },
+    "FR": { "value": { "code": "33", "nsn_min": 9, "nsn_max": 9, "trunk_prefix": "0", "international_prefix": "00" }, "source": "French numbering plan, from memory", "checked": "2026-12-10", "verified": false },
+    "IT": { "value": { "code": "39", "nsn_min": 6, "nsn_max": 11, "trunk_prefix": null, "international_prefix": "00" }, "source": "Italian numbering plan, from memory; the leading 0 of fixed lines is kept after +39", "checked": "2026-12-10", "verified": false },
+    "IN": { "value": { "code": "91", "nsn_min": 10, "nsn_max": 10, "trunk_prefix": "0", "international_prefix": "00" }, "source": "Indian numbering plan, from memory", "checked": "2026-12-10", "verified": false },
+    "SG": { "value": { "code": "65", "nsn_min": 8, "nsn_max": 8, "trunk_prefix": null, "international_prefix": "001" }, "source": "Singapore numbering plan, from memory; 001 is one of several carrier prefixes (001, 002, 008, 018, 019)", "checked": "2026-12-10", "verified": false },
+    "AU": { "value": { "code": "61", "nsn_min": 9, "nsn_max": 9, "trunk_prefix": "0", "international_prefix": "0011" }, "source": "Australian numbering plan, from memory", "checked": "2026-12-10", "verified": false },
+    "NZ": { "value": { "code": "64", "nsn_min": 8, "nsn_max": 10, "trunk_prefix": "0", "international_prefix": "00" }, "source": "New Zealand numbering plan, from memory", "checked": "2026-12-10", "verified": false },
+    "JP": { "value": { "code": "81", "nsn_min": 9, "nsn_max": 10, "trunk_prefix": "0", "international_prefix": "010" }, "source": "Japanese numbering plan, from memory", "checked": "2026-12-10", "verified": false },
+    "ZA": { "value": { "code": "27", "nsn_min": 9, "nsn_max": 9, "trunk_prefix": "0", "international_prefix": "00" }, "source": "South African numbering plan, from memory", "checked": "2026-12-10", "verified": false },
+    "AE": { "value": { "code": "971", "nsn_min": 8, "nsn_max": 9, "trunk_prefix": "0", "international_prefix": "00" }, "source": "UAE numbering plan, from memory", "checked": "2026-12-10", "verified": false }
+  }
+}

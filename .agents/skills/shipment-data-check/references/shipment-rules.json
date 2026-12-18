@@ -1,0 +1,109 @@
+{
+ "about": "Rule data for shipment_check.py. Every value can be overridden on the command line. Limits are example parcel limits; freight users set their own with --max-weight-kg and --max-side-cm.",
+ "incoterms_2020": {
+  "value": [
+   "EXW",
+   "FCA",
+   "CPT",
+   "CIP",
+   "DAP",
+   "DPU",
+   "DDP",
+   "FAS",
+   "FOB",
+   "CFR",
+   "CIF"
+  ],
+  "source": "ICC Incoterms 2020 rules (written from memory, not read from iccwbo.org)",
+  "checked": "2026-12-10",
+  "verified": false
+ },
+ "incoterms_sea_only": {
+  "value": [
+   "FAS",
+   "FOB",
+   "CFR",
+   "CIF"
+  ],
+  "source": "ICC Incoterms 2020: rules for sea and inland waterway transport (from memory)",
+  "checked": "2026-12-10",
+  "verified": false
+ },
+ "incoterms_retired": {
+  "value": {
+   "DAT": "DPU",
+   "DAF": "DAP",
+   "DES": "DAP",
+   "DEQ": "DPU",
+   "DDU": "DAP"
+  },
+  "source": "terms from Incoterms 2010 and 2000 with the 2020 rule usually used instead (from memory)",
+  "checked": "2026-12-10",
+  "verified": false
+ },
+ "hs_lengths": {
+  "value": [
+   6,
+   8,
+   10
+  ],
+  "source": "WCO Harmonized System 2022: 6 digits internationally, national extensions to 8 or 10 (from memory)",
+  "checked": "2026-12-10",
+  "verified": false
+ },
+ "hs_chapters": {
+  "value": {
+   "min": 1,
+   "max": 97,
+   "reserved": [
+    77
+   ]
+  },
+  "source": "WCO Harmonized System 2022: chapters 01 to 97, chapter 77 reserved (from memory)",
+  "checked": "2026-12-10",
+  "verified": false
+ },
+ "max_weight_kg": {
+  "value": "70",
+  "unit": "kg",
+  "source": "example parcel limit as used by common parcel carriers (from memory); set your carrier's limit",
+  "checked": "2026-12-10",
+  "verified": false
+ },
+ "max_side_cm": {
+  "value": "274",
+  "unit": "cm",
+  "source": "example longest-side parcel limit (from memory); set your carrier's limit",
+  "checked": "2026-12-10",
+  "verified": false
+ },
+ "required_address_parts": {
+  "value": [
+   "name",
+   "line1",
+   "city",
+   "postal",
+   "country"
+  ],
+  "source": "mstack default: the parts a carrier label needs; add state for countries that need it",
+  "checked": "2026-12-10",
+  "verified": false
+ },
+ "postal_patterns": {
+  "value": {
+   "US": "^\\d{5}(-\\d{4})?$",
+   "CA": "^[A-Z]\\d[A-Z] ?\\d[A-Z]\\d$",
+   "GB": "^[A-Z]{1,2}\\d[A-Z\\d]? ?\\d[A-Z]{2}$",
+   "IN": "^\\d{6}$",
+   "DE": "^\\d{5}$",
+   "FR": "^\\d{5}$",
+   "NL": "^\\d{4} ?[A-Z]{2}$",
+   "JP": "^\\d{3}-?\\d{4}$",
+   "AU": "^\\d{4}$",
+   "SG": "^\\d{6}$"
+  },
+  "source": "small example set of postal code shapes (from memory); countries not listed are not shape-checked",
+  "checked": "2026-12-10",
+  "verified": false
+ }
+}

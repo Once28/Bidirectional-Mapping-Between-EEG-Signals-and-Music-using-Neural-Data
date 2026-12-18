@@ -1,0 +1,38 @@
+{
+  "about": "Limits rubric_check.py reads. They are mstack defaults for checking a rubric's own arithmetic and wording, not rules from any school, board or accreditor. Replace a value with your institution's own policy where it has one.",
+  "weight_total": {
+    "value": "100",
+    "unit": "percent",
+    "source": "mstack default: criterion weights are read as percentages of the whole grade, so they add up to 100. Weights written as fractions (0.25) that add up to 1 are accepted and reported.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "weight_tolerance": {
+    "value": "0.01",
+    "unit": "percentage points",
+    "source": "mstack default: the largest gap between the weight total and 100 accepted as rounding (for weights such as 33.33).",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "min_levels": {
+    "value": 2,
+    "unit": "levels per criterion",
+    "source": "mstack default: fewer than two levels cannot tell one performance from another. A rule of the check's own logic, not a published standard.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_levels_warn": {
+    "value": 6,
+    "unit": "levels per criterion",
+    "source": "mstack default: more levels than this get a warning, because markers find it hard to tell neighbouring levels apart. Teaching guides commonly suggest three to five; this is a judgement, not a rule.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "min_description_words": {
+    "value": 3,
+    "unit": "words",
+    "source": "mstack default: a level description shorter than this (\"Good\", \"Weak\") gets a warning, since it names a level without describing the work. A judgement, not a rule.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "about": "Defaults trade_spend_reconcile.py reads. They are example settings, not an industry rule: set them to your own trade spend policy. --tolerance-percent overrides the tolerance for one run.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "thresholds": {
+    "overspend_tolerance_percent": {
+      "value": "0",
+      "unit": "percent of planned spend per customer and period",
+      "source": "example default chosen for mstack; no published standard sets this, each company sets its own",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

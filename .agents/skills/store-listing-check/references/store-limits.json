@@ -1,0 +1,23 @@
+{
+  "_about": "Field limits read by scripts/listing.py. Every value was written from memory on the date shown and is unverified: open the store's own documentation named in 'source' and correct the value before submitting. Keys ending in _max_chars limit the field of that name; characters are counted as Unicode code points. screenshots_min and screenshots_max count the screenshots list (per device size in the stores' own rules; this file holds one number for the list as given).",
+  "stores": {
+    "apple": {
+      "required_fields": { "value": ["name", "description", "keywords", "screenshots"], "unit": "listing fields that cannot be empty", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information", "checked": "2026-11-22", "verified": true, "note": "description, keywords and screenshots: 'This property is required' on that page; name: Required in https://developer.apple.com/help/app-store-connect/reference/app-information/required-localizable-and-editable-properties. Apple also requires a Support URL, which this listing format does not hold" },
+      "name_max_chars": { "value": 30, "unit": "characters", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-information", "checked": "2026-11-22", "verified": true, "note": "the name must also be at least two characters" },
+      "subtitle_max_chars": { "value": 30, "unit": "characters", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-information", "checked": "2026-11-22", "verified": true },
+      "promotional_text_max_chars": { "value": 170, "unit": "characters", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information", "checked": "2026-11-22", "verified": true },
+      "description_max_chars": { "value": 4000, "unit": "characters", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information", "checked": "2026-11-22", "verified": true },
+      "keywords_max_chars": { "value": 100, "unit": "bytes (UTF-8), commas included", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information", "checked": "2026-11-22", "verified": true, "was_unit": "characters, commas included", "note": "Apple states the limit as 100 bytes, not characters; non-ASCII keywords use more than one byte per character, so a character count can pass a field Apple rejects" },
+      "screenshots_min": { "value": 1, "unit": "screenshots", "source": "https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications", "checked": "2026-11-22", "verified": true, "note": "per device size" },
+      "screenshots_max": { "value": 10, "unit": "screenshots", "source": "https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications", "checked": "2026-11-22", "verified": true, "note": "per device size" }
+    },
+    "google": {
+      "required_fields": { "value": ["name", "short_description", "description", "screenshots"], "unit": "listing fields that cannot be empty", "source": "https://support.google.com/googleplay/android-developer/answer/9866151", "checked": "2026-11-22", "verified": true, "note": "'You must provide a minimum of two screenshots' and a feature graphic to publish (answer 9866151); app name, short description and full description are the App details fields of the store listing (answer 9859152). The feature graphic, app icon and contact email are also required but are not fields in this listing format" },
+      "name_max_chars": { "value": 30, "unit": "characters", "source": "https://support.google.com/googleplay/android-developer/answer/9859152", "checked": "2026-11-22", "verified": true },
+      "short_description_max_chars": { "value": 80, "unit": "characters", "source": "https://support.google.com/googleplay/android-developer/answer/9859152", "checked": "2026-11-22", "verified": true },
+      "description_max_chars": { "value": 4000, "unit": "characters", "source": "https://support.google.com/googleplay/android-developer/answer/9859152", "checked": "2026-11-22", "verified": true },
+      "screenshots_min": { "value": 2, "unit": "screenshots", "source": "https://support.google.com/googleplay/android-developer/answer/9866151", "checked": "2026-11-22", "verified": true, "note": "at least two screenshots across device types to publish" },
+      "screenshots_max": { "value": 8, "unit": "screenshots", "source": "https://support.google.com/googleplay/android-developer/answer/9866151", "checked": "2026-11-22", "verified": true, "note": "up to 8 per supported device type" }
+    }
+  }
+}

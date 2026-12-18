@@ -1,0 +1,67 @@
+{
+  "rule_set": {
+    "value": "PCI DSS v4.0.1",
+    "source": "PCI Security Standards Council; the rule numbers below are from memory and were not read in the standard during this work",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "sad_not_stored": {
+    "value": "3.3.1",
+    "meaning": "card verification codes (CVV, CVC, CID) are not kept after authorization, also not in logs",
+    "source": "PCI DSS v4.0.1, from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "pan_masked": {
+    "value": "3.4.1",
+    "meaning": "a displayed PAN shows at most the first six and last four digits",
+    "source": "PCI DSS v4.0.1, from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "pan_unreadable": {
+    "value": "3.5.1",
+    "meaning": "a stored PAN is unreadable (truncated, tokenised, hashed or encrypted)",
+    "source": "PCI DSS v4.0.1, from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "masked_keep_max": {
+    "value": {
+      "first": 6,
+      "last": 4
+    },
+    "meaning": "most digits a masked number may show before card_scan.py treats it as too open",
+    "source": "PCI DSS v4.0.1 3.4.1, from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "cvv_names": {
+    "value": [
+      "cvv",
+      "cvv2",
+      "cvc",
+      "cvc2",
+      "csc",
+      "cvn",
+      "card_verification",
+      "card_verification_value",
+      "card_verification_code",
+      "security_code",
+      "card_security_code",
+      "card_code",
+      "cav2",
+      "cvd"
+    ],
+    "source": "mstack default list of field names; 'cid' (Amex) is left out because it is also a common name for correlation ids. Add your own",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_bytes": {
+    "value": 5000000,
+    "unit": "bytes",
+    "source": "mstack default: larger files are listed as not scanned; raise with --max-bytes",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

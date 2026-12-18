@@ -1,0 +1,39 @@
+{
+  "about": "Budget profiles for ONE model file treated as a whole scene. When a scene holds several models, share the budget between them. Every number is a working value chosen for mstack and none was read from a primary source in this work: measure on the target device or re-source the limit before blocking a release on it.",
+  "checked": "2026-11-22",
+  "profiles": {
+    "quest-webxr": {
+      "triangles": { "value": 200000, "unit": "triangles drawn", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; Meta's Unity performance page (https://developers.meta.com/horizon/documentation/unity/unity-perf/) gives only example ranges (Quest 2/Pro: 80-200 draw calls in busy scenes, 750k-1m triangles; Quest 3/3S: 200-300 and 1.3m-1.8m); no source fixes a number for WebXR" },
+      "draw_calls": { "value": 100, "unit": "primitives drawn", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "materials": { "value": 30, "unit": "materials", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "textures": { "value": 24, "unit": "textures", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "max_texture_px": { "value": 2048, "unit": "pixels on the longest side", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "texture_memory_mb": { "value": 128, "unit": "MB, RGBA8 with mip chain", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "file_size_mb": { "value": 25, "unit": "MB on disk", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" }
+    },
+    "phone-ar": {
+      "triangles": { "value": 100000, "unit": "triangles drawn", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "draw_calls": { "value": 50, "unit": "primitives drawn", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "materials": { "value": 12, "unit": "materials", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "textures": { "value": 12, "unit": "textures", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "max_texture_px": { "value": 2048, "unit": "pixels on the longest side", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "texture_memory_mb": { "value": 64, "unit": "MB, RGBA8 with mip chain", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "file_size_mb": { "value": 10, "unit": "MB on disk", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" }
+    },
+    "desktop-web": {
+      "triangles": { "value": 1000000, "unit": "triangles drawn", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "draw_calls": { "value": 300, "unit": "primitives drawn", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "materials": { "value": 60, "unit": "materials", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "textures": { "value": 48, "unit": "textures", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "max_texture_px": { "value": 4096, "unit": "pixels on the longest side", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "texture_memory_mb": { "value": 512, "unit": "MB, RGBA8 with mip chain", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" },
+      "file_size_mb": { "value": 50, "unit": "MB on disk", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" }
+    }
+  },
+  "render": {
+    "min_views": { "value": 4, "unit": "turntable views a render check needs", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" }
+  },
+  "optimise": {
+    "max_bounds_drift_pct": { "value": 1.0, "unit": "percent change of any bounding-box side after optimising", "source": "mstack working value, no primary source", "checked": "2026-11-22", "verified": false, "note": "working value; no primary source states a fixed number" }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "about": "Small example rule set for cdisc_check.py. Required variables are the 'Req' core variables of a few SDTM domains as written from memory of SDTMIG 3.4; the controlled terms are short example subsets of CDISC CT codelists, not a full CT package. Replace or extend this file with the SDTMIG version and the CDISC CT package date your study uses (pass it with --rules). A term list with complete false is a partial list: a value outside it is reported as not verified, not as a failure.",
+  "standard": {
+    "value": "SDTMIG 3.4 (example subset)",
+    "source": "CDISC SDTM Implementation Guide 3.4, written from memory, not read for this file",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "ct_package": {
+    "value": "example subset, no package date",
+    "source": "CDISC Controlled Terminology (NCI EVS), written from memory; replace with the dated package your study uses",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "domains": {
+    "DM": {
+      "required": {
+        "value": [
+          "STUDYID",
+          "DOMAIN",
+          "USUBJID",
+          "SUBJID",
+          "SITEID",
+          "SEX",
+          "COUNTRY"
+        ],
+        "source": "SDTMIG 3.4 DM, variables with core Req (from memory)",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "keys": {
+        "value": [
+          "STUDYID",
+          "USUBJID"
+        ],
+        "source": "SDTMIG: one record per subject in DM",
+        "checked": "2026-12-10",
+        "verified": false
+      }
+    },
+    "AE": {
+      "required": {
+        "value": [
+          "STUDYID",
+          "DOMAIN",
+          "USUBJID",
+          "AESEQ",
+          "AETERM",
+          "AEDECOD"
+        ],
+        "source": "SDTMIG 3.4 AE, variables with core Req (from memory)",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "keys": {
+        "value": [
+          "STUDYID",
+          "USUBJID",
+          "AESEQ"
+        ],
+        "source": "SDTMIG: --SEQ is unique per subject within a domain",
+        "checked": "2026-12-10",
+        "verified": false
+      }
+    },
+    "CM": {
+      "required": {
+        "value": [
+          "STUDYID",
+          "DOMAIN",
+          "USUBJID",
+          "CMSEQ",
+          "CMTRT"
+        ],
+        "source": "SDTMIG 3.4 CM, variables with core Req (from memory)",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "keys": {
+        "value": [
+          "STUDYID",
+          "USUBJID",
+          "CMSEQ"
+        ],
+        "source": "SDTMIG: --SEQ is unique per subject within a domain",
+        "checked": "2026-12-10",
+        "verified": false
+      }
+    },
+    "VS": {
+      "required": {
+        "value": [
+          "STUDYID",
+          "DOMAIN",
+          "USUBJID",
+          "VSSEQ",
+          "VSTESTCD",
+          "VSTEST"
+        ],
+        "source": "SDTMIG 3.4 VS, variables with core Req (from memory)",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "keys": {
+        "value": [
+          "STUDYID",
+          "USUBJID",
+          "VSSEQ"
+        ],
+        "source": "SDTMIG: --SEQ is unique per subject within a domain",
+        "checked": "2026-12-10",
+        "verified": false
+      }
+    },
+    "LB": {
+      "required": {
+        "value": [
+          "STUDYID",
+          "DOMAIN",
+          "USUBJID",
+          "LBSEQ",
+          "LBTESTCD",
+          "LBTEST"
+        ],
+        "source": "SDTMIG 3.4 LB, variables with core Req (from memory)",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "keys": {
+        "value": [
+          "STUDYID",
+          "USUBJID",
+          "LBSEQ"
+        ],
+        "source": "SDTMIG: --SEQ is unique per subject within a domain",
+        "checked": "2026-12-10",
+        "verified": false
+      }
+    }
+  },
+  "terms": {
+    "SEX": {
+      "value": [
+        "M",
+        "F",
+        "U",
+        "UNDIFFERENTIATED"
+      ],
+      "source": "CDISC CT codelist SEX (C66731), example subset from memory",
+      "checked": "2026-12-10",
+      "verified": false,
+      "complete": true
+    },
+    "AESER": {
+      "value": [
+        "Y",
+        "N"
+      ],
+      "source": "CDISC CT codelist NY (C66742), example subset from memory",
+      "checked": "2026-12-10",
+      "verified": false,
+      "complete": true
+    },
+    "AESEV": {
+      "value": [
+        "MILD",
+        "MODERATE",
+        "SEVERE"
+      ],
+      "source": "CDISC CT codelist AESEV (C66769), example subset from memory",
+      "checked": "2026-12-10",
+      "verified": false,
+      "complete": true
+    },
+    "AEOUT": {
+      "value": [
+        "RECOVERED/RESOLVED",
+        "RECOVERING/RESOLVING",
+        "NOT RECOVERED/NOT RESOLVED",
+        "RECOVERED/RESOLVED WITH SEQUELAE",
+        "FATAL",
+        "UNKNOWN"
+      ],
+      "source": "CDISC CT codelist OUT (C66768), example subset from memory",
+      "checked": "2026-12-10",
+      "verified": false,
+      "complete": true
+    },
+    "VSTESTCD": {
+      "value": [
+        "SYSBP",
+        "DIABP",
+        "PULSE",
+        "TEMP",
+        "RESP",
+        "HEIGHT",
+        "WEIGHT"
+      ],
+      "source": "CDISC CT codelist VSTESTCD (C66741), a few common codes from memory; the real list is much longer",
+      "checked": "2026-12-10",
+      "verified": false,
+      "complete": false
+    }
+  }
+}

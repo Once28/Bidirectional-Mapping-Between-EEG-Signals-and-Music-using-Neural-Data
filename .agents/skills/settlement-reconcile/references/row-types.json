@@ -1,0 +1,16 @@
+{
+  "about": "How settlement_reconcile.py sorts the rows of a settlement report. The type names are a small example set of words seen in processor exports, written from general knowledge, not read from any processor's documentation. Add your processor's own names here or with --type NAME=KIND. Each processor documents its report columns; check yours.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "kinds": {
+    "charge": { "value": ["charge", "payment", "sale", "capture", "captured", "settled", "settlement"], "source": "example names, general knowledge", "checked": "2026-12-10", "verified": false },
+    "refund": { "value": ["refund", "refunded", "return", "credit_note"], "source": "example names, general knowledge", "checked": "2026-12-10", "verified": false },
+    "chargeback": { "value": ["chargeback", "dispute", "cbk", "dispute_lost"], "source": "example names, general knowledge", "checked": "2026-12-10", "verified": false },
+    "chargeback_reversal": { "value": ["chargeback_reversal", "dispute_won", "dispute_reversal", "cbk_reversal"], "source": "example names, general knowledge", "checked": "2026-12-10", "verified": false },
+    "fee": { "value": ["fee", "fees", "service_fee", "monthly_fee", "processing_fee"], "source": "example names, general knowledge", "checked": "2026-12-10", "verified": false },
+    "adjustment": { "value": ["adjustment", "adj", "reserve", "reserve_release", "reserve_hold"], "source": "example names, general knowledge", "checked": "2026-12-10", "verified": false },
+    "payout": { "value": ["payout", "transfer", "payout_total", "settlement_total", "disbursement"], "source": "example names, general knowledge", "checked": "2026-12-10", "verified": false }
+  },
+  "capture_statuses": { "value": ["captured", "succeeded", "success", "settled", "paid", "complete", "completed"], "source": "example names, general knowledge; rows with another status are skipped and counted", "checked": "2026-12-10", "verified": false },
+  "tolerance": { "value": "0.00", "unit": "currency units", "source": "mstack default: a settlement reconciles to the cent unless the user says otherwise", "checked": "2026-12-10", "verified": false }
+}

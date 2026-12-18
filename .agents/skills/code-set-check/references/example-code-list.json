@@ -1,0 +1,14 @@
+{
+  "about": "Example of the code list format code_set_check.py reads with --codes. It is a tiny made-up subset, not an official release: replace it with the list your organisation licensed or downloaded for the version you mean (CMS ICD-10-CM files, a SNOMED CT release, a LOINC table). Codes not in your list are reported as unknown.",
+  "system": "icd10cm",
+  "version": "EXAMPLE-2026",
+  "checked": "2026-12-10",
+  "verified": false,
+  "codes": [
+    { "value": "E11.9", "source": "made-up example subset", "checked": "2026-12-10", "verified": false },
+    { "value": "I10", "source": "made-up example subset", "checked": "2026-12-10", "verified": false },
+    { "value": "J45.909", "source": "made-up example subset", "checked": "2026-12-10", "verified": false },
+    { "value": "Z00.00", "source": "made-up example subset", "checked": "2026-12-10", "verified": false },
+    { "value": "E11.65", "active": false, "source": "made-up example subset; marked inactive to show the format", "checked": "2026-12-10", "verified": false }
+  ]
+}

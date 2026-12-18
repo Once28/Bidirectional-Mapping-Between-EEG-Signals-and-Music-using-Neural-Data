@@ -1,0 +1,30 @@
+{
+  "window_days": {
+    "value": 3,
+    "unit": "days",
+    "source": "mstack default: bank posting usually trails the books by one to three working days. Widen it for cheques or slow clearing; set it to your own policy.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_group": {
+    "value": 4,
+    "unit": "lines",
+    "source": "mstack default: most deposit batches and split settlements in small books have two to four parts. Larger groups slow the search and raise the chance of a coincidental sum.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_candidates": {
+    "value": 14,
+    "unit": "lines",
+    "source": "mstack default: keeps the many-to-one search under about 1,500 combinations per line at max_group 4.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "stale_days": {
+    "value": 30,
+    "unit": "days",
+    "source": "mstack default: an outstanding item older than one monthly cycle is worth a look. Many firms use their own policy (for example 60 or 90 days for cheques).",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

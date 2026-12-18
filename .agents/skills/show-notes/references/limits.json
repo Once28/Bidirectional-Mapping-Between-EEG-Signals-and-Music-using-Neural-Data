@@ -1,0 +1,17 @@
+{
+  "min_chapter_seconds": {
+    "value": 10, "unit": "seconds",
+    "source": "https://support.google.com/youtube/answer/9884579",
+    "checked": "2026-11-22", "verified": true
+  },
+  "min_chapters": {
+    "value": 3, "unit": "chapters",
+    "source": "https://support.google.com/youtube/answer/9884579",
+    "checked": "2026-11-22", "verified": true, "note": "at least three timestamps, the first at 00:00"
+  },
+  "max_title_chars": {
+    "value": 60, "unit": "characters",
+    "source": "mstack default chosen by the builder: longer chapter titles are cut off in many players; a longer title is a warning, not a failure",
+    "checked": "2026-11-22", "verified": false, "note": "mstack default; no primary source"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "about": "Example spec in the format policy_rule_check.py reads with --spec. The ranges and values are made up; replace them with the full ranges your product covers.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "id": "rule_id",
+  "upper": "inclusive",
+  "bands": {
+    "age": { "min": "18", "max": "80", "step": "1" },
+    "sum_insured": { "min": "0", "max": "2000000", "upper": "exclusive" }
+  },
+  "keys": {
+    "region": ["north", "south", "east"],
+    "cover": ["basic", "plus"]
+  }
+}

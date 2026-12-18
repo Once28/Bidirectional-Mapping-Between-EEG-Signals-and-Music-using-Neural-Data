@@ -1,0 +1,15 @@
+{
+  "source": "Each ecosystem's own audit command, written from memory of its documentation; not re-read during this work.",
+  "checked": "2026-11-22",
+  "verified": false,
+  "note": "not checked in this pass: audit commands were not re-read in each tool's documentation",
+  "audits": [
+    { "name": "npm", "markers": ["package-lock.json"], "command": "npm audit --audit-level=low", "install_hint": "it comes with Node.js" },
+    { "name": "pnpm", "markers": ["pnpm-lock.yaml"], "command": "pnpm audit", "install_hint": "see pnpm.io" },
+    { "name": "yarn", "markers": ["yarn.lock"], "command": "yarn npm audit", "install_hint": "yarn 2 or newer; on yarn 1 use 'yarn audit'" },
+    { "name": "python", "markers": ["requirements.txt", "poetry.lock", "uv.lock", "Pipfile.lock"], "command": "pip-audit", "install_hint": "pip-audit is a separate package (PyPA); ask the user before installing it" },
+    { "name": "rust", "markers": ["Cargo.lock"], "command": "cargo audit", "install_hint": "cargo-audit is a separate crate (RustSec); ask the user before installing it" },
+    { "name": "go", "markers": ["go.sum"], "command": "govulncheck ./...", "install_hint": "golang.org/x/vuln/cmd/govulncheck; ask the user before installing it" },
+    { "name": "ruby", "markers": ["Gemfile.lock"], "command": "bundle-audit check --update", "install_hint": "the bundler-audit gem; ask the user before installing it" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "about": "Example bands and equity guideline in the format offer_check.py reads with --bands. Every level, location and number here is made up for tests and examples; it is not market data and not any company's bands. Replace it with the bands your compensation team approved.",
+  "version": "example-2026-12",
+  "checked": "2026-12-10",
+  "verified": false,
+  "bands": [
+    { "level": "L2", "location": "Example City A", "value": { "currency": "USD", "min": "90000", "max": "125000" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "level": "L3", "location": "Example City A", "value": { "currency": "USD", "min": "110000", "max": "130000" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "level": "L3", "location": "Example Town B", "value": { "currency": "EUR", "min": "80000", "max": "100000" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "level": "L4", "location": "*", "value": { "currency": "USD", "min": "130000", "max": "165000" }, "source": "made-up example; * means any location without its own band", "checked": "2026-12-10", "verified": false }
+  ],
+  "equity": [
+    { "level": "L2", "value": { "unit": "options", "min": "0", "max": "2000" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "level": "L3", "value": { "unit": "options", "min": "0", "max": "4000" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "level": "L4", "value": { "unit": "options", "min": "1000", "max": "5000" }, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  ]
+}

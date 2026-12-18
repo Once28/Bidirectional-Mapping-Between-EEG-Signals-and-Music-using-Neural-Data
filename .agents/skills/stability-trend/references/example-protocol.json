@@ -1,0 +1,10 @@
+{
+  "about": "Example protocol in the format stability_trend.py reads with --protocol. The conditions and pull months follow the common ICH Q1A(R2) pattern as remembered; replace them with your own approved protocol.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "conditions": {
+    "25C/60%RH": { "months": [0, 3, 6, 9, 12, 18, 24, 36], "long_term": true, "source": "ICH Q1A(R2) long-term pattern, as remembered", "checked": "2026-12-10", "verified": false },
+    "30C/65%RH": { "months": [0, 6, 9, 12], "source": "ICH Q1A(R2) intermediate pattern, as remembered", "checked": "2026-12-10", "verified": false },
+    "40C/75%RH": { "months": [0, 3, 6], "source": "ICH Q1A(R2) accelerated pattern, as remembered", "checked": "2026-12-10", "verified": false }
+  }
+}

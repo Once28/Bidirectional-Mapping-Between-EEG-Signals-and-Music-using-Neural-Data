@@ -1,0 +1,27 @@
+{
+  "_about": "Defaults pipeline_check.py reads when the user gives no --stages file. The stage list and win probabilities are an EXAMPLE of a common B2B sales process, not a rule: every team sets its own. Give your own with --stages (same format, or a plain {\"Stage name\": probability} object).",
+  "stages": {
+    "value": [
+      {"name": "Lead", "probability": 0.05},
+      {"name": "Qualified", "probability": 0.10},
+      {"name": "Discovery", "probability": 0.20},
+      {"name": "Demo", "probability": 0.30},
+      {"name": "Proposal", "probability": 0.50},
+      {"name": "Negotiation", "probability": 0.70},
+      {"name": "Commit", "probability": 0.90},
+      {"name": "Closed Won", "probability": 1.0, "status": "won"},
+      {"name": "Closed Lost", "probability": 0.0, "status": "lost"}
+    ],
+    "unit": "stage name and win probability (0 to 1)",
+    "source": "Example only: a typical stage ladder of a B2B sales process with round probabilities. mstack setting, not taken from a primary source.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "stale_days": {
+    "value": 30,
+    "unit": "days without logged activity on an open deal",
+    "source": "Convention: an open deal with no call, email or meeting in a month is commonly treated as stale. mstack setting.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "about": "Example role template in the format onboarding_check.py reads with --template. The roles and items are made up for tests and examples; they are not a legal or company standard. Replace it with your own template, agreed with HR, IT and the hiring manager. by_day 1 means the item is due on or before the start date; by_day N means due by start date + N - 1 calendar days.",
+  "version": "example-2026-12-10",
+  "checked": "2026-12-10",
+  "verified": false,
+  "categories": {
+    "value": ["accounts", "equipment", "documents", "trainings"],
+    "source": "mstack default: the four groups an onboarding checklist is usually split into",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "roles": {
+    "engineer": {
+      "value": [
+        {"item": "Email account", "category": "accounts", "by_day": 1},
+        {"item": "Source code access", "category": "accounts", "by_day": 1},
+        {"item": "VPN access", "category": "accounts", "by_day": 1},
+        {"item": "Laptop", "category": "equipment", "by_day": 1},
+        {"item": "Building badge", "category": "equipment", "by_day": 1},
+        {"item": "Signed employment contract", "category": "documents", "by_day": 1},
+        {"item": "Tax form", "category": "documents", "by_day": 1},
+        {"item": "Security awareness training", "category": "trainings", "by_day": 5},
+        {"item": "Code of conduct training", "category": "trainings", "by_day": 5}
+      ],
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "sales": {
+      "value": [
+        {"item": "Email account", "category": "accounts", "by_day": 1},
+        {"item": "CRM account", "category": "accounts", "by_day": 1},
+        {"item": "Laptop", "category": "equipment", "by_day": 1},
+        {"item": "Phone", "category": "equipment", "by_day": 1},
+        {"item": "Signed employment contract", "category": "documents", "by_day": 1},
+        {"item": "Tax form", "category": "documents", "by_day": 1},
+        {"item": "Code of conduct training", "category": "trainings", "by_day": 5},
+        {"item": "Product training", "category": "trainings", "by_day": 10}
+      ],
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

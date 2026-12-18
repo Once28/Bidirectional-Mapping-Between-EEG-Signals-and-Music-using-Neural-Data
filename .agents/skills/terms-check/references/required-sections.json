@@ -1,0 +1,20 @@
+{
+  "checklist": {
+    "value": [
+      {"id": "acceptance", "label": "Acceptance of the terms", "match": ["accept", "agreement to (these )?terms", "about these terms"]},
+      {"id": "account", "label": "Accounts and eligibility", "match": ["account", "eligib", "registration"]},
+      {"id": "payment", "label": "Fees, billing and payment", "match": ["fee", "billing", "payment", "pricing", "subscription"]},
+      {"id": "refunds", "label": "Refunds", "match": ["refund", "money[- ]back"]},
+      {"id": "cancellation", "label": "Cancellation and termination", "match": ["cancel", "terminat"]},
+      {"id": "acceptable_use", "label": "Acceptable use", "match": ["acceptable use", "prohibited", "your conduct", "restrictions"]},
+      {"id": "liability", "label": "Limitation of liability", "match": ["liabilit"]},
+      {"id": "changes", "label": "Changes to the terms", "match": ["changes to (these )?terms", "modification", "updates to (these )?terms", "changes"]},
+      {"id": "governing_law", "label": "Governing law", "match": ["governing law", "jurisdiction", "disputes?"]},
+      {"id": "contact", "label": "Contact", "match": ["contact"]}
+    ],
+    "version": "mstack-example-2026-12-10",
+    "source": "mstack example set: headings commonly found in software terms of service. It is not a legal standard and not complete for any country or sector; replace it with the list your counsel signs off.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

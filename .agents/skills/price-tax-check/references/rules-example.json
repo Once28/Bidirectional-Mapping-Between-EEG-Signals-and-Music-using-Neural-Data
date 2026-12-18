@@ -1,0 +1,16 @@
+{
+  "about": "Example rules file in the format price_tax_check.py reads with --rules. Every rate, code and price here is made up for tests and examples; none is the tax rate of any country or the policy of any store. Copy it, put in the rates and rules your store is configured with (and your accountant confirmed), and keep source and checked current.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "prices_include_tax": { "value": false, "source": "made-up example: prices are shown before tax", "checked": "2026-12-10", "verified": false },
+  "tax_rounding": { "value": "line", "source": "made-up example: line = round each line's tax, order = round the order's tax once, either = accept both", "checked": "2026-12-10", "verified": false },
+  "rounding_method": { "value": "half_up", "source": "made-up example: half_up or half_even", "checked": "2026-12-10", "verified": false },
+  "discount_before_tax": { "value": true, "source": "made-up example: order discounts lower the taxed amount, spread over lines by their share", "checked": "2026-12-10", "verified": false },
+  "tax_on_shipping": { "value": true, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "shipping_tax_class": { "value": "standard", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "tax_rates": { "value": { "standard": "10", "reduced": "5", "zero": "0" }, "source": "made-up example percentages, not real rates", "checked": "2026-12-10", "verified": false },
+  "region_tax_rates": { "value": { "REGION-B": { "standard": "8" } }, "source": "made-up example: a region's rate overrides the class rate", "checked": "2026-12-10", "verified": false },
+  "free_shipping_basis": { "value": "after_order_discount", "source": "made-up example: after_order_discount or before_order_discount", "checked": "2026-12-10", "verified": false },
+  "shipping": { "value": { "STANDARD": { "price": "5.00", "free_over": "50.00" }, "EXPRESS": { "price": "15.00" } }, "source": "made-up example shipping methods", "checked": "2026-12-10", "verified": false },
+  "discount_codes": { "value": { "SAVE10": { "percent": "10", "min_subtotal": "40.00" }, "FIVEOFF": { "amount": "5.00" } }, "source": "made-up example codes", "checked": "2026-12-10", "verified": false }
+}

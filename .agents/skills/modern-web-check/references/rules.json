@@ -1,0 +1,236 @@
+{
+  "checked": "2026-12-02",
+  "note": "Written for mstack. Each rule names an older pattern, what the web platform offers now, and when keeping the old pattern is right. Browser support changes; the 'since' notes were checked on the date above against MDN and should be checked again before relying on them.",
+  "kinds": {
+    "fix": "A measurable problem: security, people unable to zoom, blocked rendering or data at risk. Fails the check unless kept with a reason.",
+    "modernize": "An older way to do something the platform now does natively. Listed; fails only with --strict."
+  },
+  "rules": [
+    {
+      "id": "zoom-blocked",
+      "kind": "fix",
+      "files": ["html", "jsx"],
+      "pattern": "<meta[^>]*name=[\"']viewport[\"'][^>]*(user-scalable\\s*=\\s*(no|0)|maximum-scale\\s*=\\s*1(\\.0)?\\b)",
+      "flags": "is",
+      "problem": "The viewport tag stops people from zooming the page.",
+      "use": "Remove user-scalable=no and maximum-scale=1 so people with low vision can zoom.",
+      "keep_when": "Practically never; a full-screen kiosk or game canvas at most.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport"
+    },
+    {
+      "id": "document-write",
+      "kind": "fix",
+      "files": ["js", "html"],
+      "pattern": "\\bdocument\\.write(ln)?\\s*\\(",
+      "problem": "document.write blocks the parser and can wipe the page if called late.",
+      "use": "Build elements with the DOM (createElement, append) or render the markup on the server.",
+      "keep_when": "A third-party snippet you do not control and cannot replace.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/Document/write"
+    },
+    {
+      "id": "sync-xhr",
+      "kind": "fix",
+      "files": ["js"],
+      "pattern": "\\.open\\s*\\(\\s*['\"][A-Za-z]+['\"]\\s*,[^,()]+,\\s*false\\s*\\)",
+      "problem": "A synchronous XMLHttpRequest freezes the page until the server answers.",
+      "use": "fetch() with await, or an asynchronous XMLHttpRequest.",
+      "keep_when": "Inside a Web Worker where blocking does not freeze the page.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/open"
+    },
+    {
+      "id": "unsafe-html-sink",
+      "kind": "fix",
+      "files": ["js"],
+      "pattern": "(\\.(innerHTML|outerHTML)\\s*\\+?=(?!=)(?!\\s*['\"][^'\"$]*['\"]\\s*;?\\s*$)|\\.insertAdjacentHTML\\s*\\(|dangerouslySetInnerHTML\\s*=)",
+      "flags": "m",
+      "problem": "Markup built from a value is written straight into the page, so untrusted text can run as script.",
+      "use": "textContent for plain text; for real markup, pass it through a sanitizer (the HTML Sanitizer API's setHTML where supported, or a maintained sanitizer library) before inserting it.",
+      "keep_when": "The value is a constant you wrote, or it was sanitized just before; say which in the keep note.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Sanitizer_API"
+    },
+    {
+      "id": "string-eval",
+      "kind": "fix",
+      "files": ["js"],
+      "pattern": "(\\beval\\s*\\(|\\bnew\\s+Function\\s*\\(|\\bset(Timeout|Interval)\\s*\\(\\s*['\"`])",
+      "problem": "A string is run as code, which breaks a strict Content Security Policy and can run injected text.",
+      "use": "Pass a function instead of a string; parse data with JSON.parse.",
+      "keep_when": "A sandboxed tool whose job is to run user code, inside an isolated frame or worker.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval"
+    },
+    {
+      "id": "token-in-storage",
+      "kind": "fix",
+      "files": ["js"],
+      "pattern": "(local|session)Storage\\.setItem\\s*\\(\\s*['\"`][^'\"`]*(token|jwt|auth|session|password|secret)[^'\"`]*['\"`]",
+      "flags": "i",
+      "problem": "A login token or secret is kept in web storage, where any script on the page can read it.",
+      "use": "An HttpOnly, Secure, SameSite cookie set by the server, or keep the token in memory only.",
+      "keep_when": "A short-lived token for a public, read-only API where theft does no harm.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+    },
+    {
+      "id": "insecure-subresource",
+      "kind": "fix",
+      "files": ["html", "jsx"],
+      "pattern": "<(script|link|img|iframe|source)\\b[^>]*\\b(src|href)\\s*=\\s*[\"']http://(?!localhost|127\\.0\\.0\\.1)",
+      "flags": "is",
+      "problem": "A script, style, image or frame loads over plain http, which browsers block or warn about on https pages.",
+      "use": "Load it over https, or host it yourself.",
+      "keep_when": "A page that is only ever served over http on a local network.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content"
+    },
+    {
+      "id": "cdn-without-integrity",
+      "kind": "fix",
+      "files": ["html", "jsx"],
+      "pattern": "<script\\b(?![^>]*\\bintegrity=)[^>]*\\bsrc\\s*=\\s*[\"']https://[^\"']+\\.js[\"'][^>]*>",
+      "flags": "is",
+      "problem": "A script from another site loads without an integrity hash, so a change on that server runs on your page unchecked.",
+      "use": "Pin a version and add integrity and crossorigin=\"anonymous\", or bundle the file yourself.",
+      "keep_when": "A loader that changes by design (analytics, payment or chat widgets). Say which in the keep note.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity"
+    },
+    {
+      "id": "unload-event",
+      "kind": "modernize",
+      "files": ["js"],
+      "pattern": "(addEventListener\\s*\\(\\s*['\"]unload['\"]|\\bonunload\\s*=)",
+      "problem": "The unload event is unreliable on mobile and stops the browser from keeping the page in its back/forward cache.",
+      "use": "pagehide, or visibilitychange when the page becomes hidden, to save state or send analytics.",
+      "keep_when": "Rarely; code that must also run in very old browsers.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/pagehide_event"
+    },
+    {
+      "id": "key-code",
+      "kind": "modernize",
+      "files": ["js"],
+      "pattern": "\\b(e|ev|evt|event)\\.(keyCode|which|charCode)\\b",
+      "problem": "keyCode, which and charCode are deprecated numeric key values that differ by layout.",
+      "use": "event.key for the character or key name, event.code for the physical key.",
+      "keep_when": "A library that must support very old browsers.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key"
+    },
+    {
+      "id": "enter-without-ime-guard",
+      "kind": "modernize",
+      "files": ["js"],
+      "pattern": "\\.key\\s*===?\\s*['\"]Enter['\"]",
+      "unless_in_file": "isComposing|keyCode\\s*===?\\s*229",
+      "problem": "Enter is handled without checking for text composition, so people typing Chinese, Japanese or Korean submit half-typed words.",
+      "use": "Ignore the key while event.isComposing is true.",
+      "keep_when": "The field never takes free text (a numeric or code input).",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/isComposing"
+    },
+    {
+      "id": "div-dialog",
+      "kind": "modernize",
+      "files": ["html", "jsx"],
+      "pattern": "<(div|section|aside)\\b[^>]*\\brole\\s*=\\s*[\"'](dialog|alertdialog)[\"']",
+      "flags": "is",
+      "problem": "A dialog built from a div needs hand-written focus trapping, Escape handling and a backdrop.",
+      "use": "The <dialog> element with showModal(), which gives focus trapping, Escape, the backdrop and inert background for free.",
+      "keep_when": "A design system component that already handles all of that and is tested.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog"
+    },
+    {
+      "id": "positioning-library",
+      "kind": "modernize",
+      "files": ["js"],
+      "pattern": "(from\\s+['\"](@popperjs/core|popper\\.js|tippy\\.js|@floating-ui/[a-z-]+)['\"]|require\\s*\\(\\s*['\"](@popperjs/core|popper\\.js|tippy\\.js)['\"])",
+      "problem": "A JavaScript library positions tooltips and menus that the platform can now place itself.",
+      "use": "The popover attribute for show, hide and light dismiss, and CSS anchor positioning to place it next to its trigger.",
+      "keep_when": "You must support browsers without anchor positioning; check current support on MDN first.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning"
+    },
+    {
+      "id": "scroll-handler-styling",
+      "kind": "modernize",
+      "files": ["js"],
+      "pattern": "addEventListener\\s*\\(\\s*['\"]scroll['\"]",
+      "requires_in_file": "classList\\.(add|remove|toggle)|\\.style\\.",
+      "problem": "A scroll listener changes classes or styles on every scroll event, which costs main-thread time.",
+      "use": "position: sticky, CSS scroll-driven animations (animation-timeline), or IntersectionObserver to react when an element enters view.",
+      "keep_when": "The work needs the exact scroll offset on every frame and cannot be expressed in CSS.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations"
+    },
+    {
+      "id": "moment-dates",
+      "kind": "modernize",
+      "files": ["js"],
+      "pattern": "(from\\s+['\"]moment(-timezone)?['\"]|require\\s*\\(\\s*['\"]moment(-timezone)?['\"]\\s*\\))",
+      "problem": "moment is in maintenance mode and adds weight for formatting the browser can do.",
+      "use": "Intl.DateTimeFormat and Intl.RelativeTimeFormat for display; Temporal where the browsers you support have it.",
+      "keep_when": "Heavy time-zone arithmetic in a codebase already built on it.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl"
+    },
+    {
+      "id": "user-agent-sniffing",
+      "kind": "modernize",
+      "files": ["js"],
+      "pattern": "navigator\\.(userAgent|platform|appVersion)\\b",
+      "problem": "Behaviour depends on the browser's name string, which browsers freeze or fake.",
+      "use": "Feature detection ('x' in object, CSS @supports), or navigator.userAgentData where available.",
+      "keep_when": "Logging or analytics only, not deciding behaviour.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Browser_detection_using_the_user_agent"
+    },
+    {
+      "id": "image-without-size",
+      "kind": "modernize",
+      "files": ["html", "jsx"],
+      "pattern": "<img\\b[^>]*>",
+      "flags": "is",
+      "unless_in_match": "\\bwidth\\s*=.*\\bheight\\s*=|\\bheight\\s*=.*\\bwidth\\s*=|\\bfill\\b|aspect-ratio",
+      "problem": "An image has no width and height, so the page jumps when it loads (layout shift).",
+      "use": "Set width and height attributes (the browser keeps the ratio when CSS resizes it), or a CSS aspect-ratio.",
+      "keep_when": "Its size is set in CSS on a fixed-size container; say so in the keep note.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"
+    },
+    {
+      "id": "password-without-autocomplete",
+      "kind": "modernize",
+      "files": ["html", "jsx"],
+      "pattern": "<input\\b[^>]*type\\s*=\\s*[\"']password[\"'][^>]*>",
+      "flags": "is",
+      "unless_in_match": "autocomplete\\s*=",
+      "problem": "A password field does not say whether it is a current or a new password, so password managers guess.",
+      "use": "autocomplete=\"current-password\" on sign-in and autocomplete=\"new-password\" on sign-up and change forms.",
+      "keep_when": "Never for real passwords.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete"
+    },
+    {
+      "id": "contact-field-as-text",
+      "kind": "modernize",
+      "files": ["html", "jsx"],
+      "pattern": "<input\\b(?=[^>]*type\\s*=\\s*[\"']text[\"'])(?=[^>]*\\b(name|id)\\s*=\\s*[\"'][^\"']*(email|e-mail|phone|mobile|tel)[^\"']*[\"'])[^>]*>",
+      "flags": "is",
+      "problem": "An email or phone field uses type=text, so phones show the wrong keyboard and autofill misses it.",
+      "use": "type=\"email\" or type=\"tel\" with a matching autocomplete value (email, tel).",
+      "keep_when": "The field accepts several kinds of value (an email or a username).",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input"
+    },
+    {
+      "id": "one-time-code-field",
+      "kind": "modernize",
+      "files": ["html", "jsx"],
+      "pattern": "<input\\b(?=[^>]*\\b(name|id)\\s*=\\s*[\"'][^\"']*(otp|one-?time|verification-?code|sms-?code)[^\"']*[\"'])[^>]*>",
+      "flags": "is",
+      "unless_in_match": "one-time-code",
+      "problem": "A verification code field lacks autocomplete=\"one-time-code\", so phones cannot fill the code from the message.",
+      "use": "autocomplete=\"one-time-code\" and inputmode=\"numeric\".",
+      "keep_when": "The code is not sent by SMS or email.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete"
+    },
+    {
+      "id": "old-browser-css-hack",
+      "kind": "modernize",
+      "files": ["css"],
+      "pattern": "(progid:DXImageTransform|\\bexpression\\s*\\(|^\\s*[*_][a-z-]+\\s*:|behavior\\s*:\\s*url)",
+      "flags": "im",
+      "problem": "CSS written for Internet Explorer, which no supported browser reads.",
+      "use": "Delete it.",
+      "keep_when": "Never; Internet Explorer is retired.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "about": "Example grading scheme in the format gradebook_check.py reads with --scheme. The categories, weights, late rule and letter scale are made up for tests and examples; they are not any school's or district's policy. Replace every value with the scheme in your own syllabus.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "categories": {
+    "Homework": { "weight": 30, "drop_lowest": 1, "within": "points", "items": { "HW1": 10, "HW2": 10, "HW3": 10, "HW4": 10 }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "Quizzes": { "weight": 20, "items": { "Q1": 20, "Q2": 20 }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "Exams": { "weight": 50, "items": { "Midterm": 100, "Final": 100 }, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  },
+  "missing": "zero",
+  "late_penalty": { "percent_per_day": 10, "max_percent": 50, "grace_days": 0, "of": "score", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "round_before_letter": null,
+  "extra_credit": false,
+  "scale": [
+    { "letter": "A", "min": 90, "source": "made-up example of a 10-point scale; many courses use plus and minus steps or other cut-offs", "checked": "2026-12-10", "verified": false },
+    { "letter": "B", "min": 80, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "letter": "C", "min": 70, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "letter": "D", "min": 60, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "letter": "F", "min": 0, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  ]
+}

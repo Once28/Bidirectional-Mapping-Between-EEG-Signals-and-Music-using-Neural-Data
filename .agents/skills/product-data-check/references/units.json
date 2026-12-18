@@ -1,0 +1,24 @@
+{
+  "units": {
+    "value": {
+      "g": { "dimension": "mass", "to_base": "1" },
+      "kg": { "dimension": "mass", "to_base": "1000" },
+      "mg": { "dimension": "mass", "to_base": "0.001" },
+      "oz": { "dimension": "mass", "to_base": "28.349523125" },
+      "lb": { "dimension": "mass", "to_base": "453.59237" },
+      "ml": { "dimension": "volume", "to_base": "1" },
+      "cl": { "dimension": "volume", "to_base": "10" },
+      "l": { "dimension": "volume", "to_base": "1000" },
+      "fl oz": { "dimension": "volume", "to_base": "29.5735295625" },
+      "ea": { "dimension": "count", "to_base": "1" },
+      "grm": { "dimension": "mass", "to_base": "1" },
+      "kgm": { "dimension": "mass", "to_base": "1000" },
+      "mlt": { "dimension": "volume", "to_base": "1" },
+      "ltr": { "dimension": "volume", "to_base": "1000" },
+      "h87": { "dimension": "count", "to_base": "1" }
+    },
+    "source": "mstack example list: common short units plus a few UN/ECE Recommendation 20 codes (GRM, KGM, MLT, LTR, H87) as GS1 data pools use them. Not the full code list; replace with the list your retailer or data pool accepts. Conversion factors for oz, lb and fl oz (US) are from the international yard and pound definitions, written from memory.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

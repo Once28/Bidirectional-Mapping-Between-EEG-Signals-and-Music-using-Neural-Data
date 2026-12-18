@@ -1,0 +1,23 @@
+{
+  "about": "Defaults and example values read by grant_budget_check.py. The grant agreement the user gives wins over every value here. Replace the examples with your funder's terms.",
+  "default_variance_pct": {
+    "value": "0",
+    "unit": "percent over the budget line",
+    "source": "mstack default: no over-spend is allowed unless the grant terms, the budget row or --variance state an allowed variance. Many funders allow some rebudgeting between lines; take the figure from your award letter.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "indirect_line_words": {
+    "value": ["indirect", "overhead", "f&a", "f and a", "facilities and administrative", "admin fee", "administrative fee", "idc"],
+    "source": "mstack default: words that mark a budget or spend line as an indirect cost when no type column says so. Add the names your chart of accounts uses.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "example_indirect_cap_pct": {
+    "value": "15",
+    "unit": "percent of modified total direct costs",
+    "source": "Example only, not used as a default: the US federal de minimis indirect cost rate in 2 CFR 200.414(f) as revised in 2024 (earlier text said 10%). The script never applies it on its own; the cap comes from each grant's terms.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

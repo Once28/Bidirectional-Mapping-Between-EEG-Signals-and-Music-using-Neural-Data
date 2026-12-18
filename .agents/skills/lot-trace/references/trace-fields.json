@@ -1,0 +1,58 @@
+{
+  "about": "Record types lot_trace.py reads, the columns each needs before a lot can be traced, and the common header names it accepts. These are mstack defaults for one step back and one step forward; they are not the key data elements of any regulation. Replace or extend them for your own records.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "files": {
+    "receipts": {
+      "value": ["lot", "supplier", "supplier_lot"],
+      "optional": ["qty", "date"],
+      "source": "mstack default: a received lot links to one supplier and the supplier's own lot number",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "production": {
+      "value": ["lot", "input_lot"],
+      "optional": ["qty", "output_qty", "date"],
+      "source": "mstack default: one row per input lot consumed into an output lot; qty is the amount of the input used, output_qty the amount of the output made",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "shipments": {
+      "value": ["lot", "customer"],
+      "optional": ["qty", "date", "shipment"],
+      "source": "mstack default: a shipped lot links to one customer",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "on_hand": {
+      "value": ["lot"],
+      "optional": ["qty"],
+      "source": "mstack default: lots still in stock, so a lot with no shipment or use is not reported as a dead end",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  },
+  "aliases": {
+    "value": {
+      "lot": ["lot", "lot_no", "lot_number", "lot_id", "batch", "batch_no", "batch_number", "output_lot", "product_lot"],
+      "supplier": ["supplier", "vendor", "supplier_name", "vendor_name", "from"],
+      "supplier_lot": ["supplier_lot", "supplier_batch", "vendor_lot", "supplier_lot_no", "source_lot"],
+      "input_lot": ["input_lot", "component_lot", "consumed_lot", "ingredient_lot", "from_lot", "raw_lot"],
+      "customer": ["customer", "ship_to", "consignee", "customer_name", "to"],
+      "qty": ["qty", "quantity", "units", "input_qty", "consumed_qty", "received_qty", "shipped_qty"],
+      "output_qty": ["output_qty", "produced_qty", "yield_qty", "made_qty"],
+      "date": ["date", "received_date", "receipt_date", "production_date", "ship_date", "shipped_date"],
+      "shipment": ["shipment", "shipment_id", "shipment_no", "bol", "delivery"]
+    },
+    "source": "mstack default: header names seen in common ERP and spreadsheet exports; use --map for others",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "quantity_tolerance": {
+    "value": "0",
+    "unit": "same unit as the qty column",
+    "source": "mstack default: out of a lot may not exceed what came in; change with --tolerance",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

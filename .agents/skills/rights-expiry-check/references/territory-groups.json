@@ -1,0 +1,25 @@
+{
+  "about": "Example territory groups in the format rights_expiry_check.py reads with --groups. A group name in a territory cell is read as all of its members, so a grant for EXAMPLE-DACH overlaps one for DE. These groups are examples for tests; they are not an official or complete list. Write your own file with the groups your contracts use.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "groups": {
+    "EXAMPLE-DACH": {
+      "value": ["DE", "AT", "CH"],
+      "source": "made-up example group using ISO 3166-1 alpha-2 codes",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "EXAMPLE-NORDICS": {
+      "value": ["DK", "FI", "IS", "NO", "SE"],
+      "source": "made-up example group using ISO 3166-1 alpha-2 codes",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "EXAMPLE-UK-IE": {
+      "value": ["GB", "IE"],
+      "source": "made-up example group using ISO 3166-1 alpha-2 codes",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

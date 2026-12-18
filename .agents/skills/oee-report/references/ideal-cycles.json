@@ -1,0 +1,10 @@
+{
+  "about": "Example of the file oee_report.py reads with --ideal: ideal (fastest sustained) seconds per piece for each machine. These machines and times are made up. Use the nameplate or validated cycle times for your own machines.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "machines": {
+    "PRESS-1": { "ideal_cycle_s": 30, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "PRESS-2": { "ideal_cycle_s": 30, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "CNC-1": { "ideal_cycle_s": 20, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  }
+}

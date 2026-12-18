@@ -1,0 +1,10 @@
+{
+  "about": "Example list of names that mean the same ad platform, so 'Google Ads' in an export and 'google' on an invoice are matched. A small example set, not a complete list: add the names your exports and agency use. Matching ignores case and extra spaces.",
+  "platforms": {
+    "google ads": { "value": ["google", "adwords", "google adwords", "google search"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "meta": { "value": ["facebook", "facebook ads", "meta ads", "instagram", "fb"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "microsoft ads": { "value": ["bing", "bing ads", "microsoft advertising"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "linkedin": { "value": ["linkedin ads", "linkedin marketing"], "source": "mstack example set", "checked": "2026-12-10", "verified": false },
+    "tiktok": { "value": ["tiktok ads", "tik tok"], "source": "mstack example set", "checked": "2026-12-10", "verified": false }
+  }
+}

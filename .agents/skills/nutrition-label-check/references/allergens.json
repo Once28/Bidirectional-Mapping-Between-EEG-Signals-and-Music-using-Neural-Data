@@ -1,0 +1,204 @@
+{
+  "about": "Allergen groups and example ingredient words that indicate them. 'except' phrases are removed before matching (cocoa butter is not milk). Replace or extend with your market's list.",
+  "sets": {
+    "US-FALCPA-2023": {
+      "about": "Example: 9 US major food allergens.",
+      "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+      "checked": "2026-12-10",
+      "verified": false,
+      "groups": {
+        "milk": {
+          "names": [
+            "milk",
+            "dairy"
+          ],
+          "words": [
+            "milk",
+            "whey",
+            "casein",
+            "caseinate",
+            "butter",
+            "cream",
+            "cheese",
+            "yogurt",
+            "yoghurt",
+            "lactose",
+            "ghee",
+            "buttermilk"
+          ],
+          "except": [
+            "cocoa butter",
+            "shea butter",
+            "peanut butter",
+            "nut butter",
+            "almond butter",
+            "coconut milk",
+            "oat milk",
+            "almond milk",
+            "soy milk",
+            "cream of tartar"
+          ],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        },
+        "egg": {
+          "names": [
+            "egg",
+            "eggs"
+          ],
+          "words": [
+            "egg",
+            "albumin",
+            "albumen",
+            "egg white",
+            "egg yolk",
+            "meringue"
+          ],
+          "except": [
+            "eggplant"
+          ],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        },
+        "fish": {
+          "names": [
+            "fish"
+          ],
+          "words": [
+            "fish",
+            "anchovy",
+            "anchovies",
+            "cod",
+            "salmon",
+            "tuna",
+            "haddock",
+            "pollock",
+            "tilapia"
+          ],
+          "except": [],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        },
+        "crustacean shellfish": {
+          "names": [
+            "crustacean shellfish",
+            "shellfish",
+            "crustaceans"
+          ],
+          "words": [
+            "shrimp",
+            "prawn",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "except": [],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        },
+        "tree nuts": {
+          "names": [
+            "tree nuts",
+            "tree nut",
+            "nuts"
+          ],
+          "words": [
+            "almond",
+            "almonds",
+            "cashew",
+            "cashews",
+            "hazelnut",
+            "hazelnuts",
+            "walnut",
+            "walnuts",
+            "pecan",
+            "pecans",
+            "pistachio",
+            "pistachios",
+            "macadamia",
+            "brazil nut",
+            "brazil nuts"
+          ],
+          "except": [],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        },
+        "peanuts": {
+          "names": [
+            "peanuts",
+            "peanut"
+          ],
+          "words": [
+            "peanut",
+            "peanuts",
+            "groundnut",
+            "groundnuts",
+            "arachis oil"
+          ],
+          "except": [],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        },
+        "wheat": {
+          "names": [
+            "wheat",
+            "gluten"
+          ],
+          "words": [
+            "wheat",
+            "spelt",
+            "semolina",
+            "durum",
+            "farina",
+            "einkorn",
+            "kamut"
+          ],
+          "except": [
+            "buckwheat"
+          ],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        },
+        "soy": {
+          "names": [
+            "soy",
+            "soya",
+            "soybeans"
+          ],
+          "words": [
+            "soy",
+            "soya",
+            "soybean",
+            "soybeans",
+            "tofu",
+            "edamame"
+          ],
+          "except": [],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        },
+        "sesame": {
+          "names": [
+            "sesame"
+          ],
+          "words": [
+            "sesame",
+            "tahini"
+          ],
+          "except": [],
+          "source": "Example modelled on the US major food allergens (FALCPA 2004 plus sesame from the FASTER Act, 2023), from memory. The words are a small example set, not a complete list of ingredient names that contain each allergen.",
+          "checked": "2026-12-10",
+          "verified": false
+        }
+      }
+    }
+  }
+}

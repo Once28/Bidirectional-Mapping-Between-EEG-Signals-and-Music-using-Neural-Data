@@ -1,0 +1,20 @@
+{
+  "lengths": {
+    "value": [8, 12, 13, 14],
+    "source": "GS1 General Specifications, GTIN formats GTIN-8, GTIN-12, GTIN-13, GTIN-14 (written from memory, not re-read)",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "check_digit": {
+    "value": "mod-10: from the rightmost digit before the check digit, weights 3,1,3,1...; check = (10 - sum mod 10) mod 10",
+    "source": "GS1 General Specifications, standard check digit calculation (written from memory, not re-read)",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "comparison": {
+    "value": "GTINs are compared right-aligned and zero-padded to 14 digits, so a GTIN-12 and the same number as GTIN-13 with a leading zero are one item",
+    "source": "GS1 General Specifications, GTIN-14 data structure (written from memory, not re-read)",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

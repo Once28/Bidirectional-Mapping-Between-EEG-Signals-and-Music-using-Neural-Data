@@ -1,0 +1,20 @@
+{
+  "min_levels": {
+    "value": 3,
+    "source": "mstack default: a rubric needs at least three defined levels (for example weak, meets, strong) before two interviewers can score the same answer the same way. Set your own scale here.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "placeholder_words": {
+    "value": ["tbd", "todo", "tba", "n/a", "na", "xxx", "...", "-", "?", "fill in", "lorem ipsum"],
+    "source": "mstack default: rubric level texts that mean the level was never written. A small example list; add your team's own placeholders.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "near_duplicate_ratio": {
+    "value": "0.90",
+    "source": "mstack default: two question texts given to different interviewers that are at least this similar (difflib ratio after lower-casing and dropping punctuation) are a warning, not a failure, because a person decides whether they ask the same thing.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

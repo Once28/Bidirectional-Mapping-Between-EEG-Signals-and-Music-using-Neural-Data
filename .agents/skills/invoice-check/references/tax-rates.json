@@ -1,0 +1,10 @@
+{
+  "about": "Example rates file in the format invoice_check.py reads with --rates. These codes are made up for tests and examples; they are not the rates of any country. Use your own file with the rates your accountant confirmed.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "rates": {
+    "TAX-A": { "percent": "10", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "TAX-B": { "percent": "5", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "ZERO": { "percent": "0", "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  }
+}

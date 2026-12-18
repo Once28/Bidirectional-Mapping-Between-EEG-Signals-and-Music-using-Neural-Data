@@ -1,0 +1,9 @@
+{
+  "about": "Fields offer_check.py treats as required in every offer letter. A starting set chosen for this skill, not a legal list; what an offer letter has to contain depends on the country and the employer. Copy this file, change the list, and pass it with --required.",
+  "fields": {
+    "value": ["candidate", "title", "level", "location", "currency", "base_salary", "start_date", "signing_date"],
+    "source": "mstack choice for offer-check; not taken from any law",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

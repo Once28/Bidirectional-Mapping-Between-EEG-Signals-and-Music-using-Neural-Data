@@ -1,0 +1,24 @@
+{
+  "about": "Defaults lead_time_report.py uses when no flag is given. They are mstack choices for a first report, not an industry standard. Replace them with your own policy.",
+  "grace_days": {
+    "value": 0,
+    "unit": "calendar days",
+    "source": "mstack default: a receipt counts as on time only on or before the promised date. Many buyers allow 1 to 3 days; set --grace for yours.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "outlier_iqr_factor": {
+    "value": "1.5",
+    "unit": "times the interquartile range",
+    "source": "Tukey's fences, the common textbook rule for outliers (Tukey, Exploratory Data Analysis, 1977), written from memory.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "min_receipts_for_outliers": {
+    "value": 4,
+    "unit": "received order lines per supplier",
+    "source": "mstack default: with fewer receipts the quartiles say little, so outliers are not computed for that supplier.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

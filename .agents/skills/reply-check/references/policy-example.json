@@ -1,0 +1,12 @@
+{
+  "about": "Example policy file in the format reply_check.py reads with --policy. The numbers are made up for tests and examples; they are not any company's policy and not a legal minimum. Replace every value with your own support policy.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "refund_days_max": { "value": 30, "unit": "days", "source": "made-up example: the longest refund or return window a reply may name", "checked": "2026-12-10", "verified": false },
+  "delivery_days_min": { "value": 3, "unit": "days", "source": "made-up example: the shortest delivery time a reply may promise", "checked": "2026-12-10", "verified": false },
+  "discount_percent_max": { "value": 15, "unit": "percent", "source": "made-up example: the largest discount an agent may offer", "checked": "2026-12-10", "verified": false },
+  "compensation_max": { "value": "25.00", "unit": "currency amount", "source": "made-up example: the largest goodwill credit, voucher or gift card", "checked": "2026-12-10", "verified": false },
+  "compensation_currency": { "value": "USD", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "banned_phrases": { "value": ["guarantee", "guaranteed", "never happen again", "lifetime warranty", "legal action"], "source": "made-up example: phrases the support team has agreed not to use", "checked": "2026-12-10", "verified": false },
+  "allowed_fields": { "value": ["ticket.requester.first_name", "ticket.id", "current_user.name"], "source": "made-up example: merge fields the help desk fills when the reply is sent", "checked": "2026-12-10", "verified": false }
+}

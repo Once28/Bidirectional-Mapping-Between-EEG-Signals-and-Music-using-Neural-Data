@@ -1,0 +1,16 @@
+{
+  "about": "Card number prefixes (IIN ranges) and lengths card_scan.py treats as a primary account number when the number is also Luhn-valid. A small labelled set written from memory, not the card networks' own tables. Add or remove ranges for the networks you accept.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "networks": [
+    { "name": "Visa", "value": { "prefixes": ["4"], "lengths": [13, 16, 19] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false },
+    { "name": "Mastercard", "value": { "ranges": [["51", "55"], ["2221", "2720"]], "lengths": [16] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false },
+    { "name": "American Express", "value": { "prefixes": ["34", "37"], "lengths": [15] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false },
+    { "name": "Discover", "value": { "prefixes": ["6011", "65"], "ranges": [["644", "649"]], "lengths": [16, 19] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false },
+    { "name": "JCB", "value": { "ranges": [["3528", "3589"]], "lengths": [16, 19] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false },
+    { "name": "Diners Club", "value": { "prefixes": ["36", "38", "39"], "ranges": [["300", "305"]], "lengths": [14, 16, 19] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false },
+    { "name": "UnionPay", "value": { "prefixes": ["62"], "lengths": [16, 17, 18, 19] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false },
+    { "name": "Maestro", "value": { "prefixes": ["50", "56", "57", "58", "6304", "6759", "6761", "6762", "6763"], "lengths": [13, 14, 15, 16, 17, 18, 19] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false },
+    { "name": "RuPay", "value": { "prefixes": ["60", "81", "82", "508"], "lengths": [16] }, "source": "commonly published IIN range, from memory", "checked": "2026-12-10", "verified": false }
+  ]
+}

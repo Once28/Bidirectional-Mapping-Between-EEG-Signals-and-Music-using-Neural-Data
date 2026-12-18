@@ -1,0 +1,10 @@
+{
+  "_about": "Settings outreach_check.py reads. Values marked verified false are common practice, not rules read in a primary source during this work. Change them here or override with the script's flags.",
+  "subject_max_chars": {
+    "value": 60,
+    "unit": "characters",
+    "source": "Convention: many mail clients cut subject lines in the inbox list somewhere around 40 to 70 characters depending on the client and screen. mstack setting; a longer subject is a warning, never a failure.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

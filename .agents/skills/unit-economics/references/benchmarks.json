@@ -1,0 +1,19 @@
+{
+  "_about": "Rules of thumb widely quoted for subscription businesses. Shown for information only; the script never fails on them. Pass your own --target to check against a number you chose.",
+  "ltv_cac": {
+    "value": 3,
+    "direction": "at least",
+    "unit": "ratio",
+    "source": "common rule of thumb in SaaS investor writing; no single primary source",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "payback": {
+    "value": 12,
+    "direction": "at most",
+    "unit": "months",
+    "source": "common rule of thumb in SaaS investor writing; no single primary source",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

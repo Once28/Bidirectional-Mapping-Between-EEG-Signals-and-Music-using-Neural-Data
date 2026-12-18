@@ -1,0 +1,22 @@
+{
+  "about": "Reporting clocks pv_case_check.py applies with --rules. Day 0 is the receipt date (the day the minimum criteria were first known). A case is late when submitted more than 'days' calendar days after day 0. The first rule whose 'when' matches a case applies; a case no rule matches has no clock. Use --rules-file for your own SOP or local regulation.",
+  "rule_sets": {
+    "ich-e2d": {
+      "value": [
+        { "when": { "serious": true, "expected": false }, "days": 15 }
+      ],
+      "source": "ICH E2D (2003), expedited reporting: serious and unexpected adverse drug reactions within 15 calendar days of first knowledge. Spontaneous reports are treated as having a suspected causal link. Written from memory; check the current revision (an R1 update exists) before relying on it.",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "eu-gvp-vi": {
+      "value": [
+        { "when": { "serious": true }, "days": 15 },
+        { "when": { "serious": false }, "days": 90 }
+      ],
+      "source": "EU GVP Module VI (Rev 2): serious ICSRs within 15 days and non-serious ICSRs within 90 days of receipt, whether expected or not. Written from memory, not re-read for this file.",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

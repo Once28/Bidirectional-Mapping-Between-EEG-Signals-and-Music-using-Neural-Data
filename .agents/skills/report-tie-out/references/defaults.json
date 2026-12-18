@@ -1,0 +1,22 @@
+{
+  "about": "Defaults report_tie_out.py reads. Replace them with the rounding policy your finance team uses. Nothing here comes from an accounting standard.",
+  "tolerance": {
+    "value": "0",
+    "unit": "report currency units, after --scale",
+    "source": "mstack default: a report in full units ties exactly. A report rounded to thousands usually needs --tolerance 1 so a rounding difference of one unit is listed as INFO instead of failing.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "sign_convention": {
+    "value": "source amount = debit - credit; mapping sign -1 shows credit balances (revenue, liabilities, equity) as positive",
+    "source": "mstack default, common practice; your chart of accounts may differ",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "standards_checked": {
+    "value": "none",
+    "source": "The script checks arithmetic against the user's own mapping. It does not check presentation or classification against IFRS, US GAAP or any local GAAP.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

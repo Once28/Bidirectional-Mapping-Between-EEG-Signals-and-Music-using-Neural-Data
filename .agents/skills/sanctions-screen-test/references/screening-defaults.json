@@ -1,0 +1,40 @@
+{
+  "about": "Defaults sanctions_screen_test.py reads. They are example settings for a test run, not any regulator's rule. Replace them with the values in your own screening policy (how old a list may be, which columns your list export has) and pass them as flags or edit a copy of this file and pass it with --defaults.",
+  "rule_set": {
+    "value": "mstack example screening-test policy 2026-12-10",
+    "source": "made up for mstack; not OFAC, UN, EU, UK OFSI or any other authority's rule",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_age_days": {
+    "value": 7,
+    "unit": "days",
+    "source": "example setting; official lists change often and many firms load updates within a day. Use your own policy figure.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "expected_columns": {
+    "value": ["entry_id", "name"],
+    "source": "example minimum for a list export; add the columns your vendor's export really has (type, program, aliases) with --columns",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "variant_kinds": {
+    "value": ["exact", "transliterated", "fuzzy"],
+    "source": "the three kinds of test name this skill expects in a test set; 'control' rows (expected miss) are counted separately",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "hit_words": {
+    "value": ["hit", "yes", "y", "true", "1", "match", "matched", "alert", "potential match", "possible match"],
+    "source": "common words in screening exports for an alert; extend with --hit-word",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "miss_words": {
+    "value": ["miss", "no", "n", "false", "0", "clear", "no match", "no_match", "none", "pass"],
+    "source": "common words in screening exports for no alert; extend with --miss-word",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

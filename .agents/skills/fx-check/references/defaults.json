@@ -1,0 +1,20 @@
+{
+  "max_age_days": {
+    "value": 0,
+    "source": "mstack default: a conversion uses the rate dated on its own date. Set --max-age 3 (or your policy) to let a Friday rate carry over a weekend; older rates are listed as stale.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "rounding": {
+    "value": "half-up",
+    "source": "mstack default when the user declares none. Banks and ledgers differ (half-even is common in some systems); declare yours with --rounding.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "tolerance": {
+    "value": "0",
+    "source": "mstack default: a converted amount equals amount x rate after the declared rounding, exactly. Raise --tolerance only if your policy allows a difference.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

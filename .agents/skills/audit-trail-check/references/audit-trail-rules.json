@@ -1,0 +1,26 @@
+{
+  "rule_set": {
+    "value": "21 CFR Part 11 (section 11.10(e), audit trails; 11.10(d) and 11.100, unique user accounts) and EU GMP Volume 4 Annex 11 (2011 revision, section 9 audit trails and section 12 security)",
+    "source": "US FDA 21 CFR Part 11 (1997, as amended); EudraLex Volume 4 Annex 11, Computerised Systems (2011). Read from memory, not re-read for this file; check the current text before relying on it.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "reason_required_for": {
+    "value": ["modify", "delete"],
+    "source": "Annex 11 section 9: the reason for a change or deletion of GMP-relevant data is documented. Part 11 itself does not require a reason; many predicate rules and company SOPs do. Change this list to match your SOP.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "generic_user_ids": {
+    "value": ["admin", "administrator", "root", "system", "sysadmin", "test", "tester", "testuser", "user", "user1", "guest", "shared", "lab", "labuser", "qc", "qa", "operator", "operator1", "analyst", "default", "service", "supervisor", "everyone", "unknown"],
+    "source": "mstack example list of names that usually mean a shared or generic account. Not an official list. Replace it with the generic names used on your systems; name real service accounts with --allow-user.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_gap_hours_warning": {
+    "value": 72,
+    "source": "mstack default: consecutive entries further apart than this are listed as a warning (a quiet weekend is normal). Pass --max-gap-hours to make a longer gap a failure for a system that runs every day.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

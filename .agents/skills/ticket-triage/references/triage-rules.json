@@ -1,0 +1,37 @@
+{
+  "about": "Example rules for ticket_triage.py. The keyword lists and SLA hours are a small made-up starting set, not an industry standard and not anyone's contract. Copy this file, replace the values with your own support policy, and pass it with --rules. Keywords match whole words or phrases, case ignored, in the subject, body and tags. A ticket gets every type whose keywords it contains; the first listed is its main type. Priorities are listed from most to least urgent.",
+  "types": {
+    "value": {
+      "outage": ["down", "outage", "not loading", "500 error", "cannot connect", "unreachable"],
+      "billing": ["invoice", "charge", "charged", "refund", "billing", "payment", "receipt", "subscription"],
+      "access": ["login", "log in", "password", "locked out", "2fa", "sso", "reset link"],
+      "bug": ["bug", "error", "crash", "crashes", "broken", "doesn't work", "does not work", "wrong"],
+      "cancellation": ["cancel", "cancellation", "close my account", "delete my account"],
+      "feature-request": ["feature request", "would be nice", "please add", "can you add", "wish"],
+      "how-to": ["how do i", "how to", "where is", "where can i", "is it possible"]
+    },
+    "source": "mstack example set, made up for tests; replace with your own categories",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "urgent": {
+    "value": {
+      "keywords": ["urgent", "asap", "outage", "down", "data loss", "security", "breach", "all users", "production"],
+      "min_priority": "high"
+    },
+    "source": "mstack example set: a ticket containing one of these words is expected at min_priority or above; replace with your own",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "priorities": {
+    "value": [
+      { "name": "urgent", "aliases": ["urgent", "p1", "critical", "sev1"], "first_response_hours": "1", "resolution_hours": "8" },
+      { "name": "high", "aliases": ["high", "p2", "sev2"], "first_response_hours": "4", "resolution_hours": "24" },
+      { "name": "normal", "aliases": ["normal", "medium", "p3", "sev3"], "first_response_hours": "8", "resolution_hours": "72" },
+      { "name": "low", "aliases": ["low", "p4", "sev4"], "first_response_hours": "24", "resolution_hours": "120" }
+    ],
+    "source": "mstack example SLA targets in calendar hours, made up; not any vendor's or contract's numbers. Use the targets in your own SLA",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

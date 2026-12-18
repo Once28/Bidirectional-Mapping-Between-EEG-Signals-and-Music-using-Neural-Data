@@ -1,0 +1,10 @@
+{
+  "about": "Plausible ranges for one listing. These are wide mstack defaults that catch typos (a size of 12, a price of 0); they are not market data. Narrow them for your market or pass --price-min, --price-max, --size-min and --size-max.",
+  "price": { "value": { "min": "1000", "max": "500000000" }, "source": "mstack default, any currency", "checked": "2026-12-10", "verified": false },
+  "size_sqft": { "value": { "min": "100", "max": "200000" }, "source": "mstack default", "checked": "2026-12-10", "verified": false },
+  "size_sqm": { "value": { "min": "10", "max": "20000" }, "source": "mstack default", "checked": "2026-12-10", "verified": false },
+  "beds": { "value": { "min": 0, "max": 20 }, "source": "mstack default; whole numbers only", "checked": "2026-12-10", "verified": false },
+  "baths": { "value": { "min": 0, "max": 20, "step": "0.5" }, "source": "mstack default; half baths allowed", "checked": "2026-12-10", "verified": false },
+  "band_percent": { "value": "30", "source": "mstack default: price per area within 30% of the median of comparable listings", "checked": "2026-12-10", "verified": false },
+  "min_comps": { "value": 3, "source": "mstack default: fewer comparables than this and the band is not checked", "checked": "2026-12-10", "verified": false }
+}

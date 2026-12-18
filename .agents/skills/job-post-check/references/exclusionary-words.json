@@ -1,0 +1,22 @@
+{
+  "about": "Example word list that job_post_check.py looks for in a job post. Small and clearly incomplete: add the words your hiring team agreed on and remove ones that do not fit your language or market. level 'fail' fails the check; level 'warn' is listed and does not fail. Matching is whole words, case ignored.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "terms": [
+    { "value": "young", "category": "age", "level": "fail", "suggest": "describe the work, not the age of the team", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "youthful", "category": "age", "level": "fail", "suggest": "drop it", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "digital native", "category": "age", "level": "fail", "suggest": "name the tools the person will use", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "recent graduate", "category": "age", "level": "warn", "suggest": "state the experience level instead, e.g. 0-2 years", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "salesman", "category": "gender-coded", "level": "fail", "suggest": "salesperson or account executive", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "chairman", "category": "gender-coded", "level": "fail", "suggest": "chair", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "manpower", "category": "gender-coded", "level": "fail", "suggest": "staffing or people", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "he will", "category": "gender-coded", "level": "fail", "suggest": "you will, or they will", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "rockstar", "category": "gender-coded", "level": "warn", "suggest": "name the skill level you mean", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "ninja", "category": "gender-coded", "level": "warn", "suggest": "name the skill level you mean", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "aggressive", "category": "gender-coded", "level": "warn", "suggest": "ambitious or proactive", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "able-bodied", "category": "ableist", "level": "fail", "suggest": "state the physical task and that adjustments are available", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "no disabilities", "category": "ableist", "level": "fail", "suggest": "drop it", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "crazy", "category": "ableist", "level": "warn", "suggest": "fast-paced, or describe the pace", "source": "mstack example list", "checked": "2026-12-10", "verified": false },
+    { "value": "insane", "category": "ableist", "level": "warn", "suggest": "describe what you mean", "source": "mstack example list", "checked": "2026-12-10", "verified": false }
+  ]
+}

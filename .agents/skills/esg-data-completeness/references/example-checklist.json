@@ -1,0 +1,19 @@
+{
+  "about": "Example checklist in the format esg_completeness.py reads. The metrics, sites and periods are made up to show the format. It is not ESRS, GRI, ISSB or any other framework's list; build your own from the framework and version you report under.",
+  "framework": { "value": "Example only (made up)", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "version": { "value": "0.1", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "periods": { "value": ["2024", "2025"], "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "sites": { "value": ["North Plant", "South Office"], "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "yoy_threshold_percent": { "value": 20, "unit": "percent", "source": "mstack default, see defaults.json", "checked": "2026-12-10", "verified": false },
+  "metrics": {
+    "value": [
+      { "id": "energy_total", "unit": "MWh", "level": "site", "aliases": ["total energy consumption"] },
+      { "id": "water_withdrawal", "unit": ["m3", "cubic metres"], "level": "site" },
+      { "id": "employees_total", "unit": "headcount", "level": "group", "yoy_threshold_percent": 10 },
+      { "id": "climate_policy", "type": "text", "level": "group" }
+    ],
+    "source": "made-up example metrics to show site-level, group-level and text items",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

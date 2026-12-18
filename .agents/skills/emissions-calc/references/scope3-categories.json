@@ -1,0 +1,25 @@
+{
+  "about": "The 15 scope 3 category numbers emissions_calc.py accepts, with short labels. Numbering follows the GHG Protocol Corporate Value Chain (Scope 3) Standard (2011) as remembered; the labels were not re-read from the standard during this work.",
+  "categories": {
+    "value": {
+      "1": "Purchased goods and services",
+      "2": "Capital goods",
+      "3": "Fuel- and energy-related activities",
+      "4": "Upstream transportation and distribution",
+      "5": "Waste generated in operations",
+      "6": "Business travel",
+      "7": "Employee commuting",
+      "8": "Upstream leased assets",
+      "9": "Downstream transportation and distribution",
+      "10": "Processing of sold products",
+      "11": "Use of sold products",
+      "12": "End-of-life treatment of sold products",
+      "13": "Downstream leased assets",
+      "14": "Franchises",
+      "15": "Investments"
+    },
+    "source": "GHG Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard, 2011 (from memory)",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

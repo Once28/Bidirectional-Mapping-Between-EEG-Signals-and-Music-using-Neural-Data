@@ -1,0 +1,14 @@
+{
+  "about": "Example schedule in the format retention_check.py reads with --schedule. The series codes and periods are made up for tests and examples; they are not taken from any government, archive or company schedule. Use your organisation's approved schedule, with its real name and version.",
+  "name": "Example Records Schedule (made up)",
+  "version": "example-1",
+  "checked": "2026-12-10",
+  "verified": false,
+  "fiscal_year_start": "07-01",
+  "series": {
+    "EX-FIN-01": { "title": "Paid invoices (example)", "retention": "7y", "trigger": "created", "cutoff": "fiscal_year", "disposition": "destroy", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "EX-COR-01": { "title": "General correspondence (example)", "retention": "3y", "trigger": "last_action", "cutoff": "calendar_year", "disposition": "destroy", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "EX-PER-01": { "title": "Personnel files of leavers (example)", "retention": "6y", "trigger": "last_action", "disposition": "destroy", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "EX-MIN-01": { "title": "Board minutes (example)", "retention": "permanent", "disposition": "transfer to archive", "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  }
+}

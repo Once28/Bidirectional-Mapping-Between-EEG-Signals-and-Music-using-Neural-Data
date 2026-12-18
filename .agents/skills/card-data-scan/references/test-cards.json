@@ -1,0 +1,18 @@
+{
+  "about": "Card numbers that payment providers publish for test mode. A number in this list is reported as a test card, not as a leaked card. A short example set from memory; add the numbers from your own provider's testing page.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "cards": [
+    { "value": "4242424242424242", "source": "Stripe test card, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "4000056655665556", "source": "Stripe test card (debit), from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "5555555555554444", "source": "Stripe test card, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "2223003122003222", "source": "Stripe test card, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "378282246310005", "source": "Stripe and others, Amex test card, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "371449635398431", "source": "Amex test card, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "6011111111111117", "source": "Discover test card, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "3566002020360505", "source": "JCB test card, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "4111111111111111", "source": "widely used Visa test number, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "5105105105105100", "source": "widely used Mastercard test number, from memory", "checked": "2026-12-10", "verified": false },
+    { "value": "4012888888881881", "source": "widely used Visa test number, from memory", "checked": "2026-12-10", "verified": false }
+  ]
+}

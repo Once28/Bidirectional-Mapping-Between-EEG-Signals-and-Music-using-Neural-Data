@@ -1,0 +1,22 @@
+{
+  "about": "Example playbook in the format contract_check.py reads with --playbook. It is made up for mstack tests and examples: it is not a legal standard, a law firm's playbook or any jurisdiction's rule. Replace it with the playbook your lawyer or legal team approved. Patterns are regular expressions matched within one sentence, case ignored.",
+  "version": "example-2026-12-10",
+  "checked": "2026-12-10",
+  "verified": false,
+  "required_clauses": [
+    { "id": "governing-law", "value": { "headings": ["governing law", "jurisdiction"], "phrases": ["governed by the laws of"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "id": "termination", "value": { "headings": ["termination"], "phrases": ["may terminate this agreement"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "id": "limitation-of-liability", "value": { "headings": ["limitation of liability", "liability"], "phrases": ["aggregate liability", "liability shall not exceed"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "id": "confidentiality", "value": { "headings": ["confidential"], "phrases": ["confidential information"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "id": "payment", "value": { "headings": ["payment", "fees", "charges"], "phrases": ["shall pay", "invoices are payable"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "id": "notices", "value": { "headings": ["notices"], "phrases": ["notices under this agreement"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  ],
+  "risky_clauses": [
+    { "id": "unlimited-liability", "value": { "severity": "fail", "patterns": ["unlimited liability", "liability (shall be|is) unlimited", "without (any )?limit(ation)? (of|on|to) (its |their |the )?liability", "no (cap|limit)(ation)? (on|of|to) (its |their |the )?liability"], "exceptions": ["\\bno party (shall )?ha(s|ve) unlimited liability", "\\bnot ha(s|ve) unlimited liability", "in no event shall .{0,40}unlimited"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "id": "auto-renewal", "value": { "severity": "warn", "patterns": ["automatically renew", "auto-?renew", "renew(s|ed)? for successive", "deemed renewed"], "exceptions": ["shall not (automatically )?renew", "does not (automatically )?renew"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "id": "exclusivity", "value": { "severity": "fail", "patterns": ["\\bexclusive (supplier|provider|basis|right|licen[cs]e|distributor)", "shall not (engage|appoint|use) any other (supplier|provider|vendor)", "\\bexclusively from\\b"], "exceptions": ["non-?exclusive"] }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "id": "non-compete", "value": { "severity": "fail", "patterns": ["non-?compet", "shall not,? (directly or indirectly,? )?(compete|engage in any (business|activity) that competes)", "\\bnot to compete\\b", "competing business"], "exceptions": [] }, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  ],
+  "party_roles": { "value": ["Supplier", "Customer", "Client", "Vendor", "Provider", "Contractor", "Consultant", "Licensor", "Licensee", "Buyer", "Seller", "Purchaser"], "source": "made-up example list of common role words; add the ones your contracts use", "checked": "2026-12-10", "verified": false },
+  "notice_days": { "value": { "min": 30, "max": 90 }, "source": "made-up example range; set your own", "checked": "2026-12-10", "verified": false }
+}

@@ -1,0 +1,15 @@
+{
+  "about": "Defaults read by help_docs_check.py. Change them to fit your own help centre's writing style.",
+  "ignore_bold": {
+    "value": ["note", "tip", "warning", "important", "caution", "example", "before you begin", "result", "prerequisites", "danger", "info"],
+    "source": "mstack default: bold call-out labels common in help articles that are not product UI names. Add your own call-out words.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_words": {
+    "value": 6,
+    "source": "mstack default: a bold run longer than this is taken as emphasis, not a button, menu or setting name. Override with --max-words.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

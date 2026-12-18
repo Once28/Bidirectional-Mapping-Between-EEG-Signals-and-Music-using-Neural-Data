@@ -1,0 +1,20 @@
+{
+  "fields": {
+    "value": ["address", "price", "size", "beds", "baths", "type", "photos"],
+    "source": "mstack default: the fields a listing needs before buyers or a portal can compare it. Portals and multiple listing services add their own (year built, parking, agent licence); add them here for yours.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "min_photos": {
+    "value": 1,
+    "source": "mstack default; many portals ask for more. Replace with your portal's minimum.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "not_required_for": {
+    "value": { "land": ["beds", "baths"], "commercial": ["beds"] },
+    "source": "mstack default: land has no rooms, commercial space often lists no bedrooms.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

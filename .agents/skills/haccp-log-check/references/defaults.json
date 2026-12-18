@@ -1,0 +1,15 @@
+{
+  "grace_minutes": {
+    "value": 0,
+    "unit": "minutes",
+    "source": "mstack default: no slack beyond the planned frequency unless the plan or --grace gives some. Set grace_minutes per CCP in the plan if the HACCP team allows it.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "deviation_needs": {
+    "value": ["corrective_action", "verified_by"],
+    "source": "mstack default, after HACCP principles 5 (corrective action) and 6 (verification): an out-of-limit reading is handled only when both are recorded. Add more (e.g. product disposition) in your own procedure.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

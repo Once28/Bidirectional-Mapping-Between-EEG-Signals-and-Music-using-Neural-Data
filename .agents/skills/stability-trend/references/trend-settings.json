@@ -1,0 +1,28 @@
+{
+  "about": "Settings and rule-set names stability_trend.py prints. Written from memory on 2026-12-10, not read from the primary source in this work: check them before relying on them.",
+  "min_points": {
+    "value": 3,
+    "unit": "distinct time points per series",
+    "source": "mstack choice: a straight line through two points has no spread to judge; ICH Q1E discusses regression on long-term data",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "rule_set": {
+    "value": "ICH Q1A(R2) Stability Testing of New Drug Substances and Products (2003); ICH Q1E Evaluation for Stability Data (2003)",
+    "source": "ICH guidelines, ich.org",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "confidence_bound": {
+    "value": "one-sided 95% confidence limit of the mean regression line (two-sided for attributes that can go either way)",
+    "source": "ICH Q1E (2003), as remembered; this script uses the fitted line only and says so",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "revision_note": {
+    "value": "ICH was consolidating Q1A-Q1F into a revised Q1 guideline (draft); confirm which version your submission follows",
+    "source": "ICH work programme, as remembered",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

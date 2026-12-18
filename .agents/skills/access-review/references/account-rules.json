@@ -1,0 +1,61 @@
+{
+  "about": "Word lists and thresholds access_review.py uses to spot admin rights, shared and service accounts, leavers and disabled accounts. They are mstack defaults, not taken from any standard. Replace or extend them with your own naming (for example your cloud's admin role names) and keep the checked date current.",
+  "admin_words": {
+    "value": ["admin", "administrator", "owner", "root", "superuser", "super_user", "sysadmin", "fullaccess", "full_access", "full-access", "global admin", "domain admins", "dba"],
+    "source": "mstack default: words that commonly name privileged entitlements. An entitlement whose text contains one of these (case ignored) is treated as admin and needs an approval.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "shared_words": {
+    "value": ["shared", "team", "generic", "common", "info", "support", "ops", "office", "reception", "test", "temp", "guest", "training", "demo", "admin", "root"],
+    "source": "mstack default: words in an account name that suggest more than one person uses it. Checked only for accounts that match nobody on the HR roster.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "service_words": {
+    "value": ["svc", "service", "bot", "deploy", "ci", "cron", "integration", "api", "system", "noreply", "no-reply", "automation"],
+    "source": "mstack default: words in an account name that suggest a non-human account. Checked only for accounts that match nobody on the HR roster.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "shared_types": {
+    "value": ["shared", "generic", "group", "team", "functional"],
+    "source": "mstack default: account_type values that mean a shared account.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "service_types": {
+    "value": ["service", "system", "bot", "machine", "api", "application", "non-human", "nonhuman"],
+    "source": "mstack default: account_type values that mean a service account.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "leaver_statuses": {
+    "value": ["leaver", "left", "terminated", "former", "resigned", "exited", "offboarded", "separated", "inactive", "withdrawn"],
+    "source": "mstack default: HR roster status values that mean the person no longer works there. An end date before --as-of also counts.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "disabled_statuses": {
+    "value": ["disabled", "inactive", "suspended", "locked", "deprovisioned", "removed", "deleted", "revoked", "false", "no", "0", "n"],
+    "source": "mstack default: account status values in an access list that mean the account cannot sign in. Disabled accounts are counted, not checked.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "dormant_days": {
+    "value": 90,
+    "unit": "days",
+    "source": "mstack default: an enabled account with no sign-in for this many days is listed as a warning. Many access policies use 90 days; use your own policy's number with --dormant-days.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "rule_sets": {
+    "value": [
+      "AICPA Trust Services Criteria (2017, points of focus revised 2022): CC6.1, CC6.2, CC6.3 (logical access, provisioning, removal, least privilege)",
+      "ISO/IEC 27001:2022 Annex A: 5.15 access control, 5.16 identity management, 5.18 access rights, 8.2 privileged access rights"
+    ],
+    "source": "mstack mapping written from memory of the criteria titles; not checked against the published texts. The script tests the user's own role matrix and roster, not the criteria themselves.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

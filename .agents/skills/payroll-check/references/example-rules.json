@@ -1,0 +1,14 @@
+{
+  "about": "Example rules file in the format payroll_check.py reads with --rules. Every rate, cap and amount here is made up for tests and examples; none is the rule of any country, scheme or employer. Replace it with your own file, with the figures your payroll provider or accountant confirmed, and set name and version to the rule set it follows.",
+  "name": "Example payroll rules (made up)",
+  "version": "example-2026-12",
+  "checked": "2026-12-10",
+  "verified": false,
+  "overtime_multiplier": { "value": "1.5", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+  "salary_periods_per_year": { "value": null, "source": "null means the salary column is already per pay period; set 12, 26 or 52 when it holds an annual salary", "checked": "2026-12-10", "verified": false },
+  "deductions": {
+    "pension": { "type": "percent", "percent": "5", "cap": "250", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "example_tax": { "type": "percent", "percent": "10", "less": ["pension"], "source": "made-up flat example, not a tax table", "checked": "2026-12-10", "verified": false },
+    "health": { "type": "fixed", "amount": "40", "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  }
+}

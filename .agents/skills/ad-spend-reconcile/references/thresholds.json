@@ -1,0 +1,24 @@
+{
+  "about": "Defaults ad_spend_reconcile.py uses when no flag is given. They are mstack starting points, not an industry or legal standard. Set your own with --tolerance, --tolerance-pct and --over-pct, or edit a copy of this file and pass it with --thresholds.",
+  "match_tolerance_abs": {
+    "value": "1.00",
+    "unit": "currency units",
+    "source": "mstack default: absorbs cent-level rounding between a platform's daily export and its invoice",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "match_tolerance_pct": {
+    "value": "0.5",
+    "unit": "percent of export spend",
+    "source": "mstack default: small gaps from invalid-traffic credits and late adjustments; agree the real figure with your agency",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "over_budget_pct": {
+    "value": "0",
+    "unit": "percent above the planned budget",
+    "source": "mstack default: any spend above the plan is reported; raise it if your plan allows an overspend margin",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "decimals": {
+    "value": 2,
+    "source": "mstack default: most retail bills are stated in two decimals of the currency. Use --decimals if your billing engine rounds differently.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "rounding": {
+    "value": "ROUND_HALF_UP, each charge rounded, each tax on the rounded charges",
+    "source": "mstack default order of rounding. Many billing engines round per line or per interval instead; if yours does, differences of a cent or two show as rounding within --tolerance.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "tolerance": {
+    "value": "one unit of the last decimal (0.01 at 2 decimals)",
+    "source": "mstack default: the largest difference treated as rounding rather than an error. Set --tolerance 0 for exact matching.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

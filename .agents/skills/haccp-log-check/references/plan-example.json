@@ -1,0 +1,16 @@
+{
+  "about": "Example HACCP plan in the format haccp_log_check.py reads. The CCPs, limits and frequencies are made up for tests and examples; they are not regulatory limits for any food or country. Use the limits and frequencies in your own validated HACCP plan.",
+  "rule_set": {
+    "value": "HACCP principles 4 to 6 (monitoring, corrective actions, verification) as set out in the Codex Alimentarius General Principles of Food Hygiene, CXC 1-1969, revised 2020",
+    "source": "Codex Alimentarius Commission, CXC 1-1969 (rev. 2020); written from memory, not re-read for this file",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "checked": "2026-12-10",
+  "verified": false,
+  "ccps": {
+    "CCP-1": { "name": "Cook", "unit": "C", "min": "75", "frequency_minutes": 60, "grace_minutes": 5, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "CCP-2": { "name": "Chill", "unit": "C", "max": "5", "frequency_minutes": 120, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "CCP-3": { "name": "Metal detector", "accept": ["pass"], "frequency_minutes": 60, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  }
+}

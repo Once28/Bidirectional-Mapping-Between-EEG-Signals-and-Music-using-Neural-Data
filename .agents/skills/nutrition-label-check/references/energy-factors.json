@@ -1,0 +1,42 @@
+{
+  "about": "Energy factors and the tolerance for declared calories against the recomputed figure. General factors 4/9/4; carbohydrate is total carbohydrate as declared. Some markets count fibre at 2 kcal/g or exclude it; this file does not.",
+  "factors": {
+    "total_fat": {
+      "value": "9",
+      "source": "General Atwater factor, kcal per gram (widely published; from memory)",
+      "checked": "2026-12-10",
+      "verified": false,
+      "unit": "kcal/g"
+    },
+    "total_carbohydrate": {
+      "value": "4",
+      "source": "General Atwater factor, kcal per gram (from memory)",
+      "checked": "2026-12-10",
+      "verified": false,
+      "unit": "kcal/g"
+    },
+    "protein": {
+      "value": "4",
+      "source": "General Atwater factor, kcal per gram (from memory)",
+      "checked": "2026-12-10",
+      "verified": false,
+      "unit": "kcal/g"
+    }
+  },
+  "tolerance": {
+    "percent": {
+      "value": "10",
+      "source": "mstack default: declared calories may differ from 4/9/4 by this percent of the recomputed figure. Not a regulatory limit; set your own with --kcal-tolerance-pct.",
+      "checked": "2026-12-10",
+      "verified": false,
+      "unit": "%"
+    },
+    "kcal": {
+      "value": "10",
+      "source": "mstack default: or by this many kcal, whichever is larger. Covers rounding of calories and of the macros.",
+      "checked": "2026-12-10",
+      "verified": false,
+      "unit": "kcal"
+    }
+  }
+}

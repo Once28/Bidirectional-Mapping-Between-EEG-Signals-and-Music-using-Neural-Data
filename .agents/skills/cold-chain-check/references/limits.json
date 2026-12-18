@@ -1,0 +1,42 @@
+{
+  "about": "Example temperature ranges and default thresholds read by cold_chain_check.py. The profiles are made-up examples in a commonly seen shape, not the limits of any regulation, standard or contract. Replace them with the range and tolerance from your own HACCP plan, product specification or carrier contract.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "profiles": {
+    "chilled-example": {
+      "value": { "min_c": "0", "max_c": "5", "tolerance_minutes": "30", "max_excursion_minutes": "20" },
+      "source": "made-up example of a chilled range; not taken from any regulation",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "frozen-example": {
+      "value": { "min_c": null, "max_c": "-18", "tolerance_minutes": "60", "max_excursion_minutes": null },
+      "source": "made-up example of a frozen range with no lower limit; not taken from any regulation",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  },
+  "defaults": {
+    "tolerance_minutes": {
+      "value": "0",
+      "unit": "minutes outside the range, summed per unit",
+      "source": "mstack default: with no tolerance given, any time outside the range fails",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "gap_factor": {
+      "value": "2",
+      "unit": "times the unit's median logging interval",
+      "source": "mstack default: a gap is a step between readings longer than this many median intervals",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "max_rate_c_per_minute": {
+      "value": "1.0",
+      "unit": "degrees Celsius per minute between two readings",
+      "source": "mstack default for a plausible change in air or product temperature; a sensor fault or a probe moved between units changes faster",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

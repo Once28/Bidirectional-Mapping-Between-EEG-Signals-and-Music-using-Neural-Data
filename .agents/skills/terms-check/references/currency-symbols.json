@@ -1,0 +1,14 @@
+{
+  "symbols": {
+    "value": {"US$": "USD", "$": "USD", "A$": "AUD", "C$": "CAD", "€": "EUR", "£": "GBP", "₹": "INR", "¥": "JPY"},
+    "source": "mstack default reading of currency signs in text. A bare $ is read as USD; if your terms use $ for another dollar, pass --dollar AUD (or CAD, SGD ...) or write the ISO code in the terms.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "codes": {
+    "value": ["USD", "EUR", "GBP", "INR", "AUD", "CAD", "SGD", "JPY", "CHF", "NZD", "SEK", "NOK", "DKK", "BRL", "MXN", "ZAR", "AED", "HKD"],
+    "source": "Small example subset of ISO 4217 codes the script recognises next to an amount; codes in your pricing file are added automatically. Not the full ISO list.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

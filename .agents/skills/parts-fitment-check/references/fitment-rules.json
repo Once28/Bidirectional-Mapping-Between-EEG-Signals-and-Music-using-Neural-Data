@@ -1,0 +1,50 @@
+{
+  "about": "Default rules fitment_check.py reads (replace with your own file via --rules). These are mstack defaults and small example sets, not an industry standard such as ACES; check them against your catalogue's own conventions.",
+  "year_min": {
+    "value": 1900,
+    "source": "mstack default: earliest model year treated as plausible; older years are reported as impossible",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "years_ahead": {
+    "value": 2,
+    "source": "mstack default: a model year more than this many years after the current year is reported as impossible (makers sell next year's models early)",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "wildcards": {
+    "value": [
+      "",
+      "all",
+      "any",
+      "*",
+      "all engines",
+      "all trims",
+      "n/a"
+    ],
+    "source": "mstack default: values read as 'fits every variant' in a variant column",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "exclusive": {
+    "value": {
+      "position": [
+        [
+          "left",
+          "right"
+        ],
+        [
+          "front",
+          "rear"
+        ],
+        [
+          "upper",
+          "lower"
+        ]
+      ]
+    },
+    "source": "mstack example set: values one part number is not expected to carry for the same vehicle. A part that truly fits both (some bearings fit front and rear) is a reason to remove the pair from your own rules file",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

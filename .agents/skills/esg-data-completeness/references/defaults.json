@@ -1,0 +1,9 @@
+{
+  "yoy_threshold_percent": {
+    "value": 20,
+    "unit": "percent",
+    "source": "mstack default: a starting point for which year-on-year changes get an explanation. No framework sets this number; use the one your reporting team or assurance provider agreed, in the checklist or with --threshold.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

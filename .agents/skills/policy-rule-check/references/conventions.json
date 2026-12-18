@@ -1,0 +1,33 @@
+{
+  "about": "How policy_rule_check.py reads a rule table. These are mstack defaults, not an industry standard; change them to match your rating tool's export.",
+  "band_suffixes": {
+    "value": [["_min", "_max"], ["_from", "_to"], ["_low", "_high"], ["_lo", "_hi"]],
+    "source": "mstack default: common column name pairs for the lower and upper edge of a numeric band",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "wildcards": {
+    "value": ["*", "any", "all", ""],
+    "source": "mstack default: cell values that mean a rule applies to every value of a categorical key (blank included)",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "separators": {
+    "value": ["|", ";"],
+    "source": "mstack default: characters that split several values in one categorical cell",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "id_columns": {
+    "value": ["rule_id", "rule", "id", "rule_no", "rule_number"],
+    "source": "mstack default: column names taken as the rule id when --id is not given",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_cells": {
+    "value": 200000,
+    "source": "mstack default: the largest number of key combinations checked in one run, to keep a run to seconds",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

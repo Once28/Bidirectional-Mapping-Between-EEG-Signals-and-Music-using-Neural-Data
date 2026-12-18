@@ -1,0 +1,38 @@
+{
+  "about": "Example rating rules in the format cdr_reconcile.py reads with --rules. The prices and increments are made up for tests and examples; they are not any operator's tariff. Replace them with the rules from your own rate plan. Keys are a usage type (voice, sms, data) or plan/type (for example business/voice) when one plan rates differently.",
+  "fields": {
+    "first": "raw units charged at least, once usage is above zero (seconds for voice, bytes for data, events otherwise)",
+    "increment": "raw units each further step is rounded up to; \"60/30\" is shorthand for first 60, increment 30",
+    "unit_size": "raw units in one billed unit: 60 seconds in a minute, 1048576 bytes in a MB (or 1000000 if your plan uses decimal MB)",
+    "price_per_unit": "price of one billed unit, as a decimal string",
+    "charge_zero": "true when a record with zero usage (an unanswered call) is still charged its first block"
+  },
+  "checked": "2026-12-10",
+  "verified": false,
+  "rules": {
+    "voice": {
+      "value": { "increment": "60/60", "unit_size": 60, "price_per_unit": "0.10", "charge_zero": false },
+      "source": "made-up example: per-minute billing, every started minute charged",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "business/voice": {
+      "value": { "increment": "30/6", "unit_size": 60, "price_per_unit": "0.08", "charge_zero": false },
+      "source": "made-up example: 30-second minimum, then 6-second steps",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "sms": {
+      "value": { "first": 1, "increment": 1, "unit_size": 1, "price_per_unit": "0.05" },
+      "source": "made-up example: one charge per message",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "data": {
+      "value": { "first": 0, "increment": 1024, "unit_size": 1048576, "price_per_unit": "0.01", "charge_zero": false },
+      "source": "made-up example: rounded up to whole KB, priced per MB of 1048576 bytes",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

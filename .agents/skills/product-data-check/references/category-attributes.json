@@ -1,0 +1,12 @@
+{
+  "categories": {
+    "value": {
+      "beverage": ["name", "brand", "net_content", "net_content_uom", "country_of_origin"],
+      "snack": ["name", "brand", "net_content", "net_content_uom", "allergens", "country_of_origin"],
+      "household": ["name", "brand", "net_content", "net_content_uom", "hazard_class"]
+    },
+    "source": "mstack example: made-up categories and attributes to show the format. Real required attributes come from your retailer's or data pool's attribute sheet per GPC brick; replace this file with yours.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

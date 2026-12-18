@@ -1,0 +1,33 @@
+{
+  "about": "Defaults idempotency_check.py reads. Each list is a small example set; replace or extend it for your own API with the matching command-line flag.",
+  "key_headers": {
+    "value": ["idempotency-key", "x-idempotency-key", "idempotency_key", "x-request-key"],
+    "source": "mstack default: header names in common use for an idempotency key (the IETF draft 'The Idempotency-Key HTTP Header Field' uses Idempotency-Key). Add yours with --key-header.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "payment_paths": {
+    "value": ["/charges", "/payments", "/payment_intents", "/payment-intents", "/refunds", "/payouts", "/transfers", "/captures", "/orders", "/checkout"],
+    "source": "mstack default: path parts that mark a request as creating or moving money. A POST to one of these without a key is listed as a warning. Add yours with --path.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "ignore_fields": {
+    "value": ["request_id", "trace_id", "requestId", "traceId", "idempotent_replayed", "server_time", "timestamp"],
+    "source": "mstack default: response fields that may change between a first answer and a replay without changing the result. Add yours with --ignore.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "retryable_status": {
+    "value": [409, 425, 429, 500, 502, 503, 504],
+    "source": "mstack default: first answers after which a different later answer is a warning, not a failure (in progress, too many requests, server error). The IETF draft describes 409 for a request still being processed.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "reject_status": {
+    "value": [400, 409, 422],
+    "source": "mstack default: answers that count as the server refusing a reused key with a different body. The IETF draft describes 422 for a reused key with a different payload; many APIs answer 400 or 409.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

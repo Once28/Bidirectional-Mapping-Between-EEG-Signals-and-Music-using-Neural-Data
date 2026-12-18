@@ -1,0 +1,14 @@
+{
+  "rule_set": {
+    "value": "Traceability and test evidence expectations in the style of ISPE GAMP 5 Second Edition (2022), with signature content in the style of 21 CFR Part 11 (11.50: printed name, date and time, meaning) and EU GMP Annex 11 (sections 4 and 14)",
+    "source": "Named from memory of ISPE GAMP 5 Second Edition (2022), 21 CFR 11.50 and EU GMP Annex 11 (2011). The primary texts were not read during this work. The checks are mstack's reading of common practice, not a quotation of any of them.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "independent_reviewer": {
+    "value": "warn",
+    "source": "mstack default: a sign-off by the same person who executed the test is a warning, not a failure, because some procedures allow it for low-risk tests. Set by your own validation procedure.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

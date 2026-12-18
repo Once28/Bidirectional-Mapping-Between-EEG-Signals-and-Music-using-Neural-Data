@@ -1,0 +1,23 @@
+{
+  "about": "Conformance terms acr_check.py accepts in the status column, and where 'Not Evaluated' may stand. Written from memory of the ITI VPAT 2.x template's 'Terms' section, not read from it during this work. If your agency or template uses other words, copy this file, edit the lists and pass it with --statuses.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "statuses": {
+    "value": ["Supports", "Partially Supports", "Does Not Support", "Not Applicable", "Not Evaluated"],
+    "source": "ITI VPAT 2.x template, Terms section (from memory)",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "no_remarks_needed": {
+    "value": ["Supports"],
+    "source": "mstack default: every other status needs a remark that explains it",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "not_evaluated_levels": {
+    "value": ["AAA"],
+    "source": "ITI VPAT 2.x template: 'Not Evaluated' is for Level AAA criteria only (from memory)",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

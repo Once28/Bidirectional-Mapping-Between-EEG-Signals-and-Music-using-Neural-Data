@@ -1,0 +1,11 @@
+{
+  "about": "Example specification in the format stability_trend.py reads with --spec. Attributes and limits are made up for tests; use your product's approved specification.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "attributes": {
+    "Assay": { "lower": "95.0", "upper": "105.0", "unit": "% label claim", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "Impurity D1": { "lower": "", "upper": "0.50", "unit": "%", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "Total impurities": { "lower": "", "upper": "1.0", "unit": "%", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "Water": { "lower": "", "upper": "3.0", "unit": "% w/w", "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  }
+}

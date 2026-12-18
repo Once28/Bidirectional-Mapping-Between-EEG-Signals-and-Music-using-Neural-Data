@@ -1,0 +1,21 @@
+{
+  "about": "What pv_case_check.py treats as an identifiable patient or reporter, and which cell values count as empty. A small example set; replace or extend it to match your own safety database and SOP.",
+  "patient_fields": {
+    "value": ["patient_initials", "patient_id", "age", "age_group", "sex", "date_of_birth"],
+    "source": "Valid-case minimum criteria as described in ICH E2D (post-approval safety data management) and EU GVP Module VI: a patient is identifiable when at least one qualifier such as initials, age or age group, sex or date of birth is known. Written from memory, not re-read for this file.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "reporter_fields": {
+    "value": ["reporter_name", "reporter_type", "reporter_contact", "reporter_country"],
+    "source": "Same minimum criteria: a reporter is identifiable when at least one of name, qualification, contact details or country is known. Written from memory, not re-read for this file.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "empty_values": {
+    "value": ["", "unk", "unknown", "na", "n/a", "none", "-", "?", "not reported", "masked"],
+    "source": "mstack default: cell values that do not identify anything. Add the null flavours your database exports.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

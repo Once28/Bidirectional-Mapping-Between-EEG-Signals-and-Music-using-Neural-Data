@@ -1,0 +1,11 @@
+{
+  "about": "Example list of property types the script accepts. It is a small made-up set, not any portal's official list. Replace it with your portal's types or pass --types with your own file in this format.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "types": {
+    "value": ["house", "apartment", "condo", "townhouse", "studio", "villa", "land", "commercial"],
+    "source": "mstack example set",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

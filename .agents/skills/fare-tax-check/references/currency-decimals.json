@@ -1,0 +1,17 @@
+{
+  "about": "How many decimals fare_tax_check.py rounds each currency to (its minor unit). A small example set written from memory of ISO 4217, not the full list and not read from the standard during this work. Add or correct the currencies you use; any currency not listed is rounded to 2 decimals with a warning, or set --decimals.",
+  "default": { "value": 2, "source": "mstack default for a currency not listed here", "checked": "2026-12-10", "verified": false },
+  "currencies": {
+    "USD": { "value": 2, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "EUR": { "value": 2, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "GBP": { "value": 2, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "INR": { "value": 2, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "AUD": { "value": 2, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "SGD": { "value": 2, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "AED": { "value": 2, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "JPY": { "value": 0, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "KRW": { "value": 0, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "KWD": { "value": 3, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false },
+    "BHD": { "value": 3, "source": "ISO 4217 minor unit, from memory", "checked": "2026-12-10", "verified": false }
+  }
+}

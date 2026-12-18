@@ -1,0 +1,317 @@
+{
+  "_about": "Metric definitions update_check.py reads: the words that name a metric in an investor update, the kind of figure it takes, the sheet columns it can come from, and how it is derived when no column holds it. Edit here to add a metric or a column name. Words and column names are mstack settings, not numbers that age.",
+  "metrics": {
+    "new_customers": {
+      "label": "new customers",
+      "kind": "count",
+      "keywords": [
+        "new customers",
+        "new logos",
+        "new accounts",
+        "customers added",
+        "added \\w+ customers",
+        "signed \\w+ new"
+      ],
+      "columns": [
+        "new_customers",
+        "new customers",
+        "new logos",
+        "new_logos",
+        "customers_added"
+      ]
+    },
+    "churned": {
+      "label": "customers churned",
+      "kind": "count",
+      "keywords": [
+        "churned customers",
+        "customers churned",
+        "lost customers",
+        "customers lost",
+        "lost \\w+ customers",
+        "churned",
+        "lost"
+      ],
+      "columns": [
+        "churned",
+        "churned_customers",
+        "churned customers",
+        "lost_customers"
+      ]
+    },
+    "churn_rate": {
+      "label": "churn rate",
+      "kind": "percent",
+      "keywords": [
+        "churn rate",
+        "logo churn",
+        "customer churn",
+        "monthly churn",
+        "churn"
+      ],
+      "columns": [
+        "churn_rate",
+        "churn rate",
+        "churn %",
+        "churn_pct"
+      ],
+      "derive": "churned / customers of the month before x 100"
+    },
+    "customers": {
+      "label": "customers",
+      "kind": "count",
+      "keywords": [
+        "paying customers",
+        "active customers",
+        "total customers",
+        "customers",
+        "clients",
+        "accounts"
+      ],
+      "columns": [
+        "customers",
+        "active_customers",
+        "active customers",
+        "paying_customers",
+        "total_customers",
+        "accounts"
+      ]
+    },
+    "headcount": {
+      "label": "headcount",
+      "kind": "count",
+      "keywords": [
+        "headcount",
+        "team of",
+        "employees",
+        "full-time",
+        "people on the team",
+        "team size",
+        "fte"
+      ],
+      "columns": [
+        "headcount",
+        "employees",
+        "team",
+        "fte",
+        "team_size"
+      ]
+    },
+    "arr": {
+      "label": "ARR",
+      "kind": "amount",
+      "keywords": [
+        "\\bARR\\b",
+        "annual recurring revenue",
+        "annualized revenue",
+        "annualised revenue",
+        "run[- ]rate"
+      ],
+      "columns": [
+        "arr",
+        "annual_recurring_revenue"
+      ],
+      "derive": "MRR x 12"
+    },
+    "mrr": {
+      "label": "MRR",
+      "kind": "amount",
+      "keywords": [
+        "\\bMRR\\b",
+        "monthly recurring revenue"
+      ],
+      "columns": [
+        "mrr",
+        "monthly_recurring_revenue"
+      ]
+    },
+    "gross_margin": {
+      "label": "gross margin",
+      "kind": "percent",
+      "keywords": [
+        "gross margin",
+        "gm"
+      ],
+      "columns": [
+        "gross_margin",
+        "gross margin",
+        "gm",
+        "gross_margin_pct"
+      ]
+    },
+    "revenue": {
+      "label": "revenue",
+      "kind": "amount",
+      "keywords": [
+        "revenue",
+        "sales",
+        "billings",
+        "turnover"
+      ],
+      "columns": [
+        "revenue",
+        "sales",
+        "total_revenue",
+        "billings"
+      ]
+    },
+    "runway": {
+      "label": "runway",
+      "kind": "months",
+      "keywords": [
+        "runway",
+        "months of cash",
+        "cash lasts",
+        "cash will last"
+      ],
+      "columns": [
+        "runway",
+        "runway_months",
+        "months_of_runway"
+      ],
+      "derive": "cash / burn"
+    },
+    "burn": {
+      "label": "burn",
+      "kind": "amount",
+      "keywords": [
+        "cash burn",
+        "net burn",
+        "burn rate",
+        "monthly burn",
+        "burned",
+        "burnt",
+        "burn"
+      ],
+      "columns": [
+        "burn",
+        "net_burn",
+        "net burn",
+        "burn_rate",
+        "monthly_burn"
+      ]
+    },
+    "cash": {
+      "label": "cash",
+      "kind": "amount",
+      "keywords": [
+        "cash in (?:the )?bank",
+        "cash on hand",
+        "cash balance",
+        "bank balance",
+        "in the bank",
+        "cash"
+      ],
+      "columns": [
+        "cash",
+        "cash_balance",
+        "cash in bank",
+        "bank_balance",
+        "closing_cash"
+      ]
+    }
+  },
+  "growth": {
+    "keywords": [
+      "grew",
+      "growth",
+      "grown",
+      "up",
+      "increase",
+      "increased",
+      "rose",
+      "jumped",
+      "climbed",
+      "down",
+      "decline",
+      "declined",
+      "fell",
+      "dropped"
+    ],
+    "falling_words": [
+      "down",
+      "decline",
+      "declined",
+      "fell",
+      "dropped"
+    ],
+    "mom_words": [
+      "mom",
+      "m/m",
+      "month over month",
+      "month-over-month",
+      "month on month",
+      "month-on-month",
+      "since last month",
+      "from last month",
+      "vs last month",
+      "on last month"
+    ],
+    "yoy_words": [
+      "yoy",
+      "y/y",
+      "year over year",
+      "year-over-year",
+      "year on year",
+      "year-on-year",
+      "since last year",
+      "vs last year",
+      "from last year"
+    ]
+  },
+  "approximate": {
+    "words": [
+      "about",
+      "around",
+      "approximately",
+      "approx",
+      "roughly",
+      "nearly",
+      "almost",
+      "close to",
+      "~",
+      "circa"
+    ],
+    "tolerance": {
+      "value": 5,
+      "unit": "percent of the figure as written",
+      "source": "mstack setting: a figure written as 'about X' is accepted within 5% of X; a figure written without such a word must round to the sheet value at the precision it is written in.",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  },
+  "at_least_words": [
+    "over",
+    "more than",
+    "above",
+    "at least",
+    "upwards of",
+    "north of",
+    "exceeding",
+    "exceeded",
+    "surpassed",
+    "crossed",
+    ">"
+  ],
+  "at_most_words": [
+    "under",
+    "less than",
+    "below",
+    "at most",
+    "just under",
+    "<"
+  ],
+  "unchecked_words": [
+    "record",
+    "best ever",
+    "best month",
+    "all-time high",
+    "strongest",
+    "biggest",
+    "fastest",
+    "milestone",
+    "breakout",
+    "massive",
+    "huge"
+  ]
+}

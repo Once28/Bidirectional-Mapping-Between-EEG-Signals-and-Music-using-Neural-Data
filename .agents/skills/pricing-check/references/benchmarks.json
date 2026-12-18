@@ -1,0 +1,10 @@
+{
+  "_about": "Rules of thumb pricing_check.py prints for information only. They never fail a run; only the user's own --margin-floor can. Marked verified false: common practice, not read in a primary source.",
+  "gross_margin_software": {
+    "value": 70,
+    "unit": "% gross margin per plan",
+    "source": "Rule of thumb often quoted for subscription software: gross margin of 70% or more",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

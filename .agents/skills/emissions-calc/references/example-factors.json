@@ -1,0 +1,12 @@
+{
+  "about": "Example factor file in the format emissions_calc.py reads with --factors. The keys and values are made up for tests and examples; they are not the factors of any database, country or year. Replace them with the factors your organisation has chosen (with their source and year) before using any result.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "factors": {
+    "natural-gas": { "value": "0.20", "unit": "kgCO2e/kWh", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "diesel": { "value": "2.70", "unit": "kgCO2e/L", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "grid-electricity": { "value": "0.40", "unit": "kgCO2e/kWh", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "business-travel-air": { "value": "0.15", "unit": "kgCO2e/pkm", "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    "purchased-goods-spend": { "value": "0.50", "unit": "kgCO2e/USD", "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  }
+}

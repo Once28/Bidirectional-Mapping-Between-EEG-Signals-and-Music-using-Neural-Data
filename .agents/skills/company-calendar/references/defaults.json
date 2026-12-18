@@ -1,0 +1,20 @@
+{
+  "within_days": {
+    "value": 30,
+    "source": "mstack default: how many days ahead counts as due soon. Change it with --within.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "horizon_days": {
+    "value": 365,
+    "source": "mstack default: how far ahead recurring rules are expanded into dates. Change it with --horizon.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "lookback_years": {
+    "value": 5,
+    "source": "mstack default: how many years back recurring rules are expanded when judging overdue occurrences.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

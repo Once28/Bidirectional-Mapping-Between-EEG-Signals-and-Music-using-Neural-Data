@@ -1,0 +1,32 @@
+{
+  "about": "Example checklist in the format claim_completeness.py reads with --checklist. The claim types, fields and document names are made up for tests and examples; they are not any insurer's, regulator's or market's list. Replace this with your own claims manual's checklist and give it a version.",
+  "version": "mstack-example-2026-12-10",
+  "checked": "2026-12-10",
+  "verified": false,
+  "common_fields": {
+    "value": ["claim_id", "claim_type", "policy_number", "policy_start", "policy_end", "loss_date", "report_date"],
+    "source": "mstack default: the fields every claim needs before its date order and cover can be checked",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "types": {
+    "motor-accident": {
+      "value": { "fields": ["claimed_amount", "vehicle_reg"], "documents": ["claim form", "police report", "repair estimate"] },
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "property-water": {
+      "value": { "fields": ["claimed_amount", "property_address"], "documents": ["claim form", "photos", "repair quote"] },
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "travel-medical": {
+      "value": { "fields": ["claimed_amount", "country_of_loss"], "documents": ["claim form", "medical report", "receipts"] },
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

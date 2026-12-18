@@ -1,0 +1,26 @@
+{
+  "about": "Starting limits for price_pack_check.py. They are example settings, not an industry standard or a legal rule. Replace them with the limits your pricing or category team agreed; --min-gap, --max-gap and --max-spread override them on one run.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "min_gap_percent": {
+    "value": "3",
+    "unit": "percent saving per unit, next bigger pack vs the smaller one",
+    "source": "example starting point chosen for mstack; replace with your own",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_gap_percent": {
+    "value": "35",
+    "unit": "percent saving per unit, next bigger pack vs the smaller one",
+    "source": "example starting point chosen for mstack; replace with your own",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_channel_spread_percent": {
+    "value": "20",
+    "unit": "percent, (highest - lowest) / lowest price of one SKU across channels",
+    "source": "example starting point chosen for mstack; replace with your own",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

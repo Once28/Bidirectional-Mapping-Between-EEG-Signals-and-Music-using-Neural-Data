@@ -1,0 +1,11 @@
+{
+  "about": "Sections weekly_report.py expects as headings in a weekly company report, with the heading words it accepts for each. This is an mstack default, not a standard; replace it with --sections or edit a copy for your own report.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "sections": {
+    "Money": { "value": ["money", "finance", "financials", "cash"], "source": "mstack default for a small company's weekly report", "checked": "2026-12-10", "verified": false },
+    "Sales": { "value": ["sales", "pipeline", "deals"], "source": "mstack default for a small company's weekly report", "checked": "2026-12-10", "verified": false },
+    "Support": { "value": ["support", "customer support", "tickets", "customer success"], "source": "mstack default for a small company's weekly report", "checked": "2026-12-10", "verified": false },
+    "Product": { "value": ["product", "usage", "product metrics"], "source": "mstack default for a small company's weekly report", "checked": "2026-12-10", "verified": false }
+  }
+}

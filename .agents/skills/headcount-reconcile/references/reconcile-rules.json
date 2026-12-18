@@ -1,0 +1,37 @@
+{
+  "about": "Example rules file in the format headcount_reconcile.py reads with --rules (and uses when --rules is not given). The status words, the headcount basis and the grace days are mstack defaults for tests and examples, not the policy of any employer, country or accounting standard. Replace it with your own file, matching the status words your HR system exports and the headcount definition your finance team uses, and set name and version to the rule set it follows.",
+  "name": "Example headcount reconcile rules (made up)",
+  "version": "example-2026-12",
+  "checked": "2026-12-10",
+  "verified": false,
+  "active_statuses": {
+    "value": ["active", "employed", "on_leave", "probation"],
+    "source": "mstack example status words; use the ones your HR system exports",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "unpaid_statuses": {
+    "value": ["unpaid_leave", "sabbatical", "career_break"],
+    "source": "mstack example: people who stay on the roster and in headcount but are not expected in the payroll register",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "terminated_statuses": {
+    "value": ["terminated", "left", "resigned", "leaver", "inactive"],
+    "source": "mstack example status words; use the ones your HR system exports",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "headcount_basis": {
+    "value": "period_end",
+    "source": "mstack default: count people employed on the last day of the period. Set any_day to count everyone employed on at least one day of it. Use the definition your finance team reports.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "final_pay_grace_days": {
+    "value": 0,
+    "source": "mstack default: a person whose termination date is this many days or fewer before the period start may still get a final payment in this period (a warning, not a failure). 0 means any payment after the period of leaving fails. Set it to how your payroll pays arrears.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

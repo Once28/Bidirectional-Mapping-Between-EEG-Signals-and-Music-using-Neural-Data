@@ -1,0 +1,52 @@
+{
+  "about": "Format rules code_set_check.py reads, one entry per code system. They describe the shape of a code only; whether a code exists comes from the code list file the user supplies. Written from memory of each system's published structure, not read from the primary source in this work. Pass your own copy with --formats.",
+  "systems": {
+    "icd10cm": {
+      "label": "ICD-10-CM (US clinical modification)",
+      "value": "^[A-Z][0-9][0-9A-Z](?:\\.?[0-9A-Z]{1,4})?$",
+      "max_length": { "value": 7, "unit": "characters without the dot" },
+      "dot": "optional; when present it follows the third character",
+      "check": "none",
+      "aliases": ["icd10cm", "icd-10-cm", "icd10-cm", "icd_10_cm"],
+      "column_names": "^(icd_?10_?cm|icd_?10|icd|dx|dx_?code|dx\\d|diag|diag_?code|diagnosis|diagnosis_?code|primary_?dx|principal_?dx)$",
+      "source": "CMS / NCHS ICD-10-CM code structure (3 to 7 characters, letter first, digit second)",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "icd10": {
+      "label": "ICD-10 (WHO international)",
+      "value": "^[A-Z][0-9]{2}(?:\\.?[0-9A-Z]{1,2})?$",
+      "max_length": { "value": 5, "unit": "characters without the dot" },
+      "dot": "optional; when present it follows the third character",
+      "check": "none",
+      "aliases": ["icd10", "icd-10", "icd_10", "icd10who", "icd-10-who"],
+      "column_names": "^(icd_?10|icd|dx|dx_?code|diag|diag_?code|diagnosis|diagnosis_?code)$",
+      "source": "WHO ICD-10 tabular list structure (letter, two digits, optional fourth and fifth character)",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "snomed": {
+      "label": "SNOMED CT concept identifier (SCTID)",
+      "value": "^[1-9][0-9]{5,17}$",
+      "max_length": { "value": 18, "unit": "digits" },
+      "partition": { "value": ["00", "10"], "unit": "second and third digits from the right that mark a concept id (01/11 description, 02/12 relationship)" },
+      "check": "verhoeff",
+      "aliases": ["snomed", "snomedct", "snomed-ct", "snomed_ct", "sct", "sctid"],
+      "column_names": "^(snomed|snomed_?ct|snomed_?code|snomed_?id|sct|sctid|concept_?id)$",
+      "source": "SNOMED International Technical Implementation Guide, SCTID structure (partition identifier and Verhoeff check digit)",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "loinc": {
+      "label": "LOINC term code",
+      "value": "^[0-9]{1,5}-[0-9]$",
+      "max_length": { "value": 7, "unit": "characters including the hyphen" },
+      "check": "mod10",
+      "aliases": ["loinc", "loinc_code"],
+      "column_names": "^(loinc|loinc_?code|loinc_?num|loinc_?id|test_?loinc|obs_?loinc)$",
+      "source": "LOINC Users' Guide, LOINC code format (number, hyphen, Mod 10 check digit)",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

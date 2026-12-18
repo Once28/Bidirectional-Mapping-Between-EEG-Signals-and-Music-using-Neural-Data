@@ -1,0 +1,52 @@
+{
+  "_about": "Settings forge.py reads. All are mstack settings chosen for this skill, not rules from a primary source, so they are marked verified false. Change them here or override with the script's flags.",
+  "min_requests": {
+    "value": 3,
+    "unit": "requests",
+    "source": "mstack setting: a task asked for fewer than three times is not yet a repeated task worth a skill.",
+    "checked": "2026-12-11",
+    "verified": false
+  },
+  "min_sessions": {
+    "value": 2,
+    "unit": "sessions",
+    "source": "mstack setting: requests from one session alone are usually retries of one job, not a habit.",
+    "checked": "2026-12-11",
+    "verified": false
+  },
+  "join": {
+    "value": 0.5,
+    "unit": "share of words (overlap coefficient)",
+    "source": "mstack setting: a request joins a group when at least half the words of the shorter side are shared, and at least two words are shared.",
+    "checked": "2026-12-11",
+    "verified": false
+  },
+  "covered": {
+    "value": 0.6,
+    "unit": "share of a group's core words found in a skill description",
+    "source": "mstack setting: above this share an existing skill is taken to cover the task and the group is left out.",
+    "checked": "2026-12-11",
+    "verified": false
+  },
+  "phrase_words": {
+    "value": 12,
+    "unit": "words",
+    "source": "mstack setting (privacy): the longest example phrase printed from a user's message.",
+    "checked": "2026-12-11",
+    "verified": true
+  },
+  "token_words": {
+    "value": 40,
+    "unit": "words",
+    "source": "mstack setting: only the first words of a message are used for grouping, so long pasted text does not swamp the groups.",
+    "checked": "2026-12-11",
+    "verified": false
+  },
+  "max_unreadable": {
+    "value": 0.1,
+    "unit": "share of lines",
+    "source": "mstack setting: above this share of lines that are not JSON, the scan is not verified.",
+    "checked": "2026-12-11",
+    "verified": false
+  }
+}

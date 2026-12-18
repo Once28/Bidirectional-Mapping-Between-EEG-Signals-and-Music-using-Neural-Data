@@ -1,0 +1,20 @@
+{
+  "pass": {
+    "value": ["pass", "passed", "pass with comment", "met", "acceptable", "ok"],
+    "source": "mstack default: words commonly written in a test result column for a test that met its acceptance criteria. Replace with the words your test protocol template uses.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "fail": {
+    "value": ["fail", "failed", "not met", "unacceptable"],
+    "source": "mstack default: words commonly written for a test that did not meet its acceptance criteria. Replace with your template's words.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "not_run": {
+    "value": ["not run", "not executed", "pending", "n/a", "na", "tbd", "skipped"],
+    "source": "mstack default: words that mean the test was not executed; such a test has no result.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

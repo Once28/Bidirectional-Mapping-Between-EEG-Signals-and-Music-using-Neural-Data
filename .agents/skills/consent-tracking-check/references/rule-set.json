@@ -1,0 +1,18 @@
+{
+  "about": "What consent_check.py measures against. It reports what a capture sent and when; it does not decide what is lawful.",
+  "rule_set": {
+    "value": "EU ePrivacy Directive 2002/58/EC art. 5(3) as amended by 2009/136/EC: storing or reading information on a user's device needs prior consent unless strictly necessary; GDPR (EU) 2016/679 art. 4(11) and 7 for what counts as consent",
+    "expectation": "no request to an analytics or advertising host before the consent signal; none after reject",
+    "source": "written from memory, not re-read for this skill; national laws, regulator guidance and non-EU rules (for example US state laws with opt-out models) differ",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "gcs": {
+    "value": "G1<ad_storage><analytics_storage>, each 1 granted, 0 denied, - not set (for example G100 all denied, G111 all granted)",
+    "param": "gcs",
+    "pattern": "^G1([01-])([01-])$",
+    "source": "Google consent mode 'gcs' request parameter, from memory; Google may change it",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

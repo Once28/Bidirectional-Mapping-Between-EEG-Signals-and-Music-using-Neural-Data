@@ -1,0 +1,97 @@
+{
+  "about": "Daily reference values that nutrition_label_check.py divides by for percent daily value. Each table is dated and named; pass its name with --table or put it in a label's dv_table. Values written from memory: verified false. Use your own confirmed table.",
+  "tables": {
+    "US-2016-adult": {
+      "about": "Example: US adults and children 4+ reference values as revised in 2016 (from memory).",
+      "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+      "checked": "2026-12-10",
+      "verified": false,
+      "nutrients": {
+        "total_fat": {
+          "value": "78",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "saturated_fat": {
+          "value": "20",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "cholesterol": {
+          "value": "300",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": "2300",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "mg"
+        },
+        "total_carbohydrate": {
+          "value": "275",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "dietary_fiber": {
+          "value": "28",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "added_sugars": {
+          "value": "50",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "protein": {
+          "value": "50",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "g"
+        },
+        "vitamin_d": {
+          "value": "20",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "mcg"
+        },
+        "calcium": {
+          "value": "1300",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": "18",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": "4700",
+          "source": "Example modelled on US FDA 21 CFR 101.9 as remembered; not read from the primary source in this work. Replace with the table your regulatory team confirmed.",
+          "checked": "2026-12-10",
+          "verified": false,
+          "unit": "mg"
+        }
+      }
+    }
+  }
+}

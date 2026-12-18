@@ -1,0 +1,52 @@
+{
+  "about": "Where consent_check.py looks for the consent signal: a cookie the consent banner writes, or a request it sends. 'accept' and 'reject' are regular expressions on the cookie value (or on the URL plus request body) that say which choice was recorded; null means the state cannot be read from it. The site_consent and /api/consent entries are made-up examples used by the tests. Add the cookie or request your own banner writes, or pass --signal.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "signals": [
+    {
+      "value": "site_consent",
+      "kind": "cookie",
+      "accept": "^(accept|accepted|all|granted|yes|true)$",
+      "reject": "^(reject|rejected|none|denied|necessary|no|false)$",
+      "source": "made-up example cookie used by the tests",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "/api/consent",
+      "kind": "url",
+      "accept": "(choice|consent)\"?\\s*[:=]\\s*\"?(accept|accepted|all|granted)",
+      "reject": "(choice|consent)\"?\\s*[:=]\\s*\"?(reject|rejected|none|denied|necessary)",
+      "source": "made-up example endpoint used by the tests",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "CookieConsent",
+      "kind": "cookie",
+      "accept": "(statistics|marketing)(%3A|:)true",
+      "reject": "statistics(%3A|:)false.*marketing(%3A|:)false",
+      "source": "Cookiebot cookie, from memory; value lists statistics:true/false and marketing:true/false",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "OptanonConsent",
+      "kind": "cookie",
+      "accept": "C000[24](%3A|:)1",
+      "reject": "C0002(%3A|:)0.*C0004(%3A|:)0",
+      "source": "OneTrust cookie, from memory; groups=C0002:1 (performance) and C0004:1 (targeting); group ids differ per site",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "value": "euconsent-v2",
+      "kind": "cookie",
+      "accept": null,
+      "reject": null,
+      "source": "IAB TCF consent string cookie, from memory; the state is encoded and not read here",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  ]
+}

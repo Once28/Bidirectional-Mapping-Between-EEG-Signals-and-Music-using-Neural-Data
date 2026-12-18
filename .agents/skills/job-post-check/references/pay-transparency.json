@@ -1,0 +1,44 @@
+{
+  "about": "Example list of places where a job post is expected to show a pay range. job_post_check.py reads it to decide whether a post needs a salary range. It is a small, partly remembered example set, not a complete or current list of pay transparency laws: laws differ by employer size, remote roles and dates, and they change. Replace it with the list your employment lawyer or HR compliance lead confirmed. 'match' terms are looked for in the post's location line, lower case, as whole words.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "settings": {
+    "wide_range_ratio": {
+      "value": "2",
+      "unit": "maximum divided by minimum",
+      "source": "mstack default: a range whose top is more than twice its bottom is warned about as possibly not a good-faith range. A judgement, not a legal limit.",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  },
+  "jurisdictions": [
+    {
+      "id": "US-CO",
+      "value": { "name": "Colorado (US)", "match": ["colorado", ", co"] },
+      "source": "Colorado Equal Pay for Equal Work Act, written from memory; read the statute and its rules",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "id": "US-CA",
+      "value": { "name": "California (US)", "match": ["california", ", ca"] },
+      "source": "California Labor Code section 432.3 as amended by SB 1162, written from memory; read the statute",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "id": "US-WA",
+      "value": { "name": "Washington State (US)", "match": ["washington state", ", wa"] },
+      "source": "Washington Equal Pay and Opportunities Act as amended in 2022, written from memory; read the statute",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    {
+      "id": "US-NYC",
+      "value": { "name": "New York City (US)", "match": ["new york city", "nyc", "new york, ny", "brooklyn", "manhattan"] },
+      "source": "New York City Human Rights Law pay transparency amendment (Local Law 32 of 2022), written from memory; read the law",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  ]
+}

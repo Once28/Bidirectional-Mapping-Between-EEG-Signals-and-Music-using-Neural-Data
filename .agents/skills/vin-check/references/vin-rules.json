@@ -1,0 +1,46 @@
+{
+  "about": "Rule data read by vin_check.py. Written from memory of the US VIN rule (49 CFR Part 565) and ISO 3779; the primary texts were not read during this work, so every entry is unverified. Check them against the current text before relying on the result.",
+  "length": {
+    "value": 17,
+    "source": "49 CFR Part 565 (US, model year 1981 on) and ISO 3779; from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "forbidden_characters": {
+    "value": ["I", "O", "Q"],
+    "source": "49 CFR Part 565 and ISO 3779: I, O and Q are not used, to avoid confusion with 1 and 0; from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "transliteration": {
+    "value": {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7, "H": 8, "J": 1, "K": 2, "L": 3, "M": 4, "N": 5, "P": 7, "R": 9, "S": 2, "T": 3, "U": 4, "V": 5, "W": 6, "X": 7, "Y": 8, "Z": 9},
+    "source": "49 CFR 565.15 check digit calculation, letter values; from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "weights": {
+    "value": [8, 7, 6, 5, 4, 3, 2, 10, 0, 9, 8, 7, 6, 5, 4, 3, 2],
+    "source": "49 CFR 565.15 check digit calculation, position weights (position 9 has weight 0); remainder 10 is written X; from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "check_digit_regions": {
+    "value": ["1", "2", "3", "4", "5"],
+    "source": "First characters of world manufacturer identifiers assigned to North America (US 1, 4, 5; Canada 2; Mexico 3). The check digit is required for vehicles sold in the US and Canada whatever the maker's region; this list is only how the script guesses when --market is not given. From memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "year_codes": {
+    "value": "ABCDEFGHJKLMNPRSTVWXY123456789",
+    "first_year": 1980,
+    "source": "49 CFR 565.15 position 10 model year codes, a 30-year cycle starting A = 1980; I, O, Q, U, Z and 0 are not used; from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "first_standard_year": {
+    "value": 1981,
+    "source": "The 17-character US VIN applies from model year 1981; earlier VINs follow no common standard; from memory",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

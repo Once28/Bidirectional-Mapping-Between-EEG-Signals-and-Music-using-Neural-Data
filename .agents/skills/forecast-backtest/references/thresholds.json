@@ -1,0 +1,38 @@
+{
+  "about": "Default pass limits for forecast_backtest.py. They are mstack starting points, not an industry standard: acceptable forecast error depends on the category, the level (SKU x region x week is noisier than brand x month) and the lag. Replace them with the limits your demand planning team agreed.",
+  "max_wmape": {
+    "value": 30,
+    "unit": "percent",
+    "source": "mstack default for overall weighted MAPE at SKU x region level; no published benchmark was read",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_bias": {
+    "value": 10,
+    "unit": "percent",
+    "source": "mstack default for overall |bias| = |sum forecast - sum actual| / sum actual",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_item_wmape": {
+    "value": 50,
+    "unit": "percent",
+    "source": "mstack default for one SKU in one region",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "max_item_bias": {
+    "value": 25,
+    "unit": "percent",
+    "source": "mstack default for one SKU in one region",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "top": {
+    "value": 5,
+    "unit": "items",
+    "source": "mstack default: how many worst items to list",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

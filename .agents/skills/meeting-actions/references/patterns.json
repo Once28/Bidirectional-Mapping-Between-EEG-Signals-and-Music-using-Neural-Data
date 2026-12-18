@@ -1,0 +1,34 @@
+{
+  "repeat_fail_at": {
+    "value": 3,
+    "unit": "meetings",
+    "source": "mstack default: an open action item seen in this many meetings fails the check; seen in 2 it is a warning. Change it with --repeat-limit.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "similarity": {
+    "value": "0.85",
+    "unit": "ratio",
+    "source": "mstack default: two action items in different meetings are the same item when their text, without owner, due date and status words, matches at least this closely (difflib ratio).",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "action_headings": {
+    "value": ["action items", "actions", "action points", "next steps", "todo", "to do", "to-dos", "follow-ups", "follow ups", "followups", "tasks"],
+    "source": "mstack default: headings under which every bullet counts as an action item. A small example set; add the headings your team uses.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "vague_due": {
+    "value": ["asap", "soon", "eod", "eow", "eom", "tbd", "tbc", "later", "today", "tomorrow", "next week", "this week", "next month", "this month", "end of week", "end of the week", "end of month", "end of the month", "end of quarter", "end of the quarter", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"],
+    "source": "mstack default: due words that are not a calendar date. An item whose only due date is one of these counts as having no due date. Example set; extend it for your team.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "done_words": {
+    "value": ["done", "closed", "completed", "complete", "resolved", "cancelled", "canceled", "dropped"],
+    "source": "mstack default: words that mark an item finished when written as (done), [done], status: done or DONE: at the start. A ticked box [x] and whole-line ~~strikethrough~~ also mark it finished.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

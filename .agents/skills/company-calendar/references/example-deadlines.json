@@ -1,0 +1,13 @@
+{
+  "about": "Made-up example rows showing each rule form company_calendar.py reads. They are not the deadlines of any country or authority. Build your own CSV from what your accountant, company secretary or the authority itself confirmed.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "columns": ["item", "authority", "due_date", "owner", "status", "done_through"],
+  "rows": [
+    { "value": { "item": "Annual return", "authority": "Companies registry (example)", "due_date": "yearly 06-30", "owner": "ops@example.com", "done_through": "2026-06-30" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "value": { "item": "Sales tax return", "authority": "Tax office (example)", "due_date": "quarterly 1/20", "owner": "finance lead", "done_through": "2026-10-20" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "value": { "item": "Payroll tax filing", "authority": "Tax office (example)", "due_date": "monthly 15", "owner": "payroll@example.com", "done_through": "2026-11-15" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "value": { "item": "Trade licence renewal", "authority": "City licensing office (example)", "due_date": "every 24 months from 2025-03-01", "owner": "ops@example.com", "done_through": "2025-03-01" }, "source": "made-up example", "checked": "2026-12-10", "verified": false },
+    { "value": { "item": "Trademark first renewal", "authority": "Trademark office (example)", "due_date": "2027-08-14", "owner": "legal@example.com", "status": "open" }, "source": "made-up example", "checked": "2026-12-10", "verified": false }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "_about": "Lawful bases lead_check.py accepts in the consent column. Values are compared after lower-casing and turning spaces and underscores into hyphens. Replace them with your own list, or pass --allowed. This is a convention for record keeping, not legal advice: which bases are valid for cold outreach depends on the law where the person lives.",
+  "allowed": {
+    "value": ["consent", "legitimate-interest", "contract", "existing-customer"],
+    "source": "mstack setting, named after the record-keeping labels commonly used for lawful bases in privacy law; not checked against any statute.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "aliases": {
+    "value": {
+      "opt-in": "consent",
+      "opted-in": "consent",
+      "double-opt-in": "consent",
+      "li": "legitimate-interest",
+      "legitimate-interests": "legitimate-interest",
+      "customer": "existing-customer",
+      "current-customer": "existing-customer"
+    },
+    "source": "mstack setting: common spellings mapped to the four labels above.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

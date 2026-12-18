@@ -1,0 +1,15 @@
+{
+  "_about": "Merge tags that email sending tools fill in when they send. They are not treated as unfilled placeholders. Tags in 'unsubscribe' count as an unsubscribe link; tags in 'address' count as the sender's postal address. Add your own tool's tags here.",
+  "source": "mstack list of commonly used tag shapes; check your own sending tool's documentation for its exact tags.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "unsubscribe": [
+    "{{unsubscribe}}", "{{unsubscribe_url}}", "{{unsubscribe_link}}", "{{ unsubscribe }}", "{{ unsubscribe_url }}",
+    "%unsubscribe%", "%unsubscribe_url%", "*|UNSUB|*", "[unsubscribe]", "<%asm_group_unsubscribe_raw_url%>",
+    "{unsubscribe}", "{unsubscribe_url}"
+  ],
+  "address": [
+    "{{company_address}}", "{{sender_address}}", "{{ company_address }}", "*|LIST:ADDRESS|*", "*|LIST:ADDRESSLINE|*",
+    "%company_address%", "{company_address}", "{sender_address}"
+  ]
+}

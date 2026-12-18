@@ -1,0 +1,130 @@
+{
+  "about": "Rule sets feed_check.py reads with --channel. Each is a small subset of the channel's product data rules, written from memory and not re-read in the primary source on the date below. The 'marketplace' set is a made-up example to copy and replace with your marketplace's own rules (pass your file with --rules). Check every value against the channel's current specification before you rely on a pass.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "currencies": {
+    "value": ["AUD", "BRL", "CAD", "CHF", "CNY", "CZK", "DKK", "EUR", "GBP", "HKD", "IDR", "ILS", "INR", "JPY", "KRW", "MXN", "MYR", "NOK", "NZD", "PHP", "PLN", "SEK", "SGD", "THB", "TRY", "TWD", "USD", "ZAR"],
+    "source": "Example subset of ISO 4217 currency codes. A code not in this list is reported as not verified, not as wrong; add the codes you sell in.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "channels": {
+    "google": {
+      "label": "Google Merchant Center product data (subset)",
+      "required": {
+        "value": ["id", "title", "description", "link", "image_link", "availability", "price"],
+        "source": "Google Merchant Center Help, Product data specification: attributes required for every product (identifier and condition rules depend on the product and are not all covered here).",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "recommended": {
+        "value": ["brand", "condition"],
+        "source": "Google Merchant Center Help, Product data specification: brand is required for most new products; condition is required for used or refurbished products. Reported as warnings.",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "max_length": {
+        "value": {"id": 50, "title": 150, "description": 5000, "link": 2000, "image_link": 2000, "brand": 70, "mpn": 70},
+        "source": "Google Merchant Center Help, Product data specification: character limits per attribute.",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "availability": {
+        "value": ["in_stock", "out_of_stock", "preorder", "backorder"],
+        "source": "Google Merchant Center Help, availability attribute: supported values.",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "condition": {
+        "value": ["new", "refurbished", "used"],
+        "source": "Google Merchant Center Help, condition attribute: supported values.",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "unique": {
+        "value": ["id"],
+        "source": "Google Merchant Center Help, id attribute: unique for each product in the account.",
+        "checked": "2026-12-10",
+        "verified": false
+      }
+    },
+    "meta": {
+      "label": "Meta (Facebook and Instagram) catalog data feed (subset)",
+      "required": {
+        "value": ["id", "title", "description", "availability", "condition", "price", "link", "image_link", "brand"],
+        "source": "Meta Business Help Center, Data feed specification for products: required fields.",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "recommended": {
+        "value": [],
+        "source": "none listed",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "max_length": {
+        "value": {"id": 100, "title": 200, "description": 9999, "brand": 100},
+        "source": "Meta Business Help Center, Data feed specification for products: character limits.",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "availability": {
+        "value": ["in stock", "out of stock", "preorder", "available for order", "discontinued"],
+        "source": "Meta Business Help Center, availability field: supported values.",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "condition": {
+        "value": ["new", "refurbished", "used"],
+        "source": "Meta Business Help Center, condition field: supported values (newer used_* values not listed here).",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "unique": {
+        "value": ["id"],
+        "source": "Meta Business Help Center, id field: unique per item.",
+        "checked": "2026-12-10",
+        "verified": false
+      }
+    },
+    "marketplace": {
+      "label": "EXAMPLE marketplace rule set (made up; replace with your marketplace's rules)",
+      "required": {
+        "value": ["id", "title", "price", "availability", "image_link", "gtin", "brand"],
+        "source": "made-up example for tests and as a template",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "recommended": {
+        "value": ["description"],
+        "source": "made-up example",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "max_length": {
+        "value": {"id": 40, "title": 80, "description": 2000, "brand": 50},
+        "source": "made-up example",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "availability": {
+        "value": ["in_stock", "out_of_stock"],
+        "source": "made-up example",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "condition": {
+        "value": ["new"],
+        "source": "made-up example",
+        "checked": "2026-12-10",
+        "verified": false
+      },
+      "unique": {
+        "value": ["id", "gtin"],
+        "source": "made-up example",
+        "checked": "2026-12-10",
+        "verified": false
+      }
+    }
+  }
+}

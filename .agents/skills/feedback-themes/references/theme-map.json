@@ -1,0 +1,42 @@
+{
+  "about": "Example theme map in the format feedback_themes.py reads with --themes. The themes and keywords are a small made-up starting set for a generic software product, not a standard taxonomy. Copy it, rename the themes and add the words your customers really use.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "themes": {
+    "Billing": {
+      "keywords": ["invoice*", "charged", "charge", "billing", "refund*", "payment*", "price", "pricing", "subscription"],
+      "exclude": [],
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "Login and access": {
+      "keywords": ["login", "log in", "sign in", "password", "locked out", "2fa", "verification code"],
+      "exclude": [],
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "Speed": {
+      "keywords": ["slow", "lag*", "loading", "takes forever", "timeout*", "freez*"],
+      "exclude": ["not slow"],
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "Bugs and crashes": {
+      "keywords": ["crash*", "bug*", "error*", "broken", "doesn't work", "does not work"],
+      "exclude": [],
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    },
+    "Support experience": {
+      "keywords": ["support team", "agent", "no reply", "waited", "response time", "helpful"],
+      "exclude": [],
+      "source": "made-up example",
+      "checked": "2026-12-10",
+      "verified": false
+    }
+  }
+}

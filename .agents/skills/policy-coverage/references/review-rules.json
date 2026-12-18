@@ -1,0 +1,29 @@
+{
+  "about": "Thresholds policy_coverage.py reads. Change them to match your own policy on policy reviews; --window-months and --due-days override them for one run.",
+  "review_window_months": {
+    "value": 12,
+    "unit": "months",
+    "source": "Common auditor expectation for SOC 2 and ISO/IEC 27001:2022 audits that policies are reviewed at least once a year. ISO/IEC 27001:2022 control 5.1 asks for review at planned intervals and does not itself fix 12 months; your own policy on policies may set another interval.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "due_soon_days": {
+    "value": 30,
+    "unit": "days",
+    "source": "mstack default: warn when the next review falls due within this many days of the as-of date.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "placeholders": {
+    "value": ["", "tbd", "tba", "todo", "n/a", "na", "none", "-", "?", "xxx", "owner", "name", "[owner]", "<owner>"],
+    "source": "mstack default: values that count as a missing owner or version.",
+    "checked": "2026-12-10",
+    "verified": false
+  },
+  "not_approved_status": {
+    "value": ["draft", "in review", "under review", "pending", "pending approval", "superseded", "retired", "withdrawn", "obsolete"],
+    "source": "mstack default: a status that means the document is not the approved, current policy.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "about": "Example jargon list in the format reading_level.py reads with --jargon. A small starter set of words that often have a plainer choice; it is not any official list. Replace it with your organisation's own list. Each key is a word or phrase (matched as whole words, any case); value is the plainer choice to suggest.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "terms": {
+    "utilise": { "value": "use", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "utilize": { "value": "use", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "commence": { "value": "start", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "in accordance with": { "value": "under", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "prior to": { "value": "before", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "facilitate": { "value": "help", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "remuneration": { "value": "pay", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "pursuant to": { "value": "under", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "aforementioned": { "value": "this, these", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "endeavour": { "value": "try", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "notwithstanding": { "value": "despite, even if", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "henceforth": { "value": "from now on", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "leverage": { "value": "use", "source": "mstack example", "checked": "2026-12-10", "verified": false },
+    "stakeholders": { "value": "the people involved, name them", "source": "mstack example", "checked": "2026-12-10", "verified": false }
+  }
+}

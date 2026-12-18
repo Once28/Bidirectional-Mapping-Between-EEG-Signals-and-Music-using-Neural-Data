@@ -1,0 +1,8 @@
+{
+  "fields": {
+    "value": ["number", "issue_date", "seller", "buyer", "currency", "total"],
+    "source": "mstack default: the fields an invoice needs before its numbering, maths and dates can be checked. Many countries require more (tax ids, addresses); add them here for yours.",
+    "checked": "2026-12-10",
+    "verified": false
+  }
+}

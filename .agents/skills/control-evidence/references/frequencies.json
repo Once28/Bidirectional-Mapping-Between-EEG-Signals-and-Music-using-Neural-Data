@@ -1,0 +1,11 @@
+{
+  "about": "How many days old the newest evidence may be for each collection frequency. These are mstack defaults chosen to allow a full calendar period (a monthly control collected on the 31st is still current on the last day of the next month). Your audit policy or auditor may set other limits: copy this file's numbers into your own policy, or pass a number of days in the frequency column. --grace adds days on top.",
+  "frequencies": {
+    "daily": { "value": 1, "unit": "days", "aliases": ["day", "every day"], "source": "mstack default (one calendar day)", "checked": "2026-12-10", "verified": false },
+    "weekly": { "value": 7, "unit": "days", "aliases": ["week", "every week"], "source": "mstack default (one calendar week)", "checked": "2026-12-10", "verified": false },
+    "monthly": { "value": 31, "unit": "days", "aliases": ["month", "every month"], "source": "mstack default (longest calendar month)", "checked": "2026-12-10", "verified": false },
+    "quarterly": { "value": 92, "unit": "days", "aliases": ["quarter", "every quarter", "every 3 months"], "source": "mstack default (longest calendar quarter)", "checked": "2026-12-10", "verified": false },
+    "semiannual": { "value": 184, "unit": "days", "aliases": ["semi-annual", "semi-annually", "semiannually", "half-yearly", "biannual", "every 6 months"], "source": "mstack default (longest calendar half year)", "checked": "2026-12-10", "verified": false },
+    "annual": { "value": 366, "unit": "days", "aliases": ["annually", "yearly", "year", "every year"], "source": "mstack default (a leap year)", "checked": "2026-12-10", "verified": false }
+  }
+}

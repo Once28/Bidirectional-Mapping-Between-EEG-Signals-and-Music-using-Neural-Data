@@ -1,0 +1,12 @@
+{
+  "_about": "Words and phrases that spam filters and readers often treat as a warning sign in cold email. A match is a warning only, never a failure. Assembled for mstack from common practice; not a list published by any mail provider.",
+  "source": "mstack list from common deliverability practice; no mail provider publishes its filter rules.",
+  "checked": "2026-12-10",
+  "verified": false,
+  "phrases": [
+    "100% free", "act now", "apply now", "as seen on", "buy now", "cash bonus", "click here", "congratulations",
+    "dear friend", "double your", "earn money", "exclusive deal", "free gift", "free trial", "guaranteed",
+    "limited time", "no obligation", "no risk", "once in a lifetime", "risk-free", "special promotion",
+    "urgent", "winner", "you have been selected", "!!!"
+  ]
+}
