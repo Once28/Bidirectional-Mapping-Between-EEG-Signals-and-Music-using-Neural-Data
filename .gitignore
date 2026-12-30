@@ -11,3 +11,10 @@ __pycache__/
 *.zip
 ZBra_EEG_Multihead_AE.ipynb
 .tmp-stacks/
+.agents/
+.gstack/
+.mstack/
+*.pptx
+*.md
+!README.md
+

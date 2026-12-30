@@ -1,4 +1,0 @@
-# Project-level gstack configuration ($0 free-tier single-model budget)
-codex_reviews: disabled
-plan_review_tier: host
-agent_model: host
